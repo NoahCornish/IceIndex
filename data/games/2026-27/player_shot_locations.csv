@@ -17323,6 +17323,19 @@
 "2026-27","29249","9805","goal",69,183,"4","4:37",,,,"7",,"10029",,"Michael Tang",,"Michael Tang",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29251","9787","shot",472,171,"1","0:38","2","Wrist","Quality goal","17","David Egorov","9792","8778","Bogdan Yakushevsky","Conor Walton","Bogdan Yakushevsky; Conor Walton",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29251","9787","goal",472,171,"1","0:38",,,,"17",,"9792","8778","Bogdan Yakushevsky","Conor Walton","Bogdan Yakushevsky; Conor Walton",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9787","shot",545,123,"1","10:11","2","Wrist","Quality on net","17","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9413","shot",279,155,"1","11:15","2","Wrist","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9405","shot",250,123,"1","12:48","4","Backhand","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9361","shot",79,132,"1","12:55","2","Wrist","Quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","8780","shot",157,70,"1","13:30","2","Wrist","Non quality goal","8","Jake Windbiel","9361","9830","Kayden Edwards","Anton Gesink","Kayden Edwards; Anton Gesink",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","8780","goal",157,70,"1","13:30",,,,"8",,"9361","9830","Kayden Edwards","Anton Gesink","Kayden Edwards; Anton Gesink",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9166","shot",79,91,"1","14:36","2","Wrist","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9829","shot",171,51,"1","15:50","2","Wrist","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9789","shot",406,64,"1","16:37","2","Wrist","Non quality on net","17","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9823","shot",205,147,"1","17:20","2","Wrist","Non quality goal","8","Jake Windbiel","9410","9680","Jake Murray","Ulysses Lombardi","Jake Murray; Ulysses Lombardi",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9823","goal",205,147,"1","17:20",,,,"8",,"9410","9680","Jake Murray","Ulysses Lombardi","Jake Murray; Ulysses Lombardi",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9823","shot",513,71,"1","18:05","2","Wrist","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29251","9766","shot",133,129,"1","18:13","2","Wrist","Quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29251","9829","shot",96,150,"1","2:16","2","Wrist","Quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29251","9405","shot",154,178,"1","3:08","1","Snap","Non quality on net","8","Jake Windbiel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29251","9792","shot",488,76,"1","3:23","2","Wrist","Quality goal","17","David Egorov","9787","9597","Hamza Havusic","Jonathan Brown","Hamza Havusic; Jonathan Brown",,,,,FALSE,FALSE,FALSE,,TRUE
@@ -17381,80 +17394,92 @@
 "2026-27","29253","8947","shot",525,228,"3","12:27","5","Default","Non quality on net","10","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29253","9078","shot",546,201,"3","12:45","5","Default","Non quality on net","10","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29253","9884","shot",126,225,"3","14:53","5","Default","Quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","9884","shot",152,29,"3","17:18","5","Default","Non quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","9884","shot",100,73,"3","17:24","5","Default","Non quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","9111","shot",45,126,"3","18:02","5","Default","Non quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","8945","shot",455,225,"3","19:01","5","Default","Non quality goal","10","Arvin Jaswal","9078","9162","Cameron Arquette","Alexander Bilecki","Cameron Arquette; Alexander Bilecki",,"EN",,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","8945","goal",455,225,"3","19:01",,,,"10",,"9078","9162","Cameron Arquette","Alexander Bilecki","Cameron Arquette; Alexander Bilecki",2,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
+"2026-27","29253","9281","shot",486,180,"3","19:50","5","Default","Quality goal","10","Arvin Jaswal",,,,,,,"EN",,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29253","9281","goal",486,180,"3","19:50",,,,"10",,,,,,,0,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
 "2026-27","29253","9281","shot",537,125,"3","2:37","5","Default","Quality on net","10","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29253","9444","shot",121,151,"3","4:47","5","Default","Quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29253","9333","shot",63,229,"3","8:14","5","Default","Non quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29253","9884","shot",62,62,"3","8:29","5","Default","Non quality on net","14","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9776","shot",463,117,"1","1:10","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9769","shot",524,35,"1","1:32","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9765","shot",486,36,"1","1:58","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9141","shot",555,106,"1","10:27","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","shot",103,142,"1","10:47","5","Default","Quality goal","20","Chase Petrova","9040","10025","Reyth Smith","Tobias Kramer","Reyth Smith; Tobias Kramer",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","goal",103,142,"1","10:47",,,,"20",,"9040","10025","Reyth Smith","Tobias Kramer","Reyth Smith; Tobias Kramer",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10027","shot",113,261,"1","12:20","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9242","shot",201,45,"1","13:16","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9040","shot",189,38,"1","13:29","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","shot",47,118,"1","13:59","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9373","shot",58,165,"1","14:21","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9769","shot",488,74,"1","17:06","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9508","shot",490,99,"1","17:11","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10172","shot",540,166,"1","18:01","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10172","shot",513,151,"1","18:35","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9658","shot",555,119,"1","2:03","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10025","shot",211,65,"1","2:27","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","shot",64,129,"1","3:56","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","shot",64,162,"1","3:56","5","Default","Quality goal","20","Chase Petrova","9373","9429","Ryerson Edgar","Blake Barnes","Ryerson Edgar; Blake Barnes",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9337","goal",64,162,"1","3:56",,,,"20",,"9373","9429","Ryerson Edgar","Blake Barnes","Ryerson Edgar; Blake Barnes",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9769","shot",513,70,"1","6:36","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9782","shot",399,64,"1","6:47","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9774","shot",465,249,"1","7:40","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9501","shot",63,194,"1","8:31","6","Tip","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9501","shot",138,34,"1","8:46","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9508","shot",439,99,"1","9:14","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9501","shot",145,277,"1","9:31","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9579","shot",501,230,"1","9:58","5","Default","Non quality goal","1","Vladislav Yermolenko","9779","10172","Jet Kwajah","Max Calce","Jet Kwajah; Max Calce",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9579","goal",501,230,"1","9:58",,,,"1",,"9779","10172","Jet Kwajah","Max Calce","Jet Kwajah; Max Calce",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9778","shot",464,27,"2","0:51","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10026","shot",210,102,"2","1:34","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9373","shot",119,55,"2","1:46","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9658","shot",415,225,"2","10:06","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9731","shot",120,217,"2","12:25","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9769","shot",412,98,"2","12:53","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9658","shot",406,65,"2","14:07","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9552","shot",468,63,"2","14:52","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9478","shot",395,25,"2","16:18","5","Default","Non quality goal","1","Vladislav Yermolenko","9765","9780","Xavier Lieb","Cullen McCrate","Xavier Lieb; Cullen McCrate",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9478","goal",395,25,"2","16:18",,,,"1",,"9765","9780","Xavier Lieb","Cullen McCrate","Xavier Lieb; Cullen McCrate",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9373","shot",159,55,"2","17:05","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9780","shot",493,162,"2","18:43","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10027","shot",151,73,"2","18:48","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9509","shot",67,273,"2","19:00","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9141","shot",547,116,"2","19:12","5","Default","Non quality goal","1","Vladislav Yermolenko","9779",,"Jet Kwajah",,"Jet Kwajah",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9141","goal",547,116,"2","19:12",,,,"1",,"9779",,"Jet Kwajah",,"Jet Kwajah",1,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29254","9561","shot",205,274,"2","19:25","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9780","shot",474,261,"2","19:59","5","Default","Non quality goal","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9780","goal",474,261,"2","19:59",,,,"1",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10025","shot",211,71,"2","2:32","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9725","shot",78,111,"2","3:05","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9040","shot",123,172,"2","4:05","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9429","shot",207,252,"2","4:16","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9141","shot",430,65,"2","5:20","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9373","shot",110,107,"2","5:28","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9040","shot",69,215,"2","7:47","5","Default","Non quality goal","20","Chase Petrova","9429","9668","Blake Barnes","Joey Banas","Blake Barnes; Joey Banas",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9040","goal",69,215,"2","7:47",,,,"20",,"9429","9668","Blake Barnes","Joey Banas","Blake Barnes; Joey Banas",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9579","shot",555,134,"3","1:01","5","Default","Quality goal","1","Vladislav Yermolenko","9552","9779","Kaden McGregor","Jet Kwajah","Kaden McGregor; Jet Kwajah",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9579","goal",555,134,"3","1:01",,,,"1",,"9552","9779","Kaden McGregor","Jet Kwajah","Kaden McGregor; Jet Kwajah",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9769","shot",446,201,"3","1:47","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9508","shot",502,129,"3","10:18","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9508","shot",512,172,"3","10:25","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9040","shot",152,103,"3","2:15","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9668","shot",136,56,"3","2:24","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9429","shot",208,219,"3","2:43","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9378","shot",15,99,"3","2:58","5","Default","Non quality goal","20","Chase Petrova","9731","9380","Will Mullins","Sebastian Dell'Elce","Will Mullins; Sebastian Dell'Elce",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9378","goal",15,99,"3","2:58",,,,"20",,"9731","9380","Will Mullins","Sebastian Dell'Elce","Will Mullins; Sebastian Dell'Elce",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9478","shot",399,61,"3","6:26","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9668","shot",103,180,"3","7:08","5","Default","Quality goal","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9668","goal",103,180,"3","7:08",,,,"20",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9242","shot",239,66,"3","7:20","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","10028","shot",87,239,"3","9:08","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9429","shot",213,83,"3","9:38","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29254","9378","shot",88,130,"3","9:52","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9776","shot",137,183,"1","1:10","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9769","shot",76,265,"1","1:32","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9765","shot",114,264,"1","1:58","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9141","shot",45,194,"1","10:27","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","shot",497,158,"1","10:47","5","Default","Quality goal","20","Chase Petrova","9040","10025","Reyth Smith","Tobias Kramer","Reyth Smith; Tobias Kramer",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","goal",497,158,"1","10:47",,,,"20",,"9040","10025","Reyth Smith","Tobias Kramer","Reyth Smith; Tobias Kramer",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10027","shot",487,39,"1","12:20","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9242","shot",399,255,"1","13:16","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9040","shot",411,262,"1","13:29","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","shot",553,182,"1","13:59","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9373","shot",542,135,"1","14:21","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9769","shot",112,226,"1","17:06","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9508","shot",110,201,"1","17:11","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10172","shot",60,134,"1","18:01","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10172","shot",87,149,"1","18:35","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9658","shot",45,181,"1","2:03","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10025","shot",389,235,"1","2:27","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","shot",536,171,"1","3:56","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","shot",536,138,"1","3:56","5","Default","Quality goal","20","Chase Petrova","9373","9429","Ryerson Edgar","Blake Barnes","Ryerson Edgar; Blake Barnes",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9337","goal",536,138,"1","3:56",,,,"20",,"9373","9429","Ryerson Edgar","Blake Barnes","Ryerson Edgar; Blake Barnes",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9769","shot",87,230,"1","6:36","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9782","shot",201,236,"1","6:47","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9774","shot",135,51,"1","7:40","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9501","shot",537,106,"1","8:31","6","Tip","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9501","shot",462,266,"1","8:46","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9508","shot",161,201,"1","9:14","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9501","shot",455,23,"1","9:31","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9579","shot",99,70,"1","9:58","5","Default","Non quality goal","1","Vladislav Yermolenko","9779","10172","Jet Kwajah","Max Calce","Jet Kwajah; Max Calce",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9579","goal",99,70,"1","9:58",,,,"1",,"9779","10172","Jet Kwajah","Max Calce","Jet Kwajah; Max Calce",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9778","shot",136,273,"2","0:51","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10026","shot",390,198,"2","1:34","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9373","shot",481,245,"2","1:46","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9658","shot",185,75,"2","10:06","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9731","shot",480,83,"2","12:25","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9769","shot",188,202,"2","12:53","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9658","shot",194,235,"2","14:07","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9552","shot",132,237,"2","14:52","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9478","shot",205,275,"2","16:18","5","Default","Non quality goal","1","Vladislav Yermolenko","9765","9780","Xavier Lieb","Cullen McCrate","Xavier Lieb; Cullen McCrate",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9478","goal",205,275,"2","16:18",,,,"1",,"9765","9780","Xavier Lieb","Cullen McCrate","Xavier Lieb; Cullen McCrate",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9373","shot",441,245,"2","17:05","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9780","shot",107,138,"2","18:43","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10027","shot",449,227,"2","18:48","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9509","shot",533,27,"2","19:00","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9141","shot",53,184,"2","19:12","5","Default","Non quality goal","1","Vladislav Yermolenko","9779",,"Jet Kwajah",,"Jet Kwajah",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9141","goal",53,184,"2","19:12",,,,"1",,"9779",,"Jet Kwajah",,"Jet Kwajah",1,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29254","9561","shot",395,26,"2","19:25","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9780","shot",126,39,"2","19:59","5","Default","Non quality goal","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9780","goal",126,39,"2","19:59",,,,"1",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10025","shot",389,229,"2","2:32","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9725","shot",522,189,"2","3:05","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9040","shot",477,128,"2","4:05","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9429","shot",393,48,"2","4:16","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9141","shot",170,235,"2","5:20","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9373","shot",490,193,"2","5:28","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9040","shot",531,85,"2","7:47","5","Default","Non quality goal","20","Chase Petrova","9429","9668","Blake Barnes","Joey Banas","Blake Barnes; Joey Banas",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9040","goal",531,85,"2","7:47",,,,"20",,"9429","9668","Blake Barnes","Joey Banas","Blake Barnes; Joey Banas",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9579","shot",45,166,"3","1:01","5","Default","Quality goal","1","Vladislav Yermolenko","9552","9779","Kaden McGregor","Jet Kwajah","Kaden McGregor; Jet Kwajah",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9579","goal",45,166,"3","1:01",,,,"1",,"9552","9779","Kaden McGregor","Jet Kwajah","Kaden McGregor; Jet Kwajah",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9769","shot",154,99,"3","1:47","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9508","shot",98,171,"3","10:18","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9508","shot",88,128,"3","10:25","5","Default","Quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9658","shot",49,227,"3","13:58","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9765","shot",90,59,"3","16:46","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9373","shot",465,203,"3","17:19","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9242","shot",448,234,"3","17:23","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9561","shot",398,27,"3","19:19","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9040","shot",448,197,"3","2:15","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9668","shot",464,244,"3","2:24","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9429","shot",392,81,"3","2:43","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9378","shot",585,201,"3","2:58","5","Default","Non quality goal","20","Chase Petrova","9731","9380","Will Mullins","Sebastian Dell'Elce","Will Mullins; Sebastian Dell'Elce",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9378","goal",585,201,"3","2:58",,,,"20",,"9731","9380","Will Mullins","Sebastian Dell'Elce","Will Mullins; Sebastian Dell'Elce",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9478","shot",201,239,"3","6:26","5","Default","Non quality on net","1","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9668","shot",497,120,"3","7:08","5","Default","Quality goal","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9668","goal",497,120,"3","7:08",,,,"20",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9242","shot",361,234,"3","7:20","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","10028","shot",513,61,"3","9:08","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9429","shot",387,217,"3","9:38","5","Default","Non quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29254","9378","shot",512,170,"3","9:52","5","Default","Quality on net","20","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
