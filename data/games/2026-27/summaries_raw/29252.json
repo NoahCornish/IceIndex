@@ -208,7 +208,16 @@
           "person_id": "9750"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "John",
+          "last_name": "Howard",
+          "jersey_number": "0",
+          "person_id": "6544"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
