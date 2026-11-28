@@ -271,7 +271,7 @@
             "player_id": "9809",
             "first_name": "Brady",
             "last_name": "Knowling",
-            "start": "0",
+            "start": "1",
             "position": "7",
             "position_str": "G",
             "status": "",
@@ -318,8 +318,8 @@
             "first_name": "Kade",
             "last_name": "Meyer",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "6",
+            "position_str": "RD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -344,9 +344,9 @@
             "player_id": "9383",
             "first_name": "Levi",
             "last_name": "Harper",
-            "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "start": "1",
+            "position": "6",
+            "position_str": "RD",
             "status": "A",
             "rookie": "0",
             "goals": 0,
@@ -372,8 +372,8 @@
             "first_name": "Josh",
             "last_name": "Glavin",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "5",
+            "position_str": "LD",
             "status": "A",
             "rookie": "0",
             "goals": 0,
@@ -399,8 +399,8 @@
             "first_name": "Gordei",
             "last_name": "Khotkov",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "5",
+            "position_str": "LD",
             "status": "",
             "rookie": "1",
             "goals": 0,
@@ -426,8 +426,8 @@
             "first_name": "Drew",
             "last_name": "Roscoe",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "6",
+            "position_str": "RD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -453,8 +453,8 @@
             "first_name": "Hudson",
             "last_name": "Leenders",
             "start": "0",
-            "position": "3",
-            "position_str": "LW",
+            "position": "2",
+            "position_str": "RW",
             "status": "",
             "rookie": "1",
             "goals": 0,
@@ -471,7 +471,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "12"
           },
           {
@@ -498,7 +498,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "14"
           },
           {
@@ -507,8 +507,8 @@
             "first_name": "Xander",
             "last_name": "Velliaris",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "5",
+            "position_str": "LD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -525,7 +525,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "17"
           },
           {
@@ -552,7 +552,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "18"
           },
           {
@@ -560,9 +560,9 @@
             "player_id": "9810",
             "first_name": "Tyler",
             "last_name": "Martyniuk",
-            "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "start": "1",
+            "position": "5",
+            "position_str": "LD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -579,7 +579,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "24"
           },
           {
@@ -606,7 +606,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "42"
           },
           {
@@ -615,9 +615,9 @@
             "first_name": "Brody",
             "last_name": "Pepoy",
             "start": "0",
-            "position": "2",
-            "position_str": "RW",
-            "status": "",
+            "position": "3",
+            "position_str": "LW",
+            "status": "A",
             "rookie": "0",
             "goals": 0,
             "assists": 0,
@@ -633,7 +633,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "62"
           },
           {
@@ -642,8 +642,8 @@
             "first_name": "Braidy",
             "last_name": "Wassilyn",
             "start": "0",
-            "position": "3",
-            "position_str": "LW",
+            "position": "4",
+            "position_str": "C",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -660,7 +660,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "66"
           },
           {
@@ -668,7 +668,7 @@
             "player_id": "9118",
             "first_name": "Dima",
             "last_name": "Zhilkin",
-            "start": "0",
+            "start": "1",
             "position": "3",
             "position_str": "LW",
             "status": "C",
@@ -687,7 +687,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "71"
           },
           {
@@ -714,7 +714,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "86"
           },
           {
@@ -741,7 +741,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "88"
           },
           {
@@ -749,9 +749,9 @@
             "player_id": "9175",
             "first_name": "Parker",
             "last_name": "Vaughan",
-            "start": "0",
-            "position": "2",
-            "position_str": "RW",
+            "start": "1",
+            "position": "4",
+            "position_str": "C",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -768,7 +768,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "92"
           },
           {
@@ -776,7 +776,7 @@
             "player_id": "9385",
             "first_name": "Nikita",
             "last_name": "Klepov",
-            "start": "0",
+            "start": "1",
             "position": "2",
             "position_str": "RW",
             "status": "",
@@ -795,7 +795,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "98"
           }
         ]
