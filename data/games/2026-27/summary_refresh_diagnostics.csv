@@ -1,11 +1,11 @@
 "game_id","action","old_score","new_score","old_complete","new_complete","old_richness","new_richness"
 "29253","saved","5-2","5-2",TRUE,TRUE,55,55
-"29254","saved","5-6","5-6",FALSE,TRUE,60,60
-"29251","saved","2-2","2-2",FALSE,FALSE,32,34
-"29252","saved","0-0","0-0",FALSE,FALSE,28,28
-"29255","saved","0-0","0-0",FALSE,FALSE,28,28
-"29256","saved","0-0","0-0",FALSE,FALSE,28,28
-"29257","saved","0-0","0-0",FALSE,FALSE,28,28
+"29254","saved","5-6","5-6",TRUE,TRUE,60,60
+"29251","saved","2-2","4-4",FALSE,FALSE,34,40
+"29252","saved","0-0","1-0",FALSE,FALSE,28,31
+"29255","saved","0-0","0-0",FALSE,FALSE,28,30
+"29256","saved","0-0","0-2",FALSE,FALSE,28,30
+"29257","saved","0-0","0-1",FALSE,FALSE,28,29
 "29250","saved","0-0","0-0",FALSE,FALSE,28,28
 "29241","saved","4-0","4-0",TRUE,TRUE,54,54
 "29242","saved","4-2","4-2",TRUE,TRUE,62,62
