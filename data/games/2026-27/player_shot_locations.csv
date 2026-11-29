@@ -17915,8 +17915,13 @@
 "2026-27","29258","9160","shot",45,148,"3","10:23","5","Default","Quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29258","8972","shot",91,57,"3","12:48","5","Default","Non quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29258","9495","shot",190,239,"3","14:30","5","Default","Non quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29258","8968","shot",45,138,"3","14:32","5","Default","Quality goal","9","Jaeden Nelson","9495","10033","Hayden Martin","Adrien Bartovic","Hayden Martin; Adrien Bartovic",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29258","8968","goal",45,138,"3","14:32",,,,"9",,"9495","10033","Hayden Martin","Adrien Bartovic","Hayden Martin; Adrien Bartovic",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29258","8968","shot",45,138,"3","14:32","5","Default","Quality goal","9","Jaeden Nelson","8999","9495","Wesley Royston","Hayden Martin","Wesley Royston; Hayden Martin",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29258","8968","goal",45,138,"3","14:32",,,,"9",,"8999","9495","Wesley Royston","Hayden Martin","Wesley Royston; Hayden Martin",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29258","9861","shot",68,94,"3","15:34","5","Default","Non quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29258","10034","shot",127,214,"3","16:56","5","Default","Quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29258","10033","shot",119,159,"3","18:18","5","Default","Quality goal","9","Jaeden Nelson","9160","8963","Carter Stevens","Ryan Roobroeck","Carter Stevens; Ryan Roobroeck",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29258","10033","goal",119,159,"3","18:18",,,,"9",,"9160","8963","Carter Stevens","Ryan Roobroeck","Carter Stevens; Ryan Roobroeck",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29258","9009","shot",458,40,"3","19:54","5","Default","Non quality on net","5","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29258","9015","shot",446,113,"3","2:39","5","Default","Non quality on net","5","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29258","9321","shot",476,106,"3","6:10","5","Default","Quality on net","5","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29258","8963","shot",104,203,"3","7:37","5","Default","Quality on net","9","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -17985,6 +17990,15 @@
 "2026-27","29259","9409","shot",478,273,"3","10:58","5","Default","Non quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29259","9784","shot",512,191,"3","12:13","5","Default","Quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29259","9539","shot",81,141,"3","14:06","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9539","shot",98,22,"3","14:32","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9523","shot",179,124,"3","15:03","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9457","shot",401,198,"3","16:04","5","Default","Non quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","8987","shot",117,199,"3","16:20","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9233","shot",201,171,"3","16:24","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9234","shot",94,214,"3","16:31","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","8924","shot",266,134,"3","17:10","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9457","shot",405,89,"3","17:52","5","Default","Non quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29259","9169","shot",492,38,"3","19:05","5","Default","Non quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29259","8987","shot",68,157,"3","8:17","5","Default","Quality goal","19","Oskari Ahmajarvi","9539","9234","Evgeny Dubrovtsev","Ryder Carey","Evgeny Dubrovtsev; Ryder Carey",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29259","8987","goal",68,157,"3","8:17",,,,"19",,"9539","9234","Evgeny Dubrovtsev","Ryder Carey","Evgeny Dubrovtsev; Ryder Carey",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29259","9178","shot",491,225,"3","9:11","5","Default","Quality on net","18","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -18016,6 +18030,14 @@
 "2026-27","29260","9802","shot",525,104,"2","1:55","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29260","9481","shot",209,132,"2","11:31","5","Default","Non quality on net","2","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29260","9307","shot",140,199,"2","12:09","5","Default","Quality on net","2","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9800","shot",497,79,"2","12:40","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9980","shot",470,201,"2","15:48","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9851","shot",481,63,"2","16:17","5","Default","Non quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9560","shot",423,144,"2","17:16","5","Default","Non quality goal","11","Matthew Minchak","9799","9801","Caden Bell","Lucas Prud'homme","Caden Bell; Lucas Prud'homme",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9560","goal",423,144,"2","17:16",,,,"11",,"9799","9801","Caden Bell","Lucas Prud'homme","Caden Bell; Lucas Prud'homme",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9800","shot",471,138,"2","18:20","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9851","shot",496,106,"2","19:40","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29260","9564","shot",530,137,"2","19:45","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29260","9192","shot",509,112,"2","2:55","5","Default","Quality on net","11","Matthew Minchak",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29260","9538","shot",81,76,"2","5:40","5","Default","Non quality on net","2","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29260","9139","shot",118,125,"2","5:46","5","Default","Quality on net","2","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -18076,3 +18098,6 @@
 "2026-27","29261","10051","shot",507,157,"2","9:13","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29261","9992","shot",57,144,"3","0:18","5","Default","Quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29261","9175","shot",540,136,"3","0:23","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29261","9175","shot",520,207,"3","14:30","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29261","9998","shot",147,265,"3","5:07","5","Default","Non quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29261","9812","shot",400,121,"3","8:37","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE

@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://wfcucentre.evenue.net/event/S27/G07",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-17 01:51:05",
+        "last_modified": "2026-11-25 06:30:06",
         "imported_id": "",
         "created": "2026-06-15 20:06:43",
         "htv_game_id": "1153687",
@@ -989,10 +989,10 @@
           ],
           "minus": [
             {
-              "player_id": "9799",
-              "jersey_number": "8",
-              "first_name": "Caden",
-              "last_name": "Bell"
+              "player_id": "9190",
+              "jersey_number": "4",
+              "first_name": "Elliot",
+              "last_name": "Arnett"
             },
             {
               "player_id": "9027",
@@ -1007,10 +1007,10 @@
               "last_name": "Merrick"
             },
             {
-              "player_id": "9794",
-              "jersey_number": "43",
-              "first_name": "Max",
-              "last_name": "Fransen"
+              "player_id": "9684",
+              "jersey_number": "88",
+              "first_name": "Alexander",
+              "last_name": "Lisi"
             },
             {
               "player_id": "9980",
@@ -1319,16 +1319,16 @@
               "last_name": "Crawford"
             },
             {
-              "player_id": "9191",
-              "jersey_number": "21",
-              "first_name": "Pierce",
-              "last_name": "Mbuyi"
-            },
-            {
               "player_id": "9800",
               "jersey_number": "27",
               "first_name": "Jace",
               "last_name": "Voortman"
+            },
+            {
+              "player_id": "9794",
+              "jersey_number": "43",
+              "first_name": "Max",
+              "last_name": "Fransen"
             },
             {
               "player_id": "8999",
@@ -2057,16 +2057,16 @@
               "last_name": "Brown"
             },
             {
+              "player_id": "9560",
+              "jersey_number": "12",
+              "first_name": "John",
+              "last_name": "Banks"
+            },
+            {
               "player_id": "9027",
               "jersey_number": "16",
               "first_name": "Jake",
               "last_name": "Crawford"
-            },
-            {
-              "player_id": "9191",
-              "jersey_number": "21",
-              "first_name": "Pierce",
-              "last_name": "Mbuyi"
             },
             {
               "player_id": "9030",
@@ -2075,10 +2075,10 @@
               "last_name": "Nansi"
             },
             {
-              "player_id": "9794",
-              "jersey_number": "43",
-              "first_name": "Max",
-              "last_name": "Fransen"
+              "player_id": "8999",
+              "jersey_number": "77",
+              "first_name": "Wesley",
+              "last_name": "Royston"
             }
           ]
         },
@@ -3097,7 +3097,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 6,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3178,7 +3178,7 @@
             "rookie": "1",
             "goals": 1,
             "assists": 0,
-            "plusminus": -3,
+            "plusminus": -2,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3259,7 +3259,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 2,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3367,7 +3367,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 1,
-            "plusminus": -4,
+            "plusminus": -2,
             "pim": 2,
             "faceoff_wins": "1",
             "faceoff_attempts": "1",
@@ -3475,7 +3475,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 0,
-            "plusminus": -4,
+            "plusminus": -3,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3502,7 +3502,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -2,
+            "plusminus": -3,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3529,7 +3529,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "4",
             "faceoff_attempts": "5",

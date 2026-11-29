@@ -57,7 +57,7 @@
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
-        "private_notes": "Location Stats Scorer - Denise Smith-Floresco",
+        "private_notes": "",
         "league_game_notes": "",
         "home_team_notes": "",
         "visiting_team_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/brantford-bulldogs-tickets/artist/806495",
         "tickets_url_fr": "",
-        "last_modified": "2026-09-28 04:33:56",
+        "last_modified": "2026-11-23 15:45:50",
         "imported_id": "",
         "created": "2026-06-15 20:06:43",
         "htv_game_id": "1153611",
@@ -268,6 +268,14 @@
           "last_name": "Hall",
           "jersey_number": "0",
           "person_id": "9935"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Denise",
+          "last_name": "Smith-Floresco",
+          "jersey_number": "0",
+          "person_id": "9946"
         },
         {
           "official_type_id": "9",
@@ -530,6 +538,40 @@
         },
         {
           "event": "penalty",
+          "time_off_formatted": "19:48",
+          "team_id": "6",
+          "home": "0",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "154",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 0,
+          "minutes_formatted": "0:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "PS_Foul from Behind",
+          "s": 1188,
+          "player_penalized_info": {
+            "player_id": "9311",
+            "jersey_number": "9",
+            "team_id": "6",
+            "team_code": "PBO",
+            "first_name": "Jacob",
+            "last_name": "Xu"
+          },
+          "player_served_info": {
+            "player_id": "9311",
+            "jersey_number": "9",
+            "team_id": "6",
+            "team_code": "PBO",
+            "first_name": "Jacob",
+            "last_name": "Xu"
+          }
+        },
+        {
+          "event": "penalty",
           "time_off_formatted": "3:26",
           "team_id": "6",
           "home": "0",
@@ -637,7 +679,7 @@
           "home": "0",
           "period_id": "3",
           "period": "3rd",
-          "offence": "105",
+          "offence": "101",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
@@ -645,7 +687,7 @@
           "minutes_formatted": "0:00",
           "penalty_class_id": "5",
           "penalty_class": "Misconduct",
-          "lang_penalty_description": "10-Min. Misc.",
+          "lang_penalty_description": "Misc-USC",
           "s": 1071,
           "player_penalized_info": {
             "player_id": "9473",
@@ -705,7 +747,7 @@
           "home": "1",
           "period_id": "3",
           "period": "3rd",
-          "offence": "105",
+          "offence": "101",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
@@ -713,7 +755,7 @@
           "minutes_formatted": "0:00",
           "penalty_class_id": "5",
           "penalty_class": "Misconduct",
-          "lang_penalty_description": "10-Min. Misc.",
+          "lang_penalty_description": "Misc-USC",
           "s": 1166,
           "player_penalized_info": {
             "player_id": "9168",
@@ -1941,7 +1983,7 @@
             "position": "5",
             "position_str": "LD",
             "status": "",
-            "rookie": "0",
+            "rookie": "1",
             "goals": 1,
             "assists": 0,
             "plusminus": "+1",
@@ -2704,7 +2746,7 @@
         "home": 17
       },
       "infCount": {
-        "visitor": 5,
+        "visitor": 6,
         "home": 8
       },
       "shotsByPeriod": {

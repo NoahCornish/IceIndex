@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.guelphstorm.com",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-25 21:21:43",
+        "last_modified": "2026-11-27 06:57:19",
         "imported_id": "",
         "created": "2026-06-15 20:06:44",
         "htv_game_id": "1153793",
@@ -1443,12 +1443,12 @@
             "last_name": "Lam"
           },
           "assist1_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "8947",
+            "jersey_number": "86",
+            "team_id": "10",
+            "team_code": "KIT",
+            "first_name": "Luca",
+            "last_name": "Romano"
           },
           "assist2_player": {
             "player_id": null,
@@ -2941,7 +2941,7 @@
             "status": "A",
             "rookie": "0",
             "goals": 1,
-            "assists": 1,
+            "assists": 2,
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "2",
@@ -3127,11 +3127,11 @@
         "home": 6
       },
       "assistCount": {
-        "visitor": 7,
+        "visitor": 8,
         "home": 9
       },
       "pointsCount": {
-        "visitor": 12,
+        "visitor": 13,
         "home": 15
       },
       "pimTotal": {
