@@ -46,8 +46,8 @@
         "visiting_assistant_coach1": "0",
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
-        "period": "2",
-        "game_clock": "00:00:15",
+        "period": "3",
+        "game_clock": "00:20:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.attackhockey.com",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-29 21:31:55",
+        "last_modified": "2026-11-29 21:39:36",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153645",
@@ -101,7 +101,7 @@
       "game_date": "Sunday, November 29, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (0:15 remaining in 2nd)",
+      "status_value": "In Progress (20:00 remaining in 3rd)",
       "periods": {
         "1": {
           "id": "1",
@@ -118,6 +118,15 @@
           "long_name": "2nd",
           "sort_order": "2",
           "period_id": "2",
+          "length": "1200",
+          "mandatory": "1"
+        },
+        "3": {
+          "id": "3",
+          "short_name": "3",
+          "long_name": "3rd",
+          "sort_order": "3",
+          "period_id": "3",
           "length": "1200",
           "mandatory": "1"
         }
@@ -517,7 +526,7 @@
           "period_id": "2",
           "period": "2nd",
           "offence": "29",
-          "pp": "0",
+          "pp": "1",
           "bench": "0",
           "penalty_shot": "0",
           "minutes": 2,
@@ -551,7 +560,7 @@
           "period_id": "2",
           "period": "2nd",
           "offence": "29",
-          "pp": "1",
+          "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
           "minutes": 2,
@@ -584,7 +593,7 @@
           "home": "1",
           "period_id": "2",
           "period": "2nd",
-          "offence": "105",
+          "offence": "97",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
@@ -592,7 +601,7 @@
           "minutes_formatted": "0:00",
           "penalty_class_id": "5",
           "penalty_class": "Misconduct",
-          "lang_penalty_description": "10-Min. Misc.",
+          "lang_penalty_description": "Misc-Abuse of Off.",
           "s": 462,
           "player_penalized_info": {
             "player_id": "9428",
@@ -1037,11 +1046,11 @@
             "last_name": "Minchak",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "2nd",
-            "time_end": "19:45",
+            "period_end": "3rd",
+            "time_end": "0:00",
             "saves": "30",
-            "secs": "2385",
-            "seconds": "2385",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "2",
             "win": "0",
             "loss": "0",
@@ -1052,7 +1061,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "39:45",
+            "secs_mmss": "40:00",
             "shots_against": 32
           }
         ],
@@ -1064,11 +1073,11 @@
             "last_name": "Leenders",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "2nd",
-            "time_end": "19:45",
+            "period_end": "3rd",
+            "time_end": "0:00",
             "saves": "12",
-            "secs": "2385",
-            "seconds": "2385",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -1079,7 +1088,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "39:45",
+            "secs_mmss": "40:00",
             "shots_against": 13
           }
         ]
@@ -1118,8 +1127,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2385,
-            "time": "39:45",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 13,
             "goals_against": 1,
             "saves": 12,
@@ -1654,8 +1663,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2385,
-            "time": "39:45",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 32,
             "goals_against": 2,
             "saves": 30,
@@ -2234,11 +2243,13 @@
       "shotsByPeriod": {
         "visitor": {
           "1": 4,
-          "2": 9
+          "2": 9,
+          "3": 0
         },
         "home": {
           "1": 17,
-          "2": 15
+          "2": 15,
+          "3": 0
         }
       },
       "penaltyshots": {
@@ -2274,11 +2285,13 @@
       "goalsByPeriod": {
         "visitor": {
           "1": 1,
-          "2": 0
+          "2": 0,
+          "3": 0
         },
         "home": {
           "1": 1,
-          "2": 1
+          "2": 1,
+          "3": 0
         }
       }
     }
