@@ -36,7 +36,7 @@
         "forfeit": "0",
         "shootout": "0",
         "shootout_first_shooter_home": "0",
-        "attendance": "",
+        "attendance": "3318",
         "location": "107",
         "home_coach": "",
         "home_assistant_coach1": "0",
@@ -48,9 +48,9 @@
         "visiting_manager": "",
         "period": "4",
         "game_clock": "00:02:11",
-        "status": "2",
+        "status": "3",
         "started": "1",
-        "pending_final": "0",
+        "pending_final": "1",
         "final": "0",
         "home_goal_count": "6",
         "visiting_goal_count": "7",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.etix.com/ticket/v/18541",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-29 02:46:22",
+        "last_modified": "2026-11-29 02:58:25",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153278",
@@ -101,7 +101,7 @@
       "game_date": "Saturday, November 28, 2026",
       "game_length": "2:39",
       "status_title": "Game Status",
-      "status_value": "In Progress (2:39 remaining in OT)",
+      "status_value": "End of Game",
       "periods": {
         "1": {
           "id": "1",
@@ -1600,6 +1600,12 @@
               "last_name": "Morgan"
             },
             {
+              "player_id": "9336",
+              "jersey_number": "7",
+              "first_name": "James",
+              "last_name": "Paul"
+            },
+            {
               "player_id": "10018",
               "jersey_number": "9",
               "first_name": "Cooper",
@@ -1610,9 +1616,46 @@
               "jersey_number": "27",
               "first_name": "Josh",
               "last_name": "Bonnyman"
+            },
+            {
+              "player_id": "9510",
+              "jersey_number": "79",
+              "first_name": "Lucas",
+              "last_name": "Nutting"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "9446",
+              "jersey_number": "6",
+              "first_name": "Cameron",
+              "last_name": "Aucoin"
+            },
+            {
+              "player_id": "8802",
+              "jersey_number": "14",
+              "first_name": "Jack",
+              "last_name": "Van Volsen"
+            },
+            {
+              "player_id": "9027",
+              "jersey_number": "16",
+              "first_name": "Jake",
+              "last_name": "Crawford"
+            },
+            {
+              "player_id": "9124",
+              "jersey_number": "17",
+              "first_name": "Alessandro",
+              "last_name": "Di Iorio"
+            },
+            {
+              "player_id": "8736",
+              "jersey_number": "49",
+              "first_name": "Liam",
+              "last_name": "Spencer"
+            }
+          ]
         },
         {
           "event": "goal",
@@ -1659,19 +1702,62 @@
           },
           "plus": [
             {
+              "player_id": "10018",
+              "jersey_number": "9",
+              "first_name": "Cooper",
+              "last_name": "Williams"
+            },
+            {
               "player_id": "8927",
               "jersey_number": "10",
               "first_name": "Jimmy",
               "last_name": "Lombardi"
             },
             {
+              "player_id": "9507",
+              "jersey_number": "14",
+              "first_name": "Luka",
+              "last_name": "Graziano"
+            },
+            {
               "player_id": "9662",
               "jersey_number": "22",
               "first_name": "Darian",
               "last_name": "Anderson"
+            },
+            {
+              "player_id": "9482",
+              "jersey_number": "54",
+              "first_name": "Jude",
+              "last_name": "Bray"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "9027",
+              "jersey_number": "16",
+              "first_name": "Jake",
+              "last_name": "Crawford"
+            },
+            {
+              "player_id": "9124",
+              "jersey_number": "17",
+              "first_name": "Alessandro",
+              "last_name": "Di Iorio"
+            },
+            {
+              "player_id": "9583",
+              "jersey_number": "41",
+              "first_name": "Cole",
+              "last_name": "Emerton"
+            },
+            {
+              "player_id": "8736",
+              "jersey_number": "49",
+              "first_name": "Liam",
+              "last_name": "Spencer"
+            }
+          ]
         },
         {
           "event": "goal",
@@ -1709,12 +1795,12 @@
             "last_name": "Walos"
           },
           "assist2_player": {
-            "player_id": "9124",
-            "jersey_number": "17",
+            "player_id": "9110",
+            "jersey_number": "26",
             "team_id": "15",
             "team_code": "SAR",
-            "first_name": "Alessandro",
-            "last_name": "Di Iorio"
+            "first_name": "Logan",
+            "last_name": "Hawery"
           },
           "plus": [
             {
@@ -1734,9 +1820,34 @@
               "jersey_number": "17",
               "first_name": "Alessandro",
               "last_name": "Di Iorio"
+            },
+            {
+              "player_id": "9110",
+              "jersey_number": "26",
+              "first_name": "Logan",
+              "last_name": "Hawery"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "10019",
+              "jersey_number": "2",
+              "first_name": "Nick",
+              "last_name": "Bogas"
+            },
+            {
+              "player_id": "10018",
+              "jersey_number": "9",
+              "first_name": "Cooper",
+              "last_name": "Williams"
+            },
+            {
+              "player_id": "9046",
+              "jersey_number": "65",
+              "first_name": "Rylan",
+              "last_name": "Fellinger"
+            }
+          ]
         }
       ],
       "goalies": {
@@ -1754,7 +1865,7 @@
             "secs": "3769",
             "seconds": "3769",
             "goals_against": "6",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -1784,7 +1895,7 @@
             "win": "0",
             "loss": "0",
             "shootout_loss": "0",
-            "ot_loss": "0",
+            "ot_loss": "1",
             "tie": "0",
             "shutout": "0",
             "shootout_goals_against": "0",
@@ -1909,7 +2020,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -1,
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2206,7 +2317,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2445,7 +2556,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 1,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2553,7 +2664,7 @@
             "rookie": "0",
             "goals": 2,
             "assists": 0,
-            "plusminus": "+2",
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "4",
             "faceoff_attempts": "5",
@@ -2580,7 +2691,7 @@
             "rookie": "0",
             "goals": 1,
             "assists": 2,
-            "plusminus": "+3",
+            "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "1",
             "faceoff_attempts": "1",
@@ -2606,8 +2717,8 @@
             "status": "C",
             "rookie": "0",
             "goals": 0,
-            "assists": 4,
-            "plusminus": "+2",
+            "assists": 3,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "10",
             "faceoff_attempts": "19",
@@ -2687,7 +2798,7 @@
             "status": "",
             "rookie": "0",
             "goals": 1,
-            "assists": 2,
+            "assists": 3,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "0",
@@ -2796,7 +2907,7 @@
             "rookie": "0",
             "goals": 1,
             "assists": 0,
-            "plusminus": "+2",
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
