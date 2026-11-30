@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://mpv.tickets.com/schedule/?agency=SUDV_PLAGENCY_MPV&orgid=46229#/?event=WOLVES&view=list&includePackages=false",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-28 12:55:40",
+        "last_modified": "2026-11-30 06:24:01",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153822",
@@ -1201,12 +1201,12 @@
             "last_name": "Tang"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9580",
+            "jersey_number": "11",
+            "team_id": "7",
+            "team_code": "BAR",
+            "first_name": "William",
+            "last_name": "Schneid"
           },
           "plus": [
             {
@@ -2009,7 +2009,7 @@
             "status": "A",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+1",
             "pim": 2,
             "faceoff_wins": "7",
@@ -2438,11 +2438,11 @@
         "home": 1
       },
       "assistCount": {
-        "visitor": 3,
+        "visitor": 4,
         "home": 2
       },
       "pointsCount": {
-        "visitor": 5,
+        "visitor": 6,
         "home": 3
       },
       "pimTotal": {
