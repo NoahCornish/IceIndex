@@ -755,12 +755,12 @@
             "last_name": "Kaczynski"
           },
           "assist1_player": {
-            "player_id": "8926",
-            "jersey_number": "93",
+            "player_id": "9976",
+            "jersey_number": "83",
             "team_id": "16",
             "team_code": "SOO",
-            "first_name": "Jeremy",
-            "last_name": "Martin"
+            "first_name": "Trevor",
+            "last_name": "Daley Jr"
           },
           "assist2_player": {
             "player_id": "9315",
@@ -790,16 +790,16 @@
               "last_name": "Winkelhofer"
             },
             {
+              "player_id": "9976",
+              "jersey_number": "83",
+              "first_name": "Trevor",
+              "last_name": "Daley Jr"
+            },
+            {
               "player_id": "9575",
               "jersey_number": "89",
               "first_name": "Ryan",
               "last_name": "Kaczynski"
-            },
-            {
-              "player_id": "8926",
-              "jersey_number": "93",
-              "first_name": "Jeremy",
-              "last_name": "Martin"
             }
           ],
           "minus": [
@@ -965,12 +965,12 @@
             "last_name": "Turner"
           },
           "assist1_player": {
-            "player_id": "9975",
-            "jersey_number": "74",
+            "player_id": "9574",
+            "jersey_number": "24",
             "team_id": "16",
             "team_code": "SOO",
-            "first_name": "Jaden",
-            "last_name": "Licastro"
+            "first_name": "Quinn",
+            "last_name": "McKenzie"
           },
           "assist2_player": {
             "player_id": null,
@@ -994,10 +994,10 @@
               "last_name": "Winkelhofer"
             },
             {
-              "player_id": "9975",
-              "jersey_number": "74",
-              "first_name": "Jaden",
-              "last_name": "Licastro"
+              "player_id": "9574",
+              "jersey_number": "24",
+              "first_name": "Quinn",
+              "last_name": "McKenzie"
             },
             {
               "player_id": "9213",
@@ -1940,8 +1940,8 @@
             "status": "A",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
-            "plusminus": -1,
+            "assists": 1,
+            "plusminus": 0,
             "pim": 2,
             "faceoff_wins": "6",
             "faceoff_attempts": "9",
@@ -1994,8 +1994,8 @@
             "status": "",
             "rookie": "1",
             "goals": 0,
-            "assists": 1,
-            "plusminus": 0,
+            "assists": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2048,8 +2048,8 @@
             "status": "",
             "rookie": "1",
             "goals": 0,
-            "assists": 0,
-            "plusminus": 0,
+            "assists": 1,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "2",
             "faceoff_attempts": "6",
@@ -2156,8 +2156,8 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 1,
-            "plusminus": 0,
+            "assists": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
