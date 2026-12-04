@@ -18133,54 +18133,64 @@
 "2026-27","29261","9812","shot",393,172,"3","19:38","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29261","9998","shot",147,265,"3","5:07","5","Default","Non quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29261","9812","shot",400,121,"3","8:37","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9534","shot",471,148,"1","0:19","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9572","shot",205,51,"1","1:39","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9182","shot",501,178,"1","1:57","5","Default","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9976","shot",59,123,"1","10:16","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9572","shot",197,256,"1","11:16","5","Default","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9315","shot",51,178,"1","11:20","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9017","shot",59,195,"1","13:09","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9574","shot",69,189,"1","14:09","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9818","shot",162,245,"1","15:12","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9017","shot",68,125,"1","18:58","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9173","shot",90,176,"1","2:37","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9213","shot",69,179,"1","4:49","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9574","shot",51,90,"1","5:02","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9580","shot",277,277,"1","5:20","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8967","shot",533,177,"1","6:34","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9821","shot",558,189,"1","7:41","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9580","shot",512,219,"1","8:28","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9846","shot",529,174,"1","8:39","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8800","shot",495,205,"1","8:41","1","Snap","Quality goal","7","David Vermirovsky","9580","9846","William Schneid","Declan McNally","William Schneid; Declan McNally",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8800","goal",495,205,"1","8:41",,,,"7",,"9580","9846","William Schneid","Declan McNally","William Schneid; Declan McNally",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9017","shot",108,236,"1","9:36","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8900","shot",217,269,"1","9:50","5","Default","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9575","shot",89,186,"2","11:07","1","Snap","Quality goal","16","Hagan Bach","9976","9315","Trevor Daley Jr","Oliver Turner","Trevor Daley Jr; Oliver Turner",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9575","goal",89,186,"2","11:07",,,,"16",,"9976","9315","Trevor Daley Jr","Oliver Turner","Trevor Daley Jr; Oliver Turner",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9534","shot",549,181,"2","14:16","1","Snap","Non quality goal","7","David Vermirovsky","8800","10029","Carter Lowe","Michael Tang","Carter Lowe; Michael Tang",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29262","9534","goal",549,181,"2","14:16",,,,"7",,"8800","10029","Carter Lowe","Michael Tang","Carter Lowe; Michael Tang",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29262","9315","shot",209,36,"2","15:55","1","Snap","Non quality goal","16","Hagan Bach","9574",,"Quinn McKenzie",,"Quinn McKenzie",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9315","goal",209,36,"2","15:55",,,,"16",,"9574",,"Quinn McKenzie",,"Quinn McKenzie",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9578","shot",518,177,"2","16:26","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9574","shot",198,47,"2","18:00","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9017","shot",105,117,"2","18:47","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9017","shot",78,138,"2","18:50","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8926","shot",63,123,"2","19:14","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9818","shot",69,99,"2","3:08","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9973","shot",82,190,"2","3:24","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9580","shot",529,171,"2","3:37","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","8800","shot",513,108,"2","3:42","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9819","shot",528,86,"2","3:44","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9580","shot",535,154,"2","3:46","1","Snap","Quality goal","7","David Vermirovsky","9819",,"Luke Howard",,"Luke Howard",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9580","goal",535,154,"2","3:46",,,,"7",,"9819",,"Luke Howard",,"Luke Howard",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9821","shot",467,222,"2","4:11","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9728","shot",206,145,"2","4:56","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9173","shot",95,140,"2","5:33","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9844","shot",525,69,"2","5:55","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9574","shot",126,288,"2","6:40","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9534","shot",520,90,"2","7:20","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9213","shot",63,120,"2","9:18","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29262","9975","shot",42,173,"2","9:20","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9534","shot",129,152,"1","0:19","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9572","shot",395,249,"1","1:39","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9182","shot",99,122,"1","1:57","5","Default","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9976","shot",541,177,"1","10:16","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9572","shot",403,44,"1","11:16","5","Default","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9315","shot",549,122,"1","11:20","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9017","shot",541,105,"1","13:09","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9574","shot",531,111,"1","14:09","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9818","shot",438,55,"1","15:12","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9017","shot",532,175,"1","18:58","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9173","shot",510,124,"1","2:37","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9213","shot",531,121,"1","4:49","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9574","shot",549,210,"1","5:02","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",323,23,"1","5:20","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8967","shot",67,123,"1","6:34","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9821","shot",42,111,"1","7:41","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",88,81,"1","8:28","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9846","shot",71,126,"1","8:39","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8800","shot",105,95,"1","8:41","1","Snap","Quality goal","7","David Vermirovsky","9580","9846","William Schneid","Declan McNally","William Schneid; Declan McNally",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8800","goal",105,95,"1","8:41",,,,"7",,"9580","9846","William Schneid","Declan McNally","William Schneid; Declan McNally",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9017","shot",492,64,"1","9:36","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8900","shot",383,31,"1","9:50","5","Default","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9575","shot",511,114,"2","11:07","1","Snap","Quality goal","16","Hagan Bach","9976","9315","Trevor Daley Jr","Oliver Turner","Trevor Daley Jr; Oliver Turner",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9575","goal",511,114,"2","11:07",,,,"16",,"9976","9315","Trevor Daley Jr","Oliver Turner","Trevor Daley Jr; Oliver Turner",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9534","shot",51,119,"2","14:16","1","Snap","Non quality goal","7","David Vermirovsky","8800","10029","Carter Lowe","Michael Tang","Carter Lowe; Michael Tang",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29262","9534","goal",51,119,"2","14:16",,,,"7",,"8800","10029","Carter Lowe","Michael Tang","Carter Lowe; Michael Tang",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29262","9315","shot",391,264,"2","15:55","1","Snap","Non quality goal","16","Hagan Bach","9574",,"Quinn McKenzie",,"Quinn McKenzie",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9315","goal",391,264,"2","15:55",,,,"16",,"9574",,"Quinn McKenzie",,"Quinn McKenzie",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9578","shot",82,123,"2","16:26","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9574","shot",402,253,"2","18:00","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9017","shot",495,183,"2","18:47","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9017","shot",522,162,"2","18:50","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8926","shot",537,177,"2","19:14","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9818","shot",531,201,"2","3:08","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9973","shot",518,110,"2","3:24","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",71,129,"2","3:37","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8800","shot",87,192,"2","3:42","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9819","shot",72,214,"2","3:44","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",65,146,"2","3:46","1","Snap","Quality goal","7","David Vermirovsky","9819",,"Luke Howard",,"Luke Howard",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","goal",65,146,"2","3:46",,,,"7",,"9819",,"Luke Howard",,"Luke Howard",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9821","shot",133,78,"2","4:11","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9728","shot",394,155,"2","4:56","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9173","shot",505,160,"2","5:33","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9844","shot",75,231,"2","5:55","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9574","shot",474,12,"2","6:40","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9534","shot",80,210,"2","7:20","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9213","shot",537,180,"2","9:18","1","Snap","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9975","shot",558,127,"2","9:20","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9570","shot",312,279,"3","0:06","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",48,115,"3","0:18","1","Snap","Non quality goal","7","David Vermirovsky","8800",,"Carter Lowe",,"Carter Lowe",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","goal",48,115,"3","0:18",,,,"7",,"8800",,"Carter Lowe",,"Carter Lowe",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9821","shot",211,35,"3","0:39","1","Snap","Non quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","10029","shot",94,103,"3","1:00","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9976","shot",534,171,"3","1:25","5","Default","Quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9575","shot",382,248,"3","2:31","1","Snap","Non quality on net","16","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8800","shot",55,118,"3","3:16","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","9580","shot",61,174,"3","6:03","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29262","8800","shot",81,184,"3","6:50","1","Snap","Quality on net","7","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","10027","shot",69,102,"1","1:08","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","8753","shot",71,204,"1","1:29","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9668","shot",167,160,"1","11:10","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -18207,16 +18217,16 @@
 "2026-27","29263","9784","goal",535,144,"2","1:37",,,,"18",,"9169",,"Weston Cameron",,"Weston Cameron",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9178","shot",494,97,"2","10:35","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","8738","shot",501,206,"2","11:12","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29263","9625","shot",533,172,"2","11:13","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","8738","shot",531,174,"2","11:13","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9625","shot",533,172,"2","11:13","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9169","shot",496,108,"2","11:31","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9169","shot",519,120,"2","11:33","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9458","shot",393,193,"2","12:31","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9242","shot",99,28,"2","14:30","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9429","shot",213,250,"2","17:04","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9178","shot",489,151,"2","19:02","2","Wrist","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29263","9040","shot",62,121,"2","19:14","2","Wrist","Quality goal","20","Oskari Ahmajarvi","9429",,"Blake Barnes",,"Blake Barnes",,"SH",,,FALSE,TRUE,FALSE,,TRUE
-"2026-27","29263","9040","goal",62,121,"2","19:14",,,,"20",,"9429",,"Blake Barnes",,"Blake Barnes",1,"SH","SH","event_fields",FALSE,TRUE,FALSE,,TRUE
+"2026-27","29263","9040","shot",62,121,"2","19:14","2","Wrist","Quality goal","20","Oskari Ahmajarvi","9429","9380","Blake Barnes","Sebastian Dell'Elce","Blake Barnes; Sebastian Dell'Elce",,"SH",,,FALSE,TRUE,FALSE,,TRUE
+"2026-27","29263","9040","goal",62,121,"2","19:14",,,,"20",,"9429","9380","Blake Barnes","Sebastian Dell'Elce","Blake Barnes; Sebastian Dell'Elce",2,"SH","SH","event_fields",FALSE,TRUE,FALSE,,TRUE
 "2026-27","29263","8950","shot",519,270,"2","19:59","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9373","shot",155,235,"2","2:37","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9501","shot",111,277,"2","5:09","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -18228,6 +18238,14 @@
 "2026-27","29263","9501","shot",138,159,"2","9:50","2","Wrist","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9457","shot",546,226,"3","0:33","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29263","9107","shot",394,244,"3","1:46","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","8950","shot",549,193,"3","10:17","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9668","shot",97,187,"3","10:49","2","Wrist","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9561","shot",206,42,"3","11:19","2","Wrist","Non quality on net","20",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9107","shot",416,277,"3","4:11","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9373","shot",63,189,"3","5:03","2","Wrist","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","8753","shot",198,121,"3","5:22","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9429","shot",201,256,"3","7:01","2","Wrist","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29263","9457","shot",391,238,"3","8:03","2","Wrist","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29264","8924","shot",126,82,"1","12:39","5","Default","Quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29264","9232","shot",137,225,"1","12:53","5","Default","Quality goal","19","David Egorov","9523","9233","Arseny Pronin","Kent Greer","Arseny Pronin; Kent Greer",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29264","9232","goal",137,225,"1","12:53",,,,"19",,"9523","9233","Arseny Pronin","Kent Greer","Arseny Pronin; Kent Greer",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
@@ -18274,61 +18292,71 @@
 "2026-27","29264","9517","shot",70,225,"2","8:50","5","Default","Non quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29264","10037","shot",55,221,"2","9:24","5","Default","Non quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29264","10037","shot",70,158,"2","9:26","5","Default","Quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10050","shot",59,131,"1","0:57","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8927","shot",308,175,"1","11:50","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","shot",526,149,"1","12:20","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9350","shot",194,236,"1","12:39","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10048","shot",81,173,"1","12:47","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9510","shot",493,162,"1","13:20","5","Default","Quality goal","13","Aleksei Medvedev","9499","10018","Josh Bonnyman","Cooper Williams","Josh Bonnyman; Cooper Williams",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9510","goal",493,162,"1","13:20",,,,"13",,"9499","10018","Josh Bonnyman","Cooper Williams","Josh Bonnyman; Cooper Williams",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9229","shot",453,118,"1","14:27","5","Default","Non quality on net","13","Matthew Koprowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9473","shot",98,151,"1","15:00","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9473","shot",101,71,"1","15:06","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9638","shot",212,139,"1","15:43","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9125","shot",546,159,"1","16:25","5","Default","Quality goal","13","Aleksei Medvedev","9502","10019","Bryson Morgan","Nick Bogas","Bryson Morgan; Nick Bogas",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29265","9125","goal",546,159,"1","16:25",,,,"13",,"9502","10019","Bryson Morgan","Nick Bogas","Bryson Morgan; Nick Bogas",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29265","10050","shot",161,261,"1","18:19","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9226","shot",147,137,"1","3:22","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8927","shot",535,87,"1","4:24","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9336","shot",401,108,"1","8:29","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9673","shot",511,161,"1","9:27","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","shot",537,144,"1","9:31","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","shot",105,41,"2","0:20","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10048","shot",539,153,"2","10:20","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9733","shot",416,207,"2","10:55","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8992","shot",540,104,"2","11:02","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9558","shot",384,197,"2","11:24","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9558","shot",390,177,"2","11:45","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9020","shot",543,170,"2","12:02","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10019","shot",310,259,"2","12:50","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9046","shot",323,29,"2","15:00","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10017","shot",93,159,"2","16:11","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10019","shot",194,206,"2","16:15","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9226","shot",539,165,"2","16:28","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9558","shot",399,258,"2","16:33","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9503","shot",115,187,"2","17:30","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9502","shot",78,150,"2","17:53","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10018","shot",113,186,"2","18:11","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","shot",90,110,"2","19:19","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","shot",64,132,"2","19:20","5","Default","Quality goal","13","Aleksei Medvedev","8927","10019","Jimmy Lombardi","Nick Bogas","Jimmy Lombardi; Nick Bogas",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9662","goal",64,132,"2","19:20",,,,"13",,"8927","10019","Jimmy Lombardi","Nick Bogas","Jimmy Lombardi; Nick Bogas",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9638","shot",393,177,"2","19:42","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9499","shot",68,178,"2","2:19","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8992","shot",483,200,"2","2:31","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8992","shot",394,180,"2","2:45","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","8731","shot",537,149,"2","2:50","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10015","shot",88,126,"2","2:59","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10015","shot",141,194,"2","3:09","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9311","shot",521,33,"2","4:39","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9046","shot",151,141,"2","5:20","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10048","shot",549,170,"2","5:46","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10048","shot",552,165,"2","5:47","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9507","shot",214,120,"2","6:25","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9638","shot",425,258,"2","6:31","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9350","shot",487,107,"2","6:42","5","Default","Quality goal","6","Trenten Bennett","9638",,"Adam Novotný",,"Adam Novotný",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9350","goal",487,107,"2","6:42",,,,"6",,"9638",,"Adam Novotný",,"Adam Novotný",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10017","shot",91,104,"2","7:32","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9311","shot",558,171,"2","7:50","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9638","shot",435,202,"2","9:28","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","9473","shot",462,231,"2","9:47","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29265","10050","shot",460,245,"2","9:58","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9823","shot",530,75,"3","0:30","5","Default","Non quality on net","8","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9285","shot",422,207,"3","1:03","5","Default","Non quality on net","8","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9540","shot",272,203,"3","1:29","5","Default","Non quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9830","shot",443,32,"3","3:55","5","Default","Non quality on net","8","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9523","shot",157,49,"3","4:49","5","Default","Non quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9232","shot",183,259,"3","4:57","5","Default","Non quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29264","9517","shot",87,183,"3","5:42","5","Default","Quality on net","19","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10050","shot",541,169,"1","0:57","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8927","shot",292,125,"1","11:50","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","shot",74,151,"1","12:20","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9350","shot",406,64,"1","12:39","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10048","shot",519,127,"1","12:47","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9510","shot",107,138,"1","13:20","5","Default","Quality goal","13","Aleksei Medvedev","9499","10018","Josh Bonnyman","Cooper Williams","Josh Bonnyman; Cooper Williams",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9510","goal",107,138,"1","13:20",,,,"13",,"9499","10018","Josh Bonnyman","Cooper Williams","Josh Bonnyman; Cooper Williams",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9229","shot",147,182,"1","14:27","5","Default","Non quality on net","13","Matthew Koprowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9473","shot",502,149,"1","15:00","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9473","shot",499,229,"1","15:06","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9638","shot",388,161,"1","15:43","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9125","shot",54,141,"1","16:25","5","Default","Quality goal","13","Aleksei Medvedev","9502","10019","Bryson Morgan","Nick Bogas","Bryson Morgan; Nick Bogas",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29265","9125","goal",54,141,"1","16:25",,,,"13",,"9502","10019","Bryson Morgan","Nick Bogas","Bryson Morgan; Nick Bogas",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29265","10050","shot",439,39,"1","18:19","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9226","shot",453,163,"1","3:22","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8927","shot",65,213,"1","4:24","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9336","shot",199,192,"1","8:29","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9673","shot",89,139,"1","9:27","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","shot",63,156,"1","9:31","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","shot",495,259,"2","0:20","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10048","shot",61,147,"2","10:20","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9733","shot",184,93,"2","10:55","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8992","shot",60,196,"2","11:02","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9558","shot",216,103,"2","11:24","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9558","shot",210,123,"2","11:45","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9020","shot",57,130,"2","12:02","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10019","shot",290,41,"2","12:50","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9046","shot",277,271,"2","15:00","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10017","shot",507,141,"2","16:11","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10019","shot",406,94,"2","16:15","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9226","shot",61,135,"2","16:28","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9558","shot",201,42,"2","16:33","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9503","shot",485,113,"2","17:30","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9502","shot",522,150,"2","17:53","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10018","shot",487,114,"2","18:11","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","shot",510,190,"2","19:19","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","shot",536,168,"2","19:20","5","Default","Quality goal","13","Aleksei Medvedev","8927","10019","Jimmy Lombardi","Nick Bogas","Jimmy Lombardi; Nick Bogas",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9662","goal",536,168,"2","19:20",,,,"13",,"8927","10019","Jimmy Lombardi","Nick Bogas","Jimmy Lombardi; Nick Bogas",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9638","shot",207,123,"2","19:42","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9499","shot",532,122,"2","2:19","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8992","shot",117,100,"2","2:31","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8992","shot",206,120,"2","2:45","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","8731","shot",63,151,"2","2:50","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10015","shot",512,174,"2","2:59","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10015","shot",459,106,"2","3:09","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9311","shot",79,267,"2","4:39","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9046","shot",449,159,"2","5:20","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10048","shot",51,130,"2","5:46","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10048","shot",48,135,"2","5:47","5","Default","Quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9507","shot",386,180,"2","6:25","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9638","shot",175,42,"2","6:31","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9350","shot",113,193,"2","6:42","5","Default","Quality goal","6","Trenten Bennett","9638",,"Adam Novotný",,"Adam Novotný",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9350","goal",113,193,"2","6:42",,,,"6",,"9638",,"Adam Novotný",,"Adam Novotný",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10017","shot",509,196,"2","7:32","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9311","shot",42,129,"2","7:50","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9638","shot",165,98,"2","9:28","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9473","shot",138,69,"2","9:47","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","10050","shot",140,55,"2","9:58","5","Default","Non quality on net","6","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9336","shot",169,227,"3","1:18","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9673","shot",74,139,"3","4:59","5","Default","Quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29265","9503","shot",42,232,"3","5:12","5","Default","Non quality on net","13","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
