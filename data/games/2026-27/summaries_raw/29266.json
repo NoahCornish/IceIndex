@@ -208,7 +208,56 @@
           "person_id": "8850"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Marc",
+          "last_name": "Chamberlin",
+          "jersey_number": "0",
+          "person_id": "6705"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Kevin",
+          "last_name": "Lahay",
+          "jersey_number": "0",
+          "person_id": "5710"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Kevin",
+          "last_name": "Lahay",
+          "jersey_number": "0",
+          "person_id": "5710"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Tom",
+          "last_name": "Fatsis",
+          "jersey_number": "0",
+          "person_id": "7369"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Connor",
+          "last_name": "Williams",
+          "jersey_number": "0",
+          "person_id": "8105"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Carl",
+          "last_name": "Friday",
+          "jersey_number": "0",
+          "person_id": "8778"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
@@ -219,8 +268,46 @@
       "visitor_team_lineup": [],
       "game_date_iso_8601": "2026-12-04T19:00:00-05:00",
       "coaches": {
-        "visitor": [],
-        "home": []
+        "visitor": [
+          {
+            "coach_id": "223",
+            "last_name": "Wilson",
+            "first_name": "Rob",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "7154"
+          },
+          {
+            "coach_id": "156",
+            "last_name": "Oke",
+            "first_name": "Mike",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5176"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "173",
+            "last_name": "Richmond",
+            "first_name": "James",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "5593"
+          },
+          {
+            "coach_id": "173",
+            "last_name": "Richmond",
+            "first_name": "James",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5593"
+          }
+        ]
       },
       "pimBench": {
         "visitor": 0,
