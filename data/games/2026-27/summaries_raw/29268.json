@@ -22,8 +22,8 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
+        "mvp1": "9498",
+        "mvp2": "9538",
         "mvp3": "9137",
         "featured_player_id": "",
         "date_played": "2026-12-04",
@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:01:43",
+        "game_clock": "00:00:00",
         "status": "3",
         "started": "1",
         "pending_final": "1",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://am.ticketmaster.com/frontenacs/",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-05 02:33:18",
+        "last_modified": "2026-12-05 02:34:10",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153683",
@@ -183,8 +183,20 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
+        {
+          "player_id": "9498",
+          "first_name": "Aleks",
+          "last_name": "Kulemin",
+          "jersey_number": "41",
+          "home": 1
+        },
+        {
+          "player_id": "9538",
+          "first_name": "Nolan",
+          "last_name": "Snyder",
+          "jersey_number": "74",
+          "home": 1
+        },
         {
           "player_id": "9137",
           "first_name": "Nolan",
@@ -1396,8 +1408,8 @@
         },
         {
           "event": "goal",
-          "x_location": "76",
-          "y_location": "172",
+          "x_location": "72",
+          "y_location": "173",
           "time": "4:56",
           "team_id": "13",
           "home": "0",
@@ -1504,7 +1516,7 @@
         },
         {
           "event": "goal",
-          "x_location": "169",
+          "x_location": "174",
           "y_location": "167",
           "time": "7:47",
           "team_id": "13",
