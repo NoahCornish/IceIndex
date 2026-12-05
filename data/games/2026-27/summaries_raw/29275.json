@@ -1628,16 +1628,16 @@
           },
           "plus": [
             {
-              "player_id": "8975",
-              "jersey_number": "4",
-              "first_name": "Kaleb",
-              "last_name": "Dietsch"
-            },
-            {
               "player_id": "9530",
               "jersey_number": "11",
               "first_name": "Reid",
               "last_name": "Hayes"
+            },
+            {
+              "player_id": "9321",
+              "jersey_number": "12",
+              "first_name": "Spencer",
+              "last_name": "Bowes"
             },
             {
               "player_id": "8977",
@@ -2135,7 +2135,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 1,
-            "plusminus": "+3",
+            "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2243,7 +2243,7 @@
             "rookie": "0",
             "goals": 3,
             "assists": 1,
-            "plusminus": "+2",
+            "plusminus": "+3",
             "pim": 0,
             "faceoff_wins": "3",
             "faceoff_attempts": "6",
