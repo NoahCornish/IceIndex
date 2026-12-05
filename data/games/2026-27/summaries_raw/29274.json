@@ -48,8 +48,8 @@
         "visiting_manager": "",
         "period": "1",
         "game_clock": "00:20:00",
-        "status": "1",
-        "started": "0",
+        "status": "2",
+        "started": "1",
         "pending_final": "0",
         "final": "0",
         "home_goal_count": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/brantford-bulldogs-tickets/artist/806495",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-05 20:17:37",
+        "last_modified": "2026-12-05 21:03:13",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153226",
@@ -101,7 +101,7 @@
       "game_date": "Saturday, December  5, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": " 4:00 PM",
+      "status_value": "In Progress (20:00 remaining in 1st)",
       "periods": {
         "1": {
           "id": "1",
