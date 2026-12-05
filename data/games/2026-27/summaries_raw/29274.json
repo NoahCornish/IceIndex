@@ -210,6 +210,14 @@
       ],
       "officialsOffIce": [
         {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Dan",
+          "last_name": "Castonguay",
+          "jersey_number": "0",
+          "person_id": "7906"
+        },
+        {
           "official_type_id": "6",
           "description": "Online Scorekeeper",
           "first_name": "Olivia",
@@ -224,6 +232,14 @@
           "last_name": "Jennings",
           "jersey_number": "0",
           "person_id": "7720"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Jim",
+          "last_name": "McDonald",
+          "jersey_number": "0",
+          "person_id": "9953"
         },
         {
           "official_type_id": "9",
