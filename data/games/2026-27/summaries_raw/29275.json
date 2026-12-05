@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "4",
-        "game_clock": "00:00:58",
+        "game_clock": "00:00:00",
         "status": "3",
         "started": "1",
         "pending_final": "1",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/ottawa-67s-tickets/artist/838347?home_away=home",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-05 22:50:29",
+        "last_modified": "2026-12-05 23:39:14",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153235",
@@ -874,10 +874,10 @@
               "last_name": "Schneid"
             },
             {
-              "player_id": "9805",
-              "jersey_number": "22",
-              "first_name": "Lucas",
-              "last_name": "Matheson"
+              "player_id": "9150",
+              "jersey_number": "17",
+              "first_name": "Patrick",
+              "last_name": "Babin"
             },
             {
               "player_id": "9534",
@@ -1084,6 +1084,18 @@
               "last_name": "Schneid"
             },
             {
+              "player_id": "10029",
+              "jersey_number": "19",
+              "first_name": "Michael",
+              "last_name": "Tang"
+            },
+            {
+              "player_id": "9805",
+              "jersey_number": "22",
+              "first_name": "Lucas",
+              "last_name": "Matheson"
+            },
+            {
               "player_id": "9534",
               "jersey_number": "37",
               "first_name": "Eamon",
@@ -1096,7 +1108,32 @@
               "last_name": "Lowe"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "8975",
+              "jersey_number": "4",
+              "first_name": "Kaleb",
+              "last_name": "Dietsch"
+            },
+            {
+              "player_id": "9516",
+              "jersey_number": "17",
+              "first_name": "Brock",
+              "last_name": "Chitaroni"
+            },
+            {
+              "player_id": "9518",
+              "jersey_number": "22",
+              "first_name": "Jack",
+              "last_name": "Johnson"
+            },
+            {
+              "player_id": "9033",
+              "jersey_number": "25",
+              "first_name": "Zach",
+              "last_name": "Houben"
+            }
+          ]
         },
         {
           "event": "goal",
@@ -1263,16 +1300,16 @@
               "last_name": "Edgar"
             },
             {
-              "player_id": "9182",
-              "jersey_number": "83",
-              "first_name": "Jonah",
-              "last_name": "McCormick"
-            },
-            {
               "player_id": "8800",
               "jersey_number": "85",
               "first_name": "Carter",
               "last_name": "Lowe"
+            },
+            {
+              "player_id": "8967",
+              "jersey_number": "89",
+              "first_name": "Dylan",
+              "last_name": "Tsherna"
             }
           ],
           "minus": [
@@ -1353,6 +1390,18 @@
               "last_name": "Schneid"
             },
             {
+              "player_id": "10029",
+              "jersey_number": "19",
+              "first_name": "Michael",
+              "last_name": "Tang"
+            },
+            {
+              "player_id": "9805",
+              "jersey_number": "22",
+              "first_name": "Lucas",
+              "last_name": "Matheson"
+            },
+            {
               "player_id": "9534",
               "jersey_number": "37",
               "first_name": "Eamon",
@@ -1365,7 +1414,32 @@
               "last_name": "Lowe"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "9522",
+              "jersey_number": "13",
+              "first_name": "Ondrej",
+              "last_name": "Ruml"
+            },
+            {
+              "player_id": "8977",
+              "jersey_number": "16",
+              "first_name": "Chase",
+              "last_name": "Yanni"
+            },
+            {
+              "player_id": "9033",
+              "jersey_number": "25",
+              "first_name": "Zach",
+              "last_name": "Houben"
+            },
+            {
+              "player_id": "9015",
+              "jersey_number": "27",
+              "first_name": "Nolan",
+              "last_name": "Jackson"
+            }
+          ]
         },
         {
           "event": "goal",
@@ -2002,10 +2076,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "OT",
-            "time_end": "4:02",
+            "time_end": "5:00",
             "saves": "24",
-            "secs": "3842",
-            "seconds": "3842",
+            "secs": "3900",
+            "seconds": "3900",
             "goals_against": "7",
             "win": "0",
             "loss": "0",
@@ -2016,7 +2090,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "64:02",
+            "secs_mmss": "65:00",
             "shots_against": 31
           }
         ],
@@ -2029,10 +2103,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "OT",
-            "time_end": "4:02",
+            "time_end": "5:00",
             "saves": "19",
-            "secs": "3842",
-            "seconds": "3842",
+            "secs": "3900",
+            "seconds": "3900",
             "goals_against": "6",
             "win": "1",
             "loss": "0",
@@ -2043,7 +2117,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "64:02",
+            "secs_mmss": "65:00",
             "shots_against": 25
           }
         ]
@@ -2082,8 +2156,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3842,
-            "time": "64:02",
+            "seconds": 3900,
+            "time": "65:00",
             "shots_against": 25,
             "goals_against": 6,
             "saves": 19,
@@ -2618,8 +2692,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3842,
-            "time": "64:02",
+            "seconds": 3900,
+            "time": "65:00",
             "shots_against": 31,
             "goals_against": 7,
             "saves": 24,
@@ -2779,7 +2853,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -4,
+            "plusminus": -3,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2833,7 +2907,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 1,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
