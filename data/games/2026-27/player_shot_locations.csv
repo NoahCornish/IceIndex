@@ -18930,6 +18930,11 @@
 "2026-27","29273","9458","shot",52,189,"1","11:54","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9107","shot",188,15,"1","14:54","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9107","shot",199,114,"1","15:03","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29273","9409","shot",109,45,"1","16:43","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29273","8706","shot",210,173,"1","16:44","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29273","9685","shot",543,186,"1","17:21","5","Default","Non quality on net","12","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29273","9625","shot",79,174,"1","18:09","5","Default","Quality goal","18","Paolo Frasca","9784",,"Stepan Kuryachenkov",,"Stepan Kuryachenkov",,"SH",,,FALSE,TRUE,FALSE,,TRUE
+"2026-27","29273","9625","goal",79,174,"1","18:09",,,,"18",,"9784",,"Stepan Kuryachenkov",,"Stepan Kuryachenkov",1,"SH","SH","event_fields",FALSE,TRUE,FALSE,,TRUE
 "2026-27","29273","9272","shot",129,240,"1","2:02","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9784","shot",57,173,"1","3:16","5","Default","Quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9389","shot",542,65,"1","4:04","5","Default","Non quality on net","12","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -18944,24 +18949,26 @@
 "2026-27","29273","9169","shot",82,249,"1","8:42","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9409","shot",84,93,"1","8:55","5","Default","Quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29273","9950","shot",504,38,"1","9:33","5","Default","Non quality on net","12","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","10172","shot",45,201,"1","0:50","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9778","shot",80,212,"1","1:16","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9509","shot",204,140,"1","10:15","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9487","shot",513,141,"1","11:33","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9806","shot",426,97,"1","12:15","5","Default","Non quality goal","4","Chase Petrova","9487",,"Brennan Huyck",,"Brennan Huyck",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9806","goal",426,97,"1","12:15",,,,"4",,"9487",,"Brennan Huyck",,"Brennan Huyck",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9782","shot",201,252,"1","12:37","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","8719","shot",511,205,"1","12:50","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9807","shot",483,189,"1","14:41","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9778","shot",207,270,"1","17:19","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9776","shot",91,155,"1","2:02","5","Default","Quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9807","shot",347,44,"1","2:55","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9780","shot",107,208,"1","3:06","5","Default","Quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9813","shot",459,227,"1","3:48","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9769","shot",216,34,"1","5:02","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9400","shot",327,63,"1","6:20","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9782","shot",215,201,"1","7:19","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29274","9399","shot",417,62,"1","8:28","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","10172","shot",555,99,"1","0:50","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9778","shot",520,88,"1","1:16","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9509","shot",396,160,"1","10:15","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9487","shot",87,159,"1","11:33","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9806","shot",174,203,"1","12:15","5","Default","Non quality goal","4","Chase Petrova","9487",,"Brennan Huyck",,"Brennan Huyck",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9806","goal",174,203,"1","12:15",,,,"4",,"9487",,"Brennan Huyck",,"Brennan Huyck",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9782","shot",399,48,"1","12:37","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","8719","shot",89,95,"1","12:50","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9807","shot",117,111,"1","14:41","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9778","shot",393,30,"1","17:19","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9779","shot",390,240,"1","17:59","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9088","shot",203,145,"1","19:11","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9776","shot",509,145,"1","2:02","5","Default","Quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9807","shot",253,256,"1","2:55","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9780","shot",493,92,"1","3:06","5","Default","Quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9813","shot",141,73,"1","3:48","5","Default","Quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9769","shot",384,266,"1","5:02","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9400","shot",273,237,"1","6:20","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9782","shot",385,99,"1","7:19","5","Default","Non quality on net","1","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29274","9399","shot",183,238,"1","8:28","5","Default","Non quality on net","4","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29275","9849","shot",479,159,"1","10:50","5","Default","Quality on net","5","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29275","9330","shot",485,159,"1","12:36","5","Default","Quality on net","5","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29275","8800","shot",75,161,"1","13:04","5","Default","Quality goal","7","Jaeden Nelson","9580","9534","William Schneid","Eamon Edgar","William Schneid; Eamon Edgar",,"PP",,,TRUE,FALSE,FALSE,,TRUE
