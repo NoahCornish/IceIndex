@@ -904,7 +904,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "11"
           },
           {
@@ -931,7 +931,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "13"
           },
           {
@@ -958,7 +958,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "15"
           },
           {
@@ -985,7 +985,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "20"
           },
           {
@@ -994,8 +994,8 @@
             "first_name": "Kaden",
             "last_name": "Schneider",
             "start": "0",
-            "position": "5",
-            "position_str": "LD",
+            "position": "6",
+            "position_str": "RD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -1012,7 +1012,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "21"
           },
           {
@@ -1020,7 +1020,7 @@
             "player_id": "9921",
             "first_name": "Luca",
             "last_name": "Santala",
-            "start": "0",
+            "start": "1",
             "position": "4",
             "position_str": "C",
             "status": "",
@@ -1039,7 +1039,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "23"
           },
           {
@@ -1066,7 +1066,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "26"
           },
           {
@@ -1093,7 +1093,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "29"
           },
           {
@@ -1101,10 +1101,10 @@
             "player_id": "8945",
             "first_name": "Tanner",
             "last_name": "Lam",
-            "start": "0",
-            "position": "2",
-            "position_str": "RW",
-            "status": "",
+            "start": "1",
+            "position": "3",
+            "position_str": "LW",
+            "status": "A",
             "rookie": "0",
             "goals": 0,
             "assists": 0,
@@ -1120,7 +1120,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "37"
           },
           {
@@ -1128,9 +1128,9 @@
             "player_id": "9648",
             "first_name": "Tommy",
             "last_name": "Kut",
-            "start": "0",
-            "position": "5",
-            "position_str": "LD",
+            "start": "1",
+            "position": "6",
+            "position_str": "RD",
             "status": "",
             "rookie": "1",
             "goals": 0,
@@ -1147,7 +1147,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "55"
           },
           {
@@ -1174,7 +1174,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "77"
           },
           {
@@ -1182,9 +1182,9 @@
             "player_id": "8947",
             "first_name": "Luca",
             "last_name": "Romano",
-            "start": "0",
-            "position": "4",
-            "position_str": "C",
+            "start": "1",
+            "position": "2",
+            "position_str": "RW",
             "status": "A",
             "rookie": "0",
             "goals": 0,
@@ -1201,7 +1201,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "86"
           },
           {
@@ -1209,7 +1209,7 @@
             "player_id": "9162",
             "first_name": "Alexander",
             "last_name": "Bilecki",
-            "start": "0",
+            "start": "1",
             "position": "5",
             "position_str": "LD",
             "status": "A",
@@ -1228,7 +1228,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "89"
           },
           {
@@ -1255,7 +1255,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "91"
           },
           {
@@ -1282,7 +1282,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "93"
           },
           {
@@ -1309,7 +1309,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "98"
           }
         ]
