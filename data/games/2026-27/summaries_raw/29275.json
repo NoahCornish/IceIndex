@@ -208,7 +208,24 @@
           "person_id": "8302"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Ryan",
+          "last_name": "Campbell",
+          "jersey_number": "0",
+          "person_id": "8107"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Jeff",
+          "last_name": "Johnston",
+          "jersey_number": "0",
+          "person_id": "5915"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
