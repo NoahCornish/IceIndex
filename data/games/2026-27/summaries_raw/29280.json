@@ -31,10 +31,10 @@
         "schedule_time": "14:00:00",
         "time_tbd": "0",
         "timezone": "America/Toronto",
-        "start_time": "",
-        "end_time": "",
+        "start_time": "14:05:00",
+        "end_time": "16:42:00",
         "forfeit": "0",
-        "shootout": "0",
+        "shootout": "2",
         "shootout_first_shooter_home": "1",
         "attendance": "8968",
         "location": "129",
@@ -47,13 +47,13 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "4",
-        "game_clock": "00:00:01",
-        "status": "2",
+        "game_clock": "00:00:00",
+        "status": "4",
         "started": "1",
         "pending_final": "0",
-        "final": "0",
+        "final": "1",
         "home_goal_count": "3",
-        "visiting_goal_count": "3",
+        "visiting_goal_count": "4",
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/london-knights-tickets/artist/829717",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-06 21:45:02",
+        "last_modified": "2026-12-06 22:02:55",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153299",
@@ -86,11 +86,11 @@
         "flo_live_event_id": "254077",
         "uses_spalk_rc": "",
         "tournament_id": "",
-        "start_time_without_seconds": "",
-        "end_time_without_seconds": "",
-        "12_hour_start_time_without_seconds": "",
-        "12_hour_end_time_without_seconds": "",
-        "length": "",
+        "start_time_without_seconds": "14:05",
+        "end_time_without_seconds": "16:42",
+        "12_hour_start_time_without_seconds": "2:05 pm",
+        "12_hour_end_time_without_seconds": "4:42 pm",
+        "length": "2:37",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,9 +99,9 @@
       "txt_shots": "Shots",
       "game_ident": "29280",
       "game_date": "Sunday, December  6, 2026",
-      "game_length": "",
-      "status_title": "Game Status",
-      "status_value": "In Progress SO",
+      "game_length": "2:37",
+      "status_title": "End",
+      "status_value": "Final SO",
       "periods": {
         "1": {
           "id": "1",
@@ -140,7 +140,7 @@
           "mandatory": "0"
         }
       },
-      "shootout": "0",
+      "shootout": "2",
       "visitor": {
         "id": "9",
         "league_id": "1",
@@ -217,7 +217,7 @@
           "goalie_id": "9189",
           "shot_order": "1",
           "goal": "1",
-          "winning_goal": "0",
+          "winning_goal": "1",
           "jersey_number": "25",
           "first_name": "Ryan",
           "last_name": "Roobroeck",
@@ -373,8 +373,10 @@
         }
       ],
       "homeShootout": 0,
-      "visitorShootout": 0,
-      "benchGoalCount": null,
+      "visitorShootout": 1,
+      "benchGoalCount": [
+        1
+      ],
       "penalties": [
         {
           "event": "penalty",
@@ -854,6 +856,40 @@
         },
         {
           "event": "penalty",
+          "time_off_formatted": "14:12",
+          "team_id": "14",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "138",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 0,
+          "minutes_formatted": "0:00",
+          "penalty_class_id": "6",
+          "penalty_class": "Game Misconduct",
+          "lang_penalty_description": "Game Misc-Unsp. Conduct",
+          "s": 852,
+          "player_penalized_info": {
+            "player_id": "10098",
+            "jersey_number": "57",
+            "team_id": "14",
+            "team_code": "LDN",
+            "first_name": "Marcus",
+            "last_name": "Nordmark"
+          },
+          "player_served_info": {
+            "player_id": "10098",
+            "jersey_number": "57",
+            "team_id": "14",
+            "team_code": "LDN",
+            "first_name": "Marcus",
+            "last_name": "Nordmark"
+          }
+        },
+        {
+          "event": "penalty",
           "time_off_formatted": "16:31",
           "team_id": "9",
           "home": "0",
@@ -926,7 +962,7 @@
           "event": "goal",
           "x_location": "94",
           "y_location": "159",
-          "time": "9:50",
+          "time": "10:16",
           "team_id": "9",
           "home": "0",
           "period_id": "1",
@@ -940,7 +976,7 @@
           "game_winning": "0",
           "game_tieing": "0",
           "scorer_goal_num": "4",
-          "s": 590,
+          "s": 616,
           "goal_scorer": {
             "player_id": "8999",
             "jersey_number": "17",
@@ -1563,12 +1599,12 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "OT",
-            "time_end": "4:59",
+            "time_end": "5:00",
             "saves": "38",
-            "secs": "3899",
-            "seconds": "3899",
+            "secs": "3900",
+            "seconds": "3900",
             "goals_against": "3",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -1577,7 +1613,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "2",
             "line": "1",
-            "secs_mmss": "64:59",
+            "secs_mmss": "65:00",
             "shots_against": 41
           }
         ],
@@ -1597,7 +1633,7 @@
             "goals_against": "3",
             "win": "0",
             "loss": "0",
-            "shootout_loss": "0",
+            "shootout_loss": "1",
             "ot_loss": "0",
             "tie": "0",
             "shutout": "0",
@@ -1615,21 +1651,21 @@
             "period_start": "3rd",
             "time_start": "18:48",
             "period_end": "OT",
-            "time_end": "4:59",
+            "time_end": "5:00",
             "saves": "6",
-            "secs": "371",
-            "seconds": "371",
+            "secs": "372",
+            "seconds": "372",
             "goals_against": "0",
             "win": "0",
             "loss": "0",
-            "shootout_loss": "0",
+            "shootout_loss": "1",
             "ot_loss": "0",
             "tie": "0",
             "shutout": "0",
             "shootout_goals_against": "2",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "06:11",
+            "secs_mmss": "06:12",
             "shots_against": 6
           }
         ]
@@ -1646,8 +1682,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3766,
-            "time": "62:46",
+            "seconds": 3767,
+            "time": "62:47",
             "shots_against": 35,
             "goals_against": 3,
             "saves": 32,
@@ -2182,8 +2218,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3899,
-            "time": "64:59",
+            "seconds": 3900,
+            "time": "65:00",
             "shots_against": 41,
             "goals_against": 3,
             "saves": 38,
@@ -2779,7 +2815,7 @@
       },
       "infCount": {
         "visitor": 8,
-        "home": 8
+        "home": 9
       },
       "shotsByPeriod": {
         "visitor": {
@@ -2814,7 +2850,7 @@
         "home": 0
       },
       "totalGoals": {
-        "visitor": 3,
+        "visitor": 4,
         "home": 3
       },
       "totalShots": {
