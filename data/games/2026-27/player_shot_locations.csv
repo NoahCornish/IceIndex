@@ -19143,8 +19143,8 @@
 "2026-27","29276","9040","shot",82,155,"1","1:01","5","Default","Quality goal","20","Ryerson Leenders","8753","9414","Callum Cheynowski","Carter Lewandowski","Callum Cheynowski; Carter Lewandowski",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9040","goal",82,155,"1","1:01",,,,"20",,"8753","9414","Callum Cheynowski","Carter Lewandowski","Callum Cheynowski; Carter Lewandowski",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9191","shot",490,219,"1","1:59","5","Default","Quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29276","9337","shot",114,134,"1","11:06","5","Default","Quality goal","20","Ryerson Leenders","9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29276","9337","goal",114,134,"1","11:06",,,,"20",,"9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29276","9337","shot",114,134,"1","11:06","5","Default","Quality goal","20","Ryerson Leenders","9373","9668","Ryerson Edgar","Joey Banas","Ryerson Edgar; Joey Banas",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29276","9337","goal",114,134,"1","11:06",,,,"20",,"9373","9668","Ryerson Edgar","Joey Banas","Ryerson Edgar; Joey Banas",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29276","9373","shot",112,73,"1","12:05","5","Default","Quality on net","20","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9725","shot",84,171,"1","12:40","5","Default","Quality on net","20","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9475","shot",498,69,"1","14:06","5","Default","Non quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -19165,6 +19165,10 @@
 "2026-27","29276","9731","shot",98,105,"1","4:52","5","Default","Quality on net","20","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9801","shot",423,40,"1","7:24","5","Default","Non quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29276","9380","shot",194,219,"1","7:58","5","Default","Non quality on net","20","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29276","8940","shot",482,189,"2","0:10","5","Default","Quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29276","9030","shot",476,153,"2","0:36","5","Default","Quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29276","9337","shot",48,117,"2","1:46","5","Default","Non quality on net","20","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29276","8940","shot",515,97,"2","2:11","5","Default","Quality on net","11","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29277","9175","shot",147,152,"1","0:46","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29277","10002","shot",418,221,"1","10:10","5","Default","Non quality on net","15","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29277","9027","shot",491,249,"1","13:13","5","Default","Non quality on net","15","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -19185,21 +19189,24 @@
 "2026-27","29277","9027","shot",495,219,"1","5:41","5","Default","Quality on net","15","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29277","10002","shot",510,93,"1","5:42","5","Default","Quality goal","15","Brady Knowling","9027","9124","Jake Crawford","Alessandro Di Iorio","Jake Crawford; Alessandro Di Iorio",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29277","10002","goal",510,93,"1","5:42",,,,"15",,"9027","9124","Jake Crawford","Alessandro Di Iorio","Jake Crawford; Alessandro Di Iorio",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9921","shot",497,85,"1","13:47","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","8947","shot",511,127,"1","13:51","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9599","shot",132,277,"1","14:37","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9370","shot",203,282,"1","14:41","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9740","shot",178,41,"1","14:50","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9740","shot",81,147,"1","15:02","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9078","shot",471,107,"1","17:34","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9480","shot",214,287,"1","18:09","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9370","shot",151,246,"1","18:17","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","10010","shot",477,153,"1","19:00","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9596","shot",124,66,"1","19:57","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9793","shot",108,80,"1","2:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9792","shot",68,150,"1","4:53","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9764","shot",114,112,"1","5:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9792","shot",108,215,"1","6:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9358","shot",127,239,"1","7:15","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","9740","shot",175,207,"1","7:49","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29278","8708","shot",285,33,"1","8:55","3","Slap","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9921","shot",103,215,"1","13:47","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","8947","shot",89,173,"1","13:51","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9599","shot",468,23,"1","14:37","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9370","shot",397,18,"1","14:41","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9740","shot",422,259,"1","14:50","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9740","shot",519,153,"1","15:02","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9078","shot",129,193,"1","17:34","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9480","shot",386,13,"1","18:09","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9370","shot",449,54,"1","18:17","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","10010","shot",123,147,"1","19:00","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9596","shot",476,234,"1","19:57","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9793","shot",492,220,"1","2:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9792","shot",532,150,"1","4:53","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9764","shot",486,188,"1","5:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9792","shot",492,85,"1","6:40","2","Wrist","Quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9358","shot",473,61,"1","7:15","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9740","shot",425,93,"1","7:49","2","Wrist","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","8708","shot",315,267,"1","8:55","3","Slap","Non quality on net","17","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9165","shot",82,176,"2","2:46","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","9747","shot",195,32,"2","3:01","2","Wrist","Non quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29278","8947","shot",133,161,"2","3:12","2","Wrist","Quality on net","10","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
