@@ -22,9 +22,9 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
-        "mvp3": "",
+        "mvp1": "9535",
+        "mvp2": "9412",
+        "mvp3": "9529",
         "featured_player_id": "",
         "date_played": "2026-12-06",
         "date_tbd": "0",
@@ -32,11 +32,11 @@
         "time_tbd": "0",
         "timezone": "America/Toronto",
         "start_time": "14:03:00",
-        "end_time": "",
+        "end_time": "16:21:00",
         "forfeit": "0",
         "shootout": "0",
         "shootout_first_shooter_home": "0",
-        "attendance": "",
+        "attendance": "2731",
         "location": "124",
         "home_coach": "",
         "home_assistant_coach1": "0",
@@ -47,10 +47,10 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:02:39",
-        "status": "2",
+        "game_clock": "00:00:00",
+        "status": "3",
         "started": "1",
-        "pending_final": "0",
+        "pending_final": "1",
         "final": "0",
         "home_goal_count": "4",
         "visiting_goal_count": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://am.ticketmaster.com/frontenacs/",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-06 21:18:47",
+        "last_modified": "2026-12-06 21:26:09",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153310",
@@ -87,10 +87,10 @@
         "uses_spalk_rc": "",
         "tournament_id": "",
         "start_time_without_seconds": "14:03",
-        "end_time_without_seconds": "",
+        "end_time_without_seconds": "16:21",
         "12_hour_start_time_without_seconds": "2:03 pm",
-        "12_hour_end_time_without_seconds": "",
-        "length": "",
+        "12_hour_end_time_without_seconds": "4:21 pm",
+        "length": "2:18",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,9 +99,9 @@
       "txt_shots": "Shots",
       "game_ident": "29279",
       "game_date": "Sunday, December  6, 2026",
-      "game_length": "",
+      "game_length": "2:18",
       "status_title": "Game Status",
-      "status_value": "In Progress (2:39 remaining in 3rd)",
+      "status_value": "End of Game",
       "periods": {
         "1": {
           "id": "1",
@@ -183,9 +183,27 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
-        null
+        {
+          "player_id": "9535",
+          "first_name": "Royden",
+          "last_name": "Smith",
+          "jersey_number": "29",
+          "home": 1
+        },
+        {
+          "player_id": "9412",
+          "first_name": "Alex",
+          "last_name": "Misiak",
+          "jersey_number": "86",
+          "home": 1
+        },
+        {
+          "player_id": "9529",
+          "first_name": "Tomas",
+          "last_name": "Pobezal",
+          "jersey_number": "10",
+          "home": 1
+        }
       ],
       "venue": "Slush Puppie Place",
       "referee1": "Aaron Neely (15)",
@@ -1269,6 +1287,12 @@
               "last_name": "Kulemin"
             },
             {
+              "player_id": "9228",
+              "jersey_number": "44",
+              "first_name": "Cole",
+              "last_name": "Zurawski"
+            },
+            {
               "player_id": "9538",
               "jersey_number": "74",
               "first_name": "Nolan",
@@ -1319,13 +1343,13 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "17:21",
+            "time_end": "16:20",
             "saves": "21",
-            "secs": "3441",
-            "seconds": "3441",
+            "secs": "3380",
+            "seconds": "3380",
             "goals_against": "4",
             "win": "0",
-            "loss": "0",
+            "loss": "1",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
@@ -1333,8 +1357,33 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "57:21",
+            "secs_mmss": "56:20",
             "shots_against": 25
+          },
+          {
+            "id": "81367",
+            "player_id": "9546",
+            "first_name": "Hagan",
+            "last_name": "Bach",
+            "period_start": "3rd",
+            "time_start": "17:21",
+            "period_end": "3rd",
+            "time_end": "20:00",
+            "saves": "1",
+            "secs": "159",
+            "seconds": "159",
+            "goals_against": "0",
+            "win": "0",
+            "loss": "1",
+            "shootout_loss": "0",
+            "ot_loss": "0",
+            "tie": "0",
+            "shutout": "0",
+            "shootout_goals_against": "0",
+            "shootout_saves": "0",
+            "line": "1",
+            "secs_mmss": "02:39",
+            "shots_against": 1
           }
         ],
         "home": [
@@ -1346,22 +1395,22 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "17:21",
-            "saves": "22",
-            "secs": "3441",
-            "seconds": "3441",
+            "time_end": "20:00",
+            "saves": "23",
+            "secs": "3600",
+            "seconds": "3600",
             "goals_against": "0",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
-            "shutout": "0",
+            "shutout": "1",
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "57:21",
-            "shots_against": 22
+            "secs_mmss": "60:00",
+            "shots_against": 23
           }
         ]
       },
@@ -1377,11 +1426,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "1",
-            "seconds": 3441,
-            "time": "57:21",
-            "shots_against": 22,
+            "seconds": 3600,
+            "time": "60:00",
+            "shots_against": 23,
             "goals_against": 0,
-            "saves": 22,
+            "saves": 23,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1644,7 +1693,7 @@
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1864,8 +1913,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "2",
-            "shots_on": "2",
+            "shots": "3",
+            "shots_on": "3",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -1913,11 +1962,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "1",
-            "seconds": 3441,
-            "time": "57:21",
-            "shots_against": 25,
+            "seconds": 3539,
+            "time": "58:59",
+            "shots_against": 26,
             "goals_against": 4,
-            "saves": 21,
+            "saves": 22,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -2022,7 +2071,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "2",
+            "shots": "3",
             "shots_on": "2",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -2260,8 +2309,8 @@
             "assists": 0,
             "plusminus": -1,
             "pim": 0,
-            "faceoff_wins": "1",
-            "faceoff_attempts": "1",
+            "faceoff_wins": "2",
+            "faceoff_attempts": "2",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2516,12 +2565,12 @@
         "visitor": {
           "1": 3,
           "2": 10,
-          "3": 9
+          "3": 10
         },
         "home": {
           "1": 6,
           "2": 10,
-          "3": 9
+          "3": 10
         }
       },
       "penaltyshots": {
@@ -2530,11 +2579,11 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 50,
-          "won": 25
+          "att": 51,
+          "won": 26
         },
         "home": {
-          "att": 50,
+          "att": 51,
           "won": 25
         }
       },
@@ -2547,12 +2596,12 @@
         "home": 4
       },
       "totalShots": {
-        "visitor": 22,
-        "home": 25
+        "visitor": 23,
+        "home": 26
       },
       "totalShotsOn": {
         "visitor": 10,
-        "home": 13
+        "home": 14
       },
       "goalsByPeriod": {
         "visitor": {
