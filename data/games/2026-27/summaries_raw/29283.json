@@ -208,7 +208,56 @@
           "person_id": "8918"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Jacob",
+          "last_name": "Ugiccioni",
+          "jersey_number": "0",
+          "person_id": "8771"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Prem",
+          "last_name": "Gupta",
+          "jersey_number": "0",
+          "person_id": "8777"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Kent",
+          "last_name": "McDonell",
+          "jersey_number": "0",
+          "person_id": "8770"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Prem",
+          "last_name": "Gupta",
+          "jersey_number": "0",
+          "person_id": "8777"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Prem",
+          "last_name": "Gupta",
+          "jersey_number": "0",
+          "person_id": "8777"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Gord",
+          "last_name": "Miles",
+          "jersey_number": "0",
+          "person_id": "8146"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
