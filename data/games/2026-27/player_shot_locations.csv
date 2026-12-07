@@ -19550,54 +19550,56 @@
 "2026-27","29281","9234","shot",39,184,"3","8:27","5","Default","Non quality on net","19","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29281","9517","shot",61,229,"3","8:29","5","Default","Non quality on net","19","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29281","9523","shot",278,291,"3","9:20","5","Default","Non quality on net","19","David Vermirovsky",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","8719","shot",501,56,"1","1:08","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9808","shot",553,95,"1","10:50","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","shot",516,166,"1","11:24","5","Default","Quality goal","4","David Egorov","9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","goal",516,166,"1","11:24",,,,"4",,"9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9396","shot",403,48,"1","12:22","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9313","shot",63,138,"1","12:50","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9825","shot",206,79,"1","13:12","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9438","shot",410,147,"1","14:45","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9680","shot",161,114,"1","16:25","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9438","shot",417,197,"1","16:49","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9313","shot",74,207,"1","18:26","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","shot",507,221,"1","2:32","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9410","shot",125,30,"1","2:50","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9408","shot",126,57,"1","6:05","5","Default","Non quality goal","8","Cruz Reznik","9313","9285","Michael Dec","Liam Beamish","Michael Dec; Liam Beamish",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29282","9408","goal",126,57,"1","6:05",,,,"8",,"9313","9285","Michael Dec","Liam Beamish","Michael Dec; Liam Beamish",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29282","9833","shot",168,94,"1","6:43","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9827","shot",70,147,"1","7:38","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9408","shot",102,154,"1","8:50","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9405","shot",81,198,"1","9:46","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9823","shot",69,219,"2","0:20","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9395","shot",441,218,"2","11:40","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9088","shot",395,153,"2","11:55","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9438","shot",396,107,"2","12:33","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9806","shot",473,96,"2","12:50","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","shot",539,128,"2","12:52","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9808","shot",466,213,"2","13:33","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9149","shot",543,164,"2","14:10","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9813","shot",438,197,"2","15:05","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9766","shot",64,135,"2","15:17","5","Default","Quality goal","8","Cruz Reznik","9361",,"Kayden Edwards",,"Kayden Edwards",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9766","goal",64,135,"2","15:17",,,,"8",,"9361",,"Kayden Edwards",,"Kayden Edwards",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","shot",517,146,"2","17:03","5","Default","Quality goal","4","David Egorov","9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9126","goal",517,146,"2","17:03",,,,"4",,"9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9766","shot",146,199,"2","18:46","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9361","shot",161,198,"2","19:17","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9417","shot",532,183,"2","2:24","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9408","shot",227,123,"2","3:28","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9408","shot",207,171,"2","3:57","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9487","shot",468,141,"2","4:16","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9417","shot",526,148,"2","5:13","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9149","shot",540,153,"2","5:15","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9806","shot",508,150,"2","6:13","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9449","shot",41,186,"2","6:46","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9830","shot",76,206,"2","7:15","5","Default","Non quality goal","8","Cruz Reznik","9829","9361","Gairin Michalski","Kayden Edwards","Gairin Michalski; Kayden Edwards",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9830","goal",76,206,"2","7:15",,,,"8",,"9829","9361","Gairin Michalski","Kayden Edwards","Gairin Michalski; Kayden Edwards",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9405","shot",479,25,"2","8:10","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9399","shot",420,189,"2","8:56","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9399","shot",402,248,"2","9:04","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29282","9825","shot",201,87,"2","9:40","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","8719","shot",99,244,"1","1:08","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9808","shot",47,205,"1","10:50","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","shot",84,134,"1","11:24","5","Default","Quality goal","4","David Egorov","9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","goal",84,134,"1","11:24",,,,"4",,"9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9396","shot",197,252,"1","12:22","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9313","shot",537,162,"1","12:50","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9825","shot",394,221,"1","13:12","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9438","shot",190,153,"1","14:45","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9680","shot",439,186,"1","16:25","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9438","shot",183,103,"1","16:49","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9313","shot",526,93,"1","18:26","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","shot",93,79,"1","2:32","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9410","shot",475,270,"1","2:50","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9408","shot",474,243,"1","6:05","5","Default","Non quality goal","8","Cruz Reznik","9313","9285","Michael Dec","Liam Beamish","Michael Dec; Liam Beamish",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29282","9408","goal",474,243,"1","6:05",,,,"8",,"9313","9285","Michael Dec","Liam Beamish","Michael Dec; Liam Beamish",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29282","9833","shot",432,206,"1","6:43","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9827","shot",530,153,"1","7:38","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9408","shot",498,146,"1","8:50","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9405","shot",519,102,"1","9:46","5","Default","Quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9823","shot",531,81,"2","0:20","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9395","shot",159,82,"2","11:40","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9088","shot",205,147,"2","11:55","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9438","shot",204,193,"2","12:33","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9806","shot",127,204,"2","12:50","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","shot",61,172,"2","12:52","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9808","shot",134,87,"2","13:33","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9149","shot",57,136,"2","14:10","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9813","shot",162,103,"2","15:05","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9766","shot",536,165,"2","15:17","5","Default","Quality goal","8","Cruz Reznik","9361",,"Kayden Edwards",,"Kayden Edwards",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9766","goal",536,165,"2","15:17",,,,"8",,"9361",,"Kayden Edwards",,"Kayden Edwards",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","shot",83,154,"2","17:03","5","Default","Quality goal","4","David Egorov","9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9126","goal",83,154,"2","17:03",,,,"4",,"9806","9366","Ryan Hedley","Luca Diplacido","Ryan Hedley; Luca Diplacido",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9766","shot",454,101,"2","18:46","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9361","shot",439,102,"2","19:17","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9149","shot",40,122,"2","19:35","5","Default","Non quality goal","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9149","goal",40,122,"2","19:35",,,,"4",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9417","shot",68,117,"2","2:24","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9408","shot",373,177,"2","3:28","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9408","shot",393,129,"2","3:57","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9487","shot",132,159,"2","4:16","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9417","shot",74,152,"2","5:13","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9149","shot",60,147,"2","5:15","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9806","shot",92,150,"2","6:13","5","Default","Quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9449","shot",559,114,"2","6:46","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9830","shot",524,94,"2","7:15","5","Default","Non quality goal","8","Cruz Reznik","9829","9361","Gairin Michalski","Kayden Edwards","Gairin Michalski; Kayden Edwards",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9830","goal",524,94,"2","7:15",,,,"8",,"9829","9361","Gairin Michalski","Kayden Edwards","Gairin Michalski; Kayden Edwards",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9405","shot",121,275,"2","8:10","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9399","shot",180,111,"2","8:56","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9399","shot",198,52,"2","9:04","5","Default","Non quality on net","4","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29282","9825","shot",399,213,"2","9:40","5","Default","Non quality on net","8","Cruz Reznik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29283","9147","shot",306,147,"1","12:29","5","Default","Non quality on net","13","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29283","9662","shot",539,165,"1","13:01","5","Default","Quality on net","13","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29283","10018","shot",538,180,"1","13:30","5","Default","Quality on net","13","Jaeden Nelson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
