@@ -24,7 +24,7 @@
         "quick_score": "0",
         "mvp1": "9126",
         "mvp2": "9806",
-        "mvp3": "8754",
+        "mvp3": "9419",
         "featured_player_id": "",
         "date_played": "2026-12-06",
         "date_tbd": "0",
@@ -47,10 +47,10 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:00:10",
-        "status": "2",
+        "game_clock": "00:00:00",
+        "status": "3",
         "started": "1",
-        "pending_final": "0",
+        "pending_final": "1",
         "final": "0",
         "home_goal_count": "5",
         "visiting_goal_count": "4",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/oshawa-generals-vs-erie-otters-oshawa-ontario-12-06-2026/event/1000650CE9D943FF?refArtist=K8vZ9171IP7&f_simplified_filter=true&f_enable_merch_slot=true",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-07 01:48:16",
+        "last_modified": "2026-12-07 02:01:22",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153833",
@@ -101,7 +101,7 @@
       "game_date": "Sunday, December  6, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (0:10 remaining in 3rd)",
+      "status_value": "End of Game",
       "periods": {
         "1": {
           "id": "1",
@@ -198,11 +198,11 @@
           "home": 1
         },
         {
-          "player_id": "8754",
-          "first_name": "David",
-          "last_name": "Egorov",
-          "jersey_number": "88",
-          "home": 0
+          "player_id": "9419",
+          "first_name": "Cruz",
+          "last_name": "Reznik",
+          "jersey_number": "72",
+          "home": 1
         }
       ],
       "venue": "Tribute Communities Centre",
@@ -670,6 +670,74 @@
             "team_code": "ER",
             "first_name": "A.J.",
             "last_name": "Gladman"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "20:00",
+          "team_id": "8",
+          "home": "0",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "101",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 0,
+          "minutes_formatted": "0:00",
+          "penalty_class_id": "5",
+          "penalty_class": "Misconduct",
+          "lang_penalty_description": "Misc-USC",
+          "s": 1200,
+          "player_penalized_info": {
+            "player_id": "9285",
+            "jersey_number": "91",
+            "team_id": "8",
+            "team_code": "ER",
+            "first_name": "Liam",
+            "last_name": "Beamish"
+          },
+          "player_served_info": {
+            "player_id": "9285",
+            "jersey_number": "91",
+            "team_id": "8",
+            "team_code": "ER",
+            "first_name": "Liam",
+            "last_name": "Beamish"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "20:00",
+          "team_id": "4",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "101",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 0,
+          "minutes_formatted": "0:00",
+          "penalty_class_id": "5",
+          "penalty_class": "Misconduct",
+          "lang_penalty_description": "Misc-USC",
+          "s": 1200,
+          "player_penalized_info": {
+            "player_id": "9438",
+            "jersey_number": "7",
+            "team_id": "4",
+            "team_code": "OSH",
+            "first_name": "Linus",
+            "last_name": "Funck"
+          },
+          "player_served_info": {
+            "player_id": "9438",
+            "jersey_number": "7",
+            "team_id": "4",
+            "team_code": "OSH",
+            "first_name": "Linus",
+            "last_name": "Funck"
           }
         }
       ],
@@ -1657,7 +1725,7 @@
             "seconds": "341",
             "goals_against": "0",
             "win": "0",
-            "loss": "0",
+            "loss": "1",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
@@ -1682,7 +1750,7 @@
             "seconds": "3132",
             "goals_against": "5",
             "win": "0",
-            "loss": "0",
+            "loss": "1",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
@@ -1703,12 +1771,12 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "19:50",
+            "time_end": "20:00",
             "saves": "24",
-            "secs": "3590",
-            "seconds": "3590",
+            "secs": "3600",
+            "seconds": "3600",
             "goals_against": "4",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -1717,7 +1785,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "59:50",
+            "secs_mmss": "60:00",
             "shots_against": 28
           }
         ]
@@ -1756,8 +1824,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "1",
-            "seconds": 3590,
-            "time": "59:50",
+            "seconds": 3600,
+            "time": "60:00",
             "shots_against": 28,
             "goals_against": 4,
             "saves": 24,
@@ -2866,8 +2934,8 @@
         "home": 11
       },
       "infCount": {
-        "visitor": 7,
-        "home": 4
+        "visitor": 8,
+        "home": 5
       },
       "shotsByPeriod": {
         "visitor": {
