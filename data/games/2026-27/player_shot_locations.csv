@@ -19747,10 +19747,12 @@
 "2026-27","29285","8802","shot",452,118,"1","0:37","5","Default","Non quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9448","shot",393,240,"1","0:58","5","Default","Non quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9165","shot",59,149,"1","10:16","5","Default","Quality on net","10","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29285","9170","shot",122,263,"1","10:18","5","Default","Non quality goal","10","Ivan Tkach-Tkachenko","9165",,"Jack LaBrash",,"Jack LaBrash",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29285","9170","goal",122,263,"1","10:18",,,,"10",,"9165",,"Jack LaBrash",,"Jack LaBrash",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29285","9124","shot",540,123,"1","3:49","5","Default","Quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29285","9170","shot",122,263,"1","10:18","5","Default","Non quality goal","10","Ivan Tkach-Tkachenko","9165","9394","Jack LaBrash","Alex Forrest","Jack LaBrash; Alex Forrest",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29285","9170","goal",122,263,"1","10:18",,,,"10",,"9165","9394","Jack LaBrash","Alex Forrest","Jack LaBrash; Alex Forrest",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29285","9162","shot",215,51,"1","10:56","5","Default","Non quality on net","10","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29285","9448","shot",531,11,"1","12:56","5","Default","Non quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9027","shot",542,165,"1","3:49","5","Default","Quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29285","9124","shot",540,123,"1","3:49","5","Default","Quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9648","shot",201,161,"1","9:04","5","Default","Non quality on net","10","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9281","shot",173,206,"1","9:36","5","Default","Non quality on net","10","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29285","9124","shot",540,111,"1","9:49","5","Default","Non quality on net","15","Jason Schaubel",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -19782,3 +19784,8 @@
 "2026-27","29286","9108","shot",45,150,"1","8:03","5","Default","Quality goal","17","Brian Cooke","9787","9740","Hamza Havusic","Jesse Debruyn","Hamza Havusic; Jesse Debruyn",,"PP",,,TRUE,FALSE,FALSE,,TRUE
 "2026-27","29286","9108","goal",45,150,"1","8:03",,,,"17",,"9787","9740","Hamza Havusic","Jesse Debruyn","Hamza Havusic; Jesse Debruyn",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29286","10171","shot",508,224,"1","8:14","5","Default","Non quality on net","14","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29286","9105","shot",176,175,"2","4:22","5","Default","Non quality on net","17",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29286","9599","shot",169,222,"2","6:56","5","Default","Non quality on net","17",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29286","9044","shot",498,272,"2","8:00","5","Default","Non quality on net","14","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29286","9111","shot",544,147,"2","8:35","5","Default","Quality on net","14","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29286","9439","shot",429,173,"2","8:45","5","Default","Non quality on net","14","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
