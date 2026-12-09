@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.etix.com/ticket/v/18541",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-21 18:41:07",
+        "last_modified": "2026-12-09 14:20:33",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153892",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Dort Financial Center",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Mac Nichol (33)",
+      "referee2": "Blake Beer (28)",
+      "linesman1": "Justin Cornell (92)",
+      "linesman2": "Kyle Hoberg (57)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Mac",
+          "last_name": "Nichol",
+          "jersey_number": "33",
+          "person_id": "7004"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Blake",
+          "last_name": "Beer",
+          "jersey_number": "28",
+          "person_id": "7625"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Justin",
+          "last_name": "Cornell",
+          "jersey_number": "92",
+          "person_id": "8088"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Kyle",
+          "last_name": "Hoberg",
+          "jersey_number": "57",
+          "person_id": "9752"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,

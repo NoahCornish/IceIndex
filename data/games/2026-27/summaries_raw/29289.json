@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://gflgardens.evenue.net/events/GH",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-23 19:34:46",
+        "last_modified": "2026-12-09 14:20:57",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153885",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "GFL Memorial Gardens",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Chad Ingalls (12)",
+      "referee2": "Matt Mannella (22)",
+      "linesman1": "Marcus Policicchio (54)",
+      "linesman2": "Nick Brunetta (90)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Chad",
+          "last_name": "Ingalls",
+          "jersey_number": "12",
+          "person_id": "8298"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Matt",
+          "last_name": "Mannella",
+          "jersey_number": "22",
+          "person_id": "7610"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Marcus",
+          "last_name": "Policicchio",
+          "jersey_number": "54",
+          "person_id": "6327"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Nick",
+          "last_name": "Brunetta",
+          "jersey_number": "90",
+          "person_id": "9707"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,
