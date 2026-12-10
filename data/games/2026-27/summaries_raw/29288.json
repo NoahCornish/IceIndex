@@ -34,7 +34,7 @@
         "start_time": "19:05:00",
         "end_time": "21:42:00",
         "forfeit": "0",
-        "shootout": "0",
+        "shootout": "1",
         "shootout_first_shooter_home": "0",
         "attendance": "2486",
         "location": "107",
@@ -48,11 +48,11 @@
         "visiting_manager": "",
         "period": "4",
         "game_clock": "00:00:00",
-        "status": "2",
+        "status": "4",
         "started": "1",
         "pending_final": "0",
-        "final": "0",
-        "home_goal_count": "3",
+        "final": "1",
+        "home_goal_count": "4",
         "visiting_goal_count": "3",
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.etix.com/ticket/v/18541",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-10 02:45:02",
+        "last_modified": "2026-12-10 02:57:55",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153892",
@@ -100,8 +100,8 @@
       "game_ident": "29288",
       "game_date": "Wednesday, December  9, 2026",
       "game_length": "2:37",
-      "status_title": "Game Status",
-      "status_value": "In Progress SO",
+      "status_title": "End",
+      "status_value": "Final SO",
       "periods": {
         "1": {
           "id": "1",
@@ -140,7 +140,7 @@
           "mandatory": "0"
         }
       },
-      "shootout": "0",
+      "shootout": "1",
       "visitor": {
         "id": "34",
         "league_id": "1",
@@ -217,7 +217,7 @@
           "goalie_id": "9809",
           "shot_order": "1",
           "goal": "1",
-          "winning_goal": "0",
+          "winning_goal": "1",
           "jersey_number": "22",
           "first_name": "Darian",
           "last_name": "Anderson",
@@ -389,9 +389,11 @@
           "person_id": "6394"
         }
       ],
-      "homeShootout": 0,
+      "homeShootout": 1,
       "visitorShootout": 0,
-      "benchGoalCount": null,
+      "benchGoalCount": {
+        "1": 1
+      },
       "penalties": [
         {
           "event": "penalty",
@@ -1333,7 +1335,7 @@
             "goals_against": "3",
             "win": "0",
             "loss": "0",
-            "shootout_loss": "0",
+            "shootout_loss": "1",
             "ot_loss": "0",
             "tie": "0",
             "shutout": "0",
@@ -1358,7 +1360,7 @@
             "secs": "3900",
             "seconds": "3900",
             "goals_against": "3",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -2553,11 +2555,11 @@
       },
       "totalGoals": {
         "visitor": 3,
-        "home": 3
+        "home": 4
       },
       "totalShots": {
         "visitor": 34,
-        "home": 37
+        "home": 38
       },
       "totalShotsOn": {
         "visitor": 12,
