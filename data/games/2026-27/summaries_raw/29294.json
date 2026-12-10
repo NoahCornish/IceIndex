@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://wfcucentre.evenue.net/event/S27/G17",
         "tickets_url_fr": "",
-        "last_modified": "2026-09-21 19:00:13",
+        "last_modified": "2026-12-10 14:17:48",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153570",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "WFCU Centre",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Mac Nichol (33)",
+      "referee2": "Brandon Flood (4)",
+      "linesman1": "Devon Gale (66)",
+      "linesman2": "Jaydon Fetter (59)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Mac",
+          "last_name": "Nichol",
+          "jersey_number": "33",
+          "person_id": "7004"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Brandon",
+          "last_name": "Flood",
+          "jersey_number": "4",
+          "person_id": "9241"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Devon",
+          "last_name": "Gale",
+          "jersey_number": "66",
+          "person_id": "8583"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Jaydon",
+          "last_name": "Fetter",
+          "jersey_number": "59",
+          "person_id": "9749"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,

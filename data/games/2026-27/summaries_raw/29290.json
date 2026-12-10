@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://barriecolts.ticketpro.ca/en/pages/BarrieColts_Games",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-06 15:03:04",
+        "last_modified": "2026-12-10 14:15:07",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153242",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Sadlon Arena",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Sean Reid (26)",
+      "referee2": "TJ Hunter (27)",
+      "linesman1": "Scott Lawson (98)",
+      "linesman2": "Justin Noble (80)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Sean",
+          "last_name": "Reid",
+          "jersey_number": "26",
+          "person_id": "5596"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "TJ",
+          "last_name": "Hunter",
+          "jersey_number": "27",
+          "person_id": "8472"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Scott",
+          "last_name": "Lawson",
+          "jersey_number": "98",
+          "person_id": "6341"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Justin",
+          "last_name": "Noble",
+          "jersey_number": "80",
+          "person_id": "7276"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,

@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/peterborough-petes-vs-oshawa-generals-peterborough-ontario-12-10-2026/event/10006507E0987601",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-27 19:35:24",
+        "last_modified": "2026-12-10 14:17:22",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153318",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Peterborough Memorial Centre",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Derek Risebrough (14)",
+      "referee2": "Luc Brzustowski (20)",
+      "linesman1": "Justine Todd (50)",
+      "linesman2": "Mason Snell (56)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Derek",
+          "last_name": "Risebrough",
+          "jersey_number": "14",
+          "person_id": "8895"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Luc",
+          "last_name": "Brzustowski",
+          "jersey_number": "20",
+          "person_id": "9704"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Justine",
+          "last_name": "Todd",
+          "jersey_number": "50",
+          "person_id": "8308"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Mason",
+          "last_name": "Snell",
+          "jersey_number": "56",
+          "person_id": "9246"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,

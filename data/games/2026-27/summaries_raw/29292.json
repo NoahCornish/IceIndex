@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.battalionhockey.com/Online/default.asp",
         "tickets_url_fr": "",
-        "last_modified": "2026-09-21 19:00:12",
+        "last_modified": "2026-12-10 14:16:33",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153704",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Boart Longyear Memorial Gardens",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Ryan Harrison (3)",
+      "referee2": "Kyle Whiteman (41)",
+      "linesman1": "David Milne (63)",
+      "linesman2": "Charlie Giesler (87)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Ryan",
+          "last_name": "Harrison",
+          "jersey_number": "3",
+          "person_id": "6620"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Kyle",
+          "last_name": "Whiteman",
+          "jersey_number": "41",
+          "person_id": "8309"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "David",
+          "last_name": "Milne",
+          "jersey_number": "63",
+          "person_id": "6580"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Charlie",
+          "last_name": "Giesler",
+          "jersey_number": "87",
+          "person_id": "8042"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,
@@ -186,8 +219,46 @@
       "visitor_team_lineup": [],
       "game_date_iso_8601": "2026-12-10T19:00:00-05:00",
       "coaches": {
-        "visitor": [],
-        "home": []
+        "visitor": [
+          {
+            "coach_id": "257",
+            "last_name": "Mann",
+            "first_name": "Troy",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "8708"
+          },
+          {
+            "coach_id": "233",
+            "last_name": "Cooper",
+            "first_name": "Kory",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "352"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "176",
+            "last_name": "Oulahen",
+            "first_name": "Ryan",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "2181"
+          },
+          {
+            "coach_id": "229",
+            "last_name": "Dennis",
+            "first_name": "Adam",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "6820"
+          }
+        ]
       },
       "pimBench": {
         "visitor": 0,

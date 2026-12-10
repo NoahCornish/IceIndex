@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://blocktickets.xyz/venue/niagara-icedogs-hockey-club",
         "tickets_url_fr": "",
-        "last_modified": "2026-09-21 19:00:12",
+        "last_modified": "2026-12-10 14:16:07",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153245",
@@ -170,12 +170,77 @@
         null
       ],
       "venue": "Meridian Centre",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Matt Boulby (18)",
+      "referee2": "Connor Mallon (7)",
+      "linesman1": "Noah Sabourin (52)",
+      "linesman2": "Adam Burnett (94)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Matt",
+          "last_name": "Boulby",
+          "jersey_number": "18",
+          "person_id": "8293"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Connor",
+          "last_name": "Mallon",
+          "jersey_number": "7",
+          "person_id": "8474"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Noah",
+          "last_name": "Sabourin",
+          "jersey_number": "52",
+          "person_id": "9714"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Adam",
+          "last_name": "Burnett",
+          "jersey_number": "94",
+          "person_id": "8295"
+        }
+      ],
       "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Brent",
+          "last_name": "Archer",
+          "jersey_number": "0",
+          "person_id": "6100"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Matt",
+          "last_name": "Hope",
+          "jersey_number": "0",
+          "person_id": "8106"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Henry",
+          "last_name": "Boozan",
+          "jersey_number": "0",
+          "person_id": "6099"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Michael",
+          "last_name": "Dyck",
+          "jersey_number": "0",
+          "person_id": "8750"
+        },
         {
           "official_type_id": "9",
           "description": "Official Scorer",
