@@ -47,9 +47,9 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "1",
-        "game_clock": "00:00:00",
-        "status": "1",
-        "started": "0",
+        "game_clock": "00:20:00",
+        "status": "2",
+        "started": "1",
         "pending_final": "0",
         "final": "0",
         "home_goal_count": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://barriecolts.ticketpro.ca/en/pages/BarrieColts_Games",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-10 14:15:07",
+        "last_modified": "2026-12-11 00:01:54",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153242",
@@ -101,7 +101,7 @@
       "game_date": "Thursday, December 10, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": " 7:00 PM",
+      "status_value": "In Progress (20:00 remaining in 1st)",
       "periods": {
         "1": {
           "id": "1",
@@ -172,7 +172,7 @@
       "venue": "Sadlon Arena",
       "referee1": "Sean Reid (26)",
       "referee2": "TJ Hunter (27)",
-      "linesman1": "Scott Lawson (98)",
+      "linesman1": "Nick Arcan (73)",
       "linesman2": "Justin Noble (80)",
       "officialsOnIce": [
         {
@@ -194,10 +194,10 @@
         {
           "official_type_id": "3",
           "description": "Linesman 1",
-          "first_name": "Scott",
-          "last_name": "Lawson",
-          "jersey_number": "98",
-          "person_id": "6341"
+          "first_name": "Nick",
+          "last_name": "Arcan",
+          "jersey_number": "73",
+          "person_id": "8040"
         },
         {
           "official_type_id": "4",
@@ -208,13 +208,117 @@
           "person_id": "7276"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Julianne",
+          "last_name": "Bouwhuis",
+          "jersey_number": "0",
+          "person_id": "7665"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Kyle",
+          "last_name": "Martin",
+          "jersey_number": "0",
+          "person_id": "7693"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Kris",
+          "last_name": "Zalewski",
+          "jersey_number": "0",
+          "person_id": "7722"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Zoe",
+          "last_name": "Leisk",
+          "jersey_number": "0",
+          "person_id": "8758"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Phil",
+          "last_name": "Leisk",
+          "jersey_number": "0",
+          "person_id": "8757"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Pete",
+          "last_name": "Fortin",
+          "jersey_number": "0",
+          "person_id": "7335"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
       "penalties": null,
       "goals": null,
-      "goalies": null,
+      "goalies": {
+        "visitor": [
+          {
+            "id": "81388",
+            "player_id": "8732",
+            "first_name": "Ryerson",
+            "last_name": "Leenders",
+            "period_start": "1st",
+            "time_start": "0:00",
+            "period_end": "1st",
+            "time_end": "0:00",
+            "saves": "0",
+            "secs": "0",
+            "seconds": "0",
+            "goals_against": "0",
+            "win": "0",
+            "loss": "0",
+            "shootout_loss": "0",
+            "ot_loss": "0",
+            "tie": "0",
+            "shutout": "0",
+            "shootout_goals_against": "0",
+            "shootout_saves": "0",
+            "line": "1",
+            "secs_mmss": "00:00",
+            "shots_against": 0
+          }
+        ],
+        "home": [
+          {
+            "id": "81387",
+            "player_id": "10102",
+            "first_name": "Matvei",
+            "last_name": "Nikonovich",
+            "period_start": "1st",
+            "time_start": "0:00",
+            "period_end": "1st",
+            "time_end": "0:00",
+            "saves": "0",
+            "secs": "0",
+            "seconds": "0",
+            "goals_against": "0",
+            "win": "0",
+            "loss": "0",
+            "shootout_loss": "0",
+            "ot_loss": "0",
+            "tie": "0",
+            "shutout": "0",
+            "shootout_goals_against": "0",
+            "shootout_saves": "0",
+            "line": "1",
+            "secs_mmss": "00:00",
+            "shots_against": 0
+          }
+        ]
+      },
       "home_team_lineup": {
         "goalies": [
           {
@@ -250,10 +354,10 @@
             "status": "",
             "rookie": "0",
             "seconds": 0,
-            "time": null,
-            "shots_against": 0,
-            "goals_against": 0,
-            "saves": 0,
+            "time": "-",
+            "shots_against": "-",
+            "goals_against": "-",
+            "saves": "-",
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -786,10 +890,10 @@
             "status": "",
             "rookie": "0",
             "seconds": 0,
-            "time": null,
-            "shots_against": 0,
-            "goals_against": 0,
-            "saves": 0,
+            "time": "-",
+            "shots_against": "-",
+            "goals_against": "-",
+            "saves": "-",
             "goals": 0,
             "assists": 0,
             "pim": 0,

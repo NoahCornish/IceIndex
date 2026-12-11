@@ -208,7 +208,56 @@
           "person_id": "8042"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Jason",
+          "last_name": "Marchand",
+          "jersey_number": "0",
+          "person_id": "7382"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Derek",
+          "last_name": "Lindeman",
+          "jersey_number": "0",
+          "person_id": "8745"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Don",
+          "last_name": "Toshack",
+          "jersey_number": "0",
+          "person_id": "6345"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Kiersten",
+          "last_name": "Maitland",
+          "jersey_number": "0",
+          "person_id": "8188"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Mike",
+          "last_name": "Brideau",
+          "jersey_number": "0",
+          "person_id": "6362"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Glen",
+          "last_name": "Campbell",
+          "jersey_number": "0",
+          "person_id": "6335"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
