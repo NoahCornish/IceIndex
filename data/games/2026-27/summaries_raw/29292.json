@@ -22,9 +22,9 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
-        "mvp3": "",
+        "mvp1": "9228",
+        "mvp2": "9525",
+        "mvp3": "9498",
         "featured_player_id": "",
         "date_played": "2026-12-10",
         "date_tbd": "0",
@@ -48,10 +48,10 @@
         "visiting_manager": "",
         "period": "3",
         "game_clock": "00:00:00",
-        "status": "3",
+        "status": "4",
         "started": "1",
-        "pending_final": "1",
-        "final": "0",
+        "pending_final": "0",
+        "final": "1",
         "home_goal_count": "2",
         "visiting_goal_count": "5",
         "home_goals_actual": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.battalionhockey.com/Online/default.asp",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-11 02:32:52",
+        "last_modified": "2026-12-11 02:37:55",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153704",
@@ -100,8 +100,8 @@
       "game_ident": "29292",
       "game_date": "Thursday, December 10, 2026",
       "game_length": "2:23",
-      "status_title": "Game Status",
-      "status_value": "End of Game",
+      "status_title": "End",
+      "status_value": "Final",
       "periods": {
         "1": {
           "id": "1",
@@ -183,9 +183,27 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
-        null
+        {
+          "player_id": "9228",
+          "first_name": "Cole",
+          "last_name": "Zurawski",
+          "jersey_number": "44",
+          "home": 0
+        },
+        {
+          "player_id": "9525",
+          "first_name": "Robin",
+          "last_name": "Kuzma",
+          "jersey_number": "91",
+          "home": 0
+        },
+        {
+          "player_id": "9498",
+          "first_name": "Aleks",
+          "last_name": "Kulemin",
+          "jersey_number": "41",
+          "home": 0
+        }
       ],
       "venue": "Boart Longyear Memorial Gardens",
       "referee1": "Ryan Harrison (3)",
