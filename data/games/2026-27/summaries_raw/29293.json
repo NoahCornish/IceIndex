@@ -47,9 +47,9 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "1",
-        "game_clock": "00:00:00",
-        "status": "1",
-        "started": "0",
+        "game_clock": "00:14:54",
+        "status": "2",
+        "started": "1",
         "pending_final": "0",
         "final": "0",
         "home_goal_count": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/peterborough-petes-vs-oshawa-generals-peterborough-ontario-12-10-2026/event/10006507E0987601",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-10 14:17:22",
+        "last_modified": "2026-12-11 00:18:17",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153318",
@@ -101,7 +101,7 @@
       "game_date": "Thursday, December 10, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": " 7:05 PM",
+      "status_value": "In Progress (14:54 remaining in 1st)",
       "periods": {
         "1": {
           "id": "1",
@@ -263,7 +263,62 @@
       "benchGoalCount": null,
       "penalties": null,
       "goals": null,
-      "goalies": null,
+      "goalies": {
+        "visitor": [
+          {
+            "id": "81394",
+            "player_id": "9419",
+            "first_name": "Cruz",
+            "last_name": "Reznik",
+            "period_start": "1st",
+            "time_start": "0:00",
+            "period_end": "1st",
+            "time_end": "5:06",
+            "saves": "1",
+            "secs": "306",
+            "seconds": "306",
+            "goals_against": "0",
+            "win": "0",
+            "loss": "0",
+            "shootout_loss": "0",
+            "ot_loss": "0",
+            "tie": "0",
+            "shutout": "0",
+            "shootout_goals_against": "0",
+            "shootout_saves": "0",
+            "line": "",
+            "secs_mmss": "05:06",
+            "shots_against": 1
+          }
+        ],
+        "home": [
+          {
+            "id": "81393",
+            "player_id": "8983",
+            "first_name": "Aleksei",
+            "last_name": "Medvedev",
+            "period_start": "1st",
+            "time_start": "0:00",
+            "period_end": "1st",
+            "time_end": "5:06",
+            "saves": "1",
+            "secs": "306",
+            "seconds": "306",
+            "goals_against": "0",
+            "win": "0",
+            "loss": "0",
+            "shootout_loss": "0",
+            "ot_loss": "0",
+            "tie": "0",
+            "shutout": "0",
+            "shootout_goals_against": "0",
+            "shootout_saves": "0",
+            "line": "",
+            "secs_mmss": "05:06",
+            "shots_against": 1
+          }
+        ]
+      },
       "home_team_lineup": {
         "goalies": [
           {
@@ -298,11 +353,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 0,
-            "time": null,
-            "shots_against": 0,
+            "seconds": 306,
+            "time": "5:06",
+            "shots_against": 1,
             "goals_against": 0,
-            "saves": 0,
+            "saves": 1,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -408,7 +463,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -493,7 +548,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
+            "shots": "1",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -516,12 +571,12 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
-            "shots_on": "0",
+            "shots": "1",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -601,8 +656,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
-            "shots_on": "0",
+            "shots": "1",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -677,8 +732,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_wins": "1",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -807,11 +862,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "1",
-            "seconds": 0,
-            "time": null,
-            "shots_against": 0,
+            "seconds": 306,
+            "time": "5:06",
+            "shots_against": 1,
             "goals_against": 0,
-            "saves": 0,
+            "saves": 1,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -970,8 +1025,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_wins": "1",
+            "faceoff_attempts": "2",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1024,8 +1079,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_wins": "1",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1299,7 +1354,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
+            "shots": "1",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -1386,10 +1441,10 @@
       },
       "shotsByPeriod": {
         "visitor": {
-          "1": 0
+          "1": 1
         },
         "home": {
-          "1": 0
+          "1": 3
         }
       },
       "penaltyshots": {
@@ -1398,12 +1453,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 0,
-          "won": 0
+          "att": 3,
+          "won": 2
         },
         "home": {
-          "att": 0,
-          "won": 0
+          "att": 3,
+          "won": 1
         }
       },
       "totalHits": {
@@ -1415,12 +1470,12 @@
         "home": 0
       },
       "totalShots": {
-        "visitor": 0,
-        "home": 0
+        "visitor": 1,
+        "home": 3
       },
       "totalShotsOn": {
         "visitor": 0,
-        "home": 0
+        "home": 2
       },
       "goalsByPeriod": {
         "visitor": {
