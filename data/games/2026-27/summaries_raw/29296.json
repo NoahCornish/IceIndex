@@ -208,7 +208,40 @@
           "person_id": "9715"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Dan",
+          "last_name": "Castonguay",
+          "jersey_number": "0",
+          "person_id": "7906"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Olivia",
+          "last_name": "Mclenon",
+          "jersey_number": "0",
+          "person_id": "9873"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Steve",
+          "last_name": "Jennings",
+          "jersey_number": "0",
+          "person_id": "7720"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Ryan",
+          "last_name": "Calbeck",
+          "jersey_number": "0",
+          "person_id": "8760"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
@@ -322,7 +355,7 @@
             "player_id": "9778",
             "first_name": "Abe",
             "last_name": "Barnett",
-            "start": "0",
+            "start": "1",
             "position": "5",
             "position_str": "LD",
             "status": "",
@@ -487,7 +520,7 @@
             "start": "0",
             "position": "5",
             "position_str": "LD",
-            "status": "",
+            "status": "A",
             "rookie": "0",
             "goals": 0,
             "assists": 0,
@@ -538,7 +571,7 @@
             "player_id": "9779",
             "first_name": "Jet",
             "last_name": "Kwajah",
-            "start": "0",
+            "start": "1",
             "position": "6",
             "position_str": "RD",
             "status": "A",
