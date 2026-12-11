@@ -32,7 +32,7 @@
         "time_tbd": "0",
         "timezone": "America/Toronto",
         "start_time": "18:36:00",
-        "end_time": "21:20:00",
+        "end_time": "21:02:00",
         "forfeit": "0",
         "shootout": "0",
         "shootout_first_shooter_home": "0",
@@ -57,7 +57,7 @@
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
-        "private_notes": "the teddy bear toss took 18 minutes to clean up. the goal was scored with 1:46 left in the second period so the remaining 1:46 was played after the second intermission.",
+        "private_notes": "TBT: 18 mins delay; goal scored with 1:46 (2nd per) so 1:46 was played intermission; EOG adjusted to 9:02",
         "league_game_notes": "",
         "home_team_notes": "",
         "visiting_team_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/london-knights-tickets/artist/829717",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-09 02:34:24",
+        "last_modified": "2026-12-11 07:27:27",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153248",
@@ -87,10 +87,10 @@
         "uses_spalk_rc": "",
         "tournament_id": "",
         "start_time_without_seconds": "18:36",
-        "end_time_without_seconds": "21:20",
+        "end_time_without_seconds": "21:02",
         "12_hour_start_time_without_seconds": "6:36 pm",
-        "12_hour_end_time_without_seconds": "9:20 pm",
-        "length": "2:44",
+        "12_hour_end_time_without_seconds": "9:02 pm",
+        "length": "2:26",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,7 +99,7 @@
       "txt_shots": "Shots",
       "game_ident": "29286",
       "game_date": "Tuesday, December  8, 2026",
-      "game_length": "2:44",
+      "game_length": "2:26",
       "status_title": "End",
       "status_value": "Final",
       "periods": {
@@ -1374,12 +1374,12 @@
             "last_name": "Cristoforo"
           },
           "assist2_player": {
-            "player_id": "9108",
-            "jersey_number": "77",
+            "player_id": "9358",
+            "jersey_number": "27",
             "team_id": "17",
             "team_code": "WSR",
-            "first_name": "Ethan",
-            "last_name": "Garden"
+            "first_name": "Andrew",
+            "last_name": "Robinson"
           },
           "plus": [
             {
@@ -1395,6 +1395,12 @@
               "last_name": "McLaughlin"
             },
             {
+              "player_id": "9358",
+              "jersey_number": "27",
+              "first_name": "Andrew",
+              "last_name": "Robinson"
+            },
+            {
               "player_id": "8778",
               "jersey_number": "28",
               "first_name": "Conor",
@@ -1405,12 +1411,6 @@
               "jersey_number": "44",
               "first_name": "Anthony",
               "last_name": "Cristoforo"
-            },
-            {
-              "player_id": "9108",
-              "jersey_number": "77",
-              "first_name": "Ethan",
-              "last_name": "Garden"
             }
           ],
           "minus": [
@@ -2867,8 +2867,8 @@
             "status": "A",
             "rookie": "0",
             "goals": 0,
-            "assists": 3,
-            "plusminus": "+5",
+            "assists": 4,
+            "plusminus": "+6",
             "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3002,8 +3002,8 @@
             "status": "C",
             "rookie": "0",
             "goals": 1,
-            "assists": 1,
-            "plusminus": "+1",
+            "assists": 0,
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "5",
             "faceoff_attempts": "8",

@@ -1,0 +1,392 @@
+{
+  "GC": {
+    "Parameters": {
+      "feed": "gc",
+      "key": "f1aa699db3d81487",
+      "game_id": "29295",
+      "client_code": "ohl",
+      "tab": "gamesummary",
+      "lang_code": "en",
+      "fmt": "json",
+      "lang_id": 1
+    },
+    "Gamesummary": {
+      "meta": {
+        "id": "29295",
+        "season_id": "88",
+        "league_id": "1",
+        "home_team": "18",
+        "visiting_team": "20",
+        "game_number": "304",
+        "game_letter": "",
+        "type_id": "",
+        "if_necessary": "0",
+        "quick_score": "0",
+        "mvp1": "",
+        "mvp2": "",
+        "mvp3": "",
+        "featured_player_id": "",
+        "date_played": "2026-12-11",
+        "date_tbd": "0",
+        "schedule_time": "19:00:00",
+        "time_tbd": "0",
+        "timezone": "America/Toronto",
+        "start_time": "",
+        "end_time": "",
+        "forfeit": "0",
+        "shootout": "0",
+        "shootout_first_shooter_home": "0",
+        "attendance": "",
+        "location": "125",
+        "home_coach": "",
+        "home_assistant_coach1": "0",
+        "home_assistant_coach2": "0",
+        "home_manager": "",
+        "visiting_coach": "",
+        "visiting_assistant_coach1": "0",
+        "visiting_assistant_coach2": "0",
+        "visiting_manager": "",
+        "period": "1",
+        "game_clock": "00:00:00",
+        "status": "1",
+        "started": "0",
+        "pending_final": "0",
+        "final": "0",
+        "home_goal_count": "0",
+        "visiting_goal_count": "0",
+        "home_goals_actual": "0",
+        "visiting_goals_actual": "0",
+        "public_notes": "",
+        "private_notes": "",
+        "league_game_notes": "",
+        "home_team_notes": "",
+        "visiting_team_notes": "",
+        "capacity": "",
+        "schedule_notes": "",
+        "schedule_notes_fr": "",
+        "home_audio_url": "https://sauga960am.ca/",
+        "home_video_url": "https://flosports.link/ohl-bram",
+        "home_webcast_url": "https://flosports.link/ohl-bram",
+        "home_audio_url_fr": "",
+        "home_video_url_fr": "",
+        "home_webcast_url_fr": "",
+        "visiting_webcast_url": "https://flosports.link/ohl-niag",
+        "visiting_video_url": "https://flosports.link/ohl-niag",
+        "visiting_audio_url": "https://mybroadcasting.streamb.online/36-WELLAND-CKYY-1780463284/streamb-popup",
+        "visiting_webcast_url_fr": "",
+        "visiting_video_url_fr": "",
+        "visiting_audio_url_fr": "",
+        "tickets_url": "https://www.ticketmaster.ca/mississauga-steelheads-tickets/artist/1753776",
+        "tickets_url_fr": "",
+        "last_modified": "2026-12-11 07:32:45",
+        "imported_id": "",
+        "created": "2026-06-15 20:06:45",
+        "htv_game_id": "1153888",
+        "flo_core_event_id": "16028501",
+        "flo_live_event_id": "254668",
+        "uses_spalk_rc": "",
+        "tournament_id": "",
+        "start_time_without_seconds": "",
+        "end_time_without_seconds": "",
+        "12_hour_start_time_without_seconds": "",
+        "12_hour_end_time_without_seconds": "",
+        "length": "",
+        "timezone_short": "EST"
+      },
+      "txt_title": "GAME SUMMARY",
+      "txt_scoring": "Scoring",
+      "txt_total": "Total",
+      "txt_shots": "Shots",
+      "game_ident": "29295",
+      "game_date": "Friday, December 11, 2026",
+      "game_length": "",
+      "status_title": "Game Status",
+      "status_value": " 7:00 PM",
+      "periods": {
+        "1": {
+          "id": "1",
+          "short_name": "1",
+          "long_name": "1st",
+          "sort_order": "1",
+          "period_id": "1",
+          "length": "1200",
+          "mandatory": "1"
+        }
+      },
+      "shootout": "0",
+      "visitor": {
+        "id": "20",
+        "league_id": "1",
+        "code": "NIAG",
+        "team_code": "NIAG",
+        "address1": "",
+        "address2": "",
+        "province": "",
+        "postal": "",
+        "country": "Niagara",
+        "phone": "",
+        "fax": "",
+        "active": "1",
+        "placeholder": "0",
+        "team_id": "20",
+        "lang_id": "1",
+        "season_id": "88",
+        "name": "Niagara IceDogs",
+        "city": "Niagara",
+        "nickname": "IceDogs",
+        "logo_caption": ""
+      },
+      "home": {
+        "id": "18",
+        "league_id": "1",
+        "code": "BRAM",
+        "team_code": "BRAM",
+        "address1": "",
+        "address2": "",
+        "province": "ON",
+        "postal": "N5P 3H4",
+        "country": "Brampton",
+        "phone": "416 653 3180",
+        "fax": "416 653 0822",
+        "active": "1",
+        "placeholder": "0",
+        "team_id": "18",
+        "lang_id": "1",
+        "season_id": "88",
+        "name": "Brampton Steelheads",
+        "city": "Brampton",
+        "nickname": "Steelheads",
+        "logo_caption": ""
+      },
+      "visitor_division": "Central Division",
+      "visitor_division_id": "2",
+      "home_division": "Central Division",
+      "home_division_id": "2",
+      "mvp_type": 1,
+      "shootoutDetail": [],
+      "mvps": [
+        null,
+        null,
+        null
+      ],
+      "venue": "CAA Centre",
+      "referee1": "Jason Faist (5)",
+      "referee2": "Andre Grougrou (30)",
+      "linesman1": "Eric Taylor (74)",
+      "linesman2": "Evan Conrod (77)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Jason",
+          "last_name": "Faist",
+          "jersey_number": "5",
+          "person_id": "6031"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Andre",
+          "last_name": "Grougrou",
+          "jersey_number": "30",
+          "person_id": "7274"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Eric",
+          "last_name": "Taylor",
+          "jersey_number": "74",
+          "person_id": "8592"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Evan",
+          "last_name": "Conrod",
+          "jersey_number": "77",
+          "person_id": "9238"
+        }
+      ],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Marc",
+          "last_name": "Chamberlin",
+          "jersey_number": "0",
+          "person_id": "6705"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Steve",
+          "last_name": "Silva",
+          "jersey_number": "0",
+          "person_id": "8787"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Kevin",
+          "last_name": "Lahay",
+          "jersey_number": "0",
+          "person_id": "5710"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Tom",
+          "last_name": "Fatsis",
+          "jersey_number": "0",
+          "person_id": "7369"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Pat",
+          "last_name": "Morrone",
+          "jersey_number": "0",
+          "person_id": "7664"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Tony",
+          "last_name": "Ditella",
+          "jersey_number": "0",
+          "person_id": "6015"
+        }
+      ],
+      "homeShootout": 0,
+      "visitorShootout": 0,
+      "benchGoalCount": null,
+      "penalties": null,
+      "goals": null,
+      "goalies": null,
+      "home_team_lineup": [],
+      "visitor_team_lineup": [],
+      "game_date_iso_8601": "2026-12-11T19:00:00-05:00",
+      "coaches": {
+        "visitor": [
+          {
+            "coach_id": "",
+            "last_name": "Grimes",
+            "first_name": "Jake",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "9717"
+          },
+          {
+            "coach_id": "198",
+            "last_name": "DeGray",
+            "first_name": "Dale",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5170"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "173",
+            "last_name": "Richmond",
+            "first_name": "James",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "5593"
+          },
+          {
+            "coach_id": "173",
+            "last_name": "Richmond",
+            "first_name": "James",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5593"
+          }
+        ]
+      },
+      "pimBench": {
+        "visitor": 0,
+        "home": 0
+      },
+      "powerPlayGoals": {
+        "visitor": 0,
+        "home": 0
+      },
+      "powerPlayCount": {
+        "visitor": 0,
+        "home": 0
+      },
+      "goalCount": {
+        "visitor": 0,
+        "home": 0
+      },
+      "assistCount": {
+        "visitor": 0,
+        "home": 0
+      },
+      "pointsCount": {
+        "visitor": 0,
+        "home": 0
+      },
+      "pimTotal": {
+        "visitor": 0,
+        "home": 0
+      },
+      "infCount": {
+        "visitor": 0,
+        "home": 0
+      },
+      "shotsByPeriod": {
+        "visitor": {
+          "1": 0
+        },
+        "home": {
+          "1": 0
+        }
+      },
+      "penaltyshots": {
+        "visitor": [],
+        "home": []
+      },
+      "totalFaceoffs": {
+        "visitor": {
+          "att": 0,
+          "won": 0
+        },
+        "home": {
+          "att": 0,
+          "won": 0
+        }
+      },
+      "totalHits": {
+        "visitor": 0,
+        "home": 0
+      },
+      "totalGoals": {
+        "visitor": 0,
+        "home": 0
+      },
+      "totalShots": {
+        "visitor": 0,
+        "home": 0
+      },
+      "totalShotsOn": {
+        "visitor": 0,
+        "home": 0
+      },
+      "goalsByPeriod": {
+        "visitor": {
+          "1": 0
+        },
+        "home": {
+          "1": 0
+        }
+      }
+    }
+  }
+}
