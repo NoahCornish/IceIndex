@@ -208,7 +208,48 @@
           "person_id": "9712"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Chris",
+          "last_name": "Oleski",
+          "jersey_number": "0",
+          "person_id": "8195"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Kegan",
+          "last_name": "Oldach",
+          "jersey_number": "0",
+          "person_id": "7390"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Dennis",
+          "last_name": "Martin",
+          "jersey_number": "0",
+          "person_id": "8182"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Megan",
+          "last_name": "Oldach",
+          "jersey_number": "0",
+          "person_id": "8432"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Tom",
+          "last_name": "Markley",
+          "jersey_number": "0",
+          "person_id": "7373"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
@@ -219,8 +260,46 @@
       "visitor_team_lineup": [],
       "game_date_iso_8601": "2026-12-12T18:00:00-05:00",
       "coaches": {
-        "visitor": [],
-        "home": []
+        "visitor": [
+          {
+            "coach_id": "",
+            "last_name": "Taylor",
+            "first_name": "Brendan",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "3165"
+          },
+          {
+            "coach_id": "166",
+            "last_name": "Drinkill",
+            "first_name": "Dave",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5295"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "266",
+            "last_name": "Mallette",
+            "first_name": "Kris",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "9079"
+          },
+          {
+            "coach_id": "146",
+            "last_name": "Brown",
+            "first_name": "Dave",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5166"
+          }
+        ]
       },
       "pimBench": {
         "visitor": 0,
