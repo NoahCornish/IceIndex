@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://am.ticketmaster.com/frontenacs/",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-21 02:48:54",
+        "last_modified": "2026-12-05 07:01:29",
         "imported_id": "",
         "created": "2026-06-15 20:06:44",
         "htv_game_id": "1153680",
@@ -532,20 +532,20 @@
             "last_name": "Hinde"
           },
           "assist1_player": {
-            "player_id": "9126",
-            "jersey_number": "10",
-            "team_id": "4",
-            "team_code": "OSH",
-            "first_name": "Brooks",
-            "last_name": "Rogowski"
-          },
-          "assist2_player": {
             "player_id": "9806",
             "jersey_number": "37",
             "team_id": "4",
             "team_code": "OSH",
             "first_name": "Ryan",
             "last_name": "Hedley"
+          },
+          "assist2_player": {
+            "player_id": "9396",
+            "jersey_number": "86",
+            "team_id": "4",
+            "team_code": "OSH",
+            "first_name": "Leo",
+            "last_name": "Laschon"
           },
           "plus": [
             {
@@ -1277,7 +1277,7 @@
           "insurance_goal": "1",
           "game_winning": "0",
           "game_tieing": "0",
-          "scorer_goal_num": "8",
+          "scorer_goal_num": "9",
           "s": 996,
           "goal_scorer": {
             "player_id": "9525",
@@ -2128,7 +2128,7 @@
             "status": "A",
             "rookie": "0",
             "goals": 1,
-            "assists": 2,
+            "assists": 1,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "2",
@@ -2398,7 +2398,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 2,
+            "assists": 3,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "0",
