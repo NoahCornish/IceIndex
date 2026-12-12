@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:11:30",
+        "game_clock": "00:05:04",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/london-knights-tickets/artist/829717",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-12 02:02:08",
+        "last_modified": "2026-12-12 02:18:12",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153328",
@@ -101,7 +101,7 @@
       "game_date": "Friday, December 11, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (11:30 remaining in 3rd)",
+      "status_value": "In Progress (5:04 remaining in 3rd)",
       "periods": {
         "1": {
           "id": "1",
@@ -1480,10 +1480,10 @@
             "period_start": "3rd",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "8:30",
+            "time_end": "14:56",
             "saves": "5",
-            "secs": "510",
-            "seconds": "510",
+            "secs": "896",
+            "seconds": "896",
             "goals_against": "0",
             "win": "0",
             "loss": "0",
@@ -1494,7 +1494,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "08:30",
+            "secs_mmss": "14:56",
             "shots_against": 5
           }
         ],
@@ -1507,10 +1507,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "8:30",
-            "saves": "23",
-            "secs": "2910",
-            "seconds": "2910",
+            "time_end": "14:56",
+            "saves": "29",
+            "secs": "3296",
+            "seconds": "3296",
             "goals_against": "0",
             "win": "0",
             "loss": "0",
@@ -1521,8 +1521,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "48:30",
-            "shots_against": 23
+            "secs_mmss": "54:56",
+            "shots_against": 29
           }
         ]
       },
@@ -1538,11 +1538,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2910,
-            "time": "48:30",
-            "shots_against": 23,
+            "seconds": 3296,
+            "time": "54:56",
+            "shots_against": 29,
             "goals_against": 0,
-            "saves": 23,
+            "saves": 29,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1588,8 +1588,8 @@
             "assists": 0,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "7",
-            "faceoff_attempts": "10",
+            "faceoff_wins": "10",
+            "faceoff_attempts": "14",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1724,7 +1724,7 @@
             "plusminus": "+1",
             "pim": 2,
             "faceoff_wins": "11",
-            "faceoff_attempts": "14",
+            "faceoff_attempts": "16",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1859,7 +1859,7 @@
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2074,8 +2074,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "1",
-            "seconds": 510,
-            "time": "8:30",
+            "seconds": 896,
+            "time": "14:56",
             "shots_against": 5,
             "goals_against": 0,
             "saves": 5,
@@ -2286,13 +2286,13 @@
             "assists": 0,
             "plusminus": -1,
             "pim": 4,
-            "faceoff_wins": "2",
-            "faceoff_attempts": "9",
+            "faceoff_wins": "4",
+            "faceoff_attempts": "13",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "4",
-            "shots_on": "2",
+            "shots": "6",
+            "shots_on": "3",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -2345,8 +2345,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "2",
-            "shots_on": "0",
+            "shots": "3",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -2372,7 +2372,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "2",
+            "shots": "3",
             "shots_on": "2",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -2426,7 +2426,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
+            "shots": "1",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -2480,8 +2480,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "4",
-            "shots_on": "2",
+            "shots": "5",
+            "shots_on": "3",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -2556,8 +2556,8 @@
             "assists": 0,
             "plusminus": -1,
             "pim": 7,
-            "faceoff_wins": "5",
-            "faceoff_attempts": "13",
+            "faceoff_wins": "7",
+            "faceoff_attempts": "16",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2677,7 +2677,7 @@
         "visitor": {
           "1": 9,
           "2": 12,
-          "3": 2
+          "3": 8
         },
         "home": {
           "1": 8,
@@ -2691,12 +2691,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 50,
-          "won": 14
+          "att": 57,
+          "won": 18
         },
         "home": {
-          "att": 50,
-          "won": 36
+          "att": 57,
+          "won": 39
         }
       },
       "totalHits": {
@@ -2708,11 +2708,11 @@
         "home": 6
       },
       "totalShots": {
-        "visitor": 23,
+        "visitor": 29,
         "home": 29
       },
       "totalShotsOn": {
-        "visitor": 9,
+        "visitor": 12,
         "home": 20
       },
       "goalsByPeriod": {
