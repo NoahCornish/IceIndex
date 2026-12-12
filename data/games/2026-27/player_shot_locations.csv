@@ -20455,10 +20455,10 @@
 "2026-27","29295","9919","shot",528,97,"1","15:40","5","Default","Non quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","10027","shot",46,130,"1","15:54","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","10028","shot",64,153,"1","16:22","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","10027","shot",94,116,"1","16:30","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","10025","shot",205,50,"1","16:30","5","Default","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9725","shot",77,153,"1","18:36","5","Default","Quality goal","20","Oskari Ahmajarvi","9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9725","goal",77,153,"1","18:36",,,,"20",,"9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29295","10027","shot",94,116,"1","16:30","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29295","9725","shot",77,153,"1","18:02","5","Default","Quality goal","20","Oskari Ahmajarvi","9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29295","9725","goal",77,153,"1","18:02",,,,"20",,"9668","8753","Joey Banas","Callum Cheynowski","Joey Banas; Callum Cheynowski",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29295","9337","shot",49,165,"1","19:38","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9457","shot",534,159,"1","19:50","5","Default","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9458","shot",463,186,"1","19:54","5","Default","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -20505,8 +20505,8 @@
 "2026-27","29295","9725","shot",100,146,"3","11:22","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","8753","shot",161,266,"3","11:33","5","Default","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","10025","shot",203,50,"3","12:05","5","Default","Non quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9190","shot",486,140,"3","13:52","5","Default","Quality goal","18","Vladislav Yermolenko","9919","9107","Geno Carcone","Carter Hicks","Geno Carcone; Carter Hicks",,"EN",,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9190","goal",486,140,"3","13:52",,,,"18",,"9919","9107","Geno Carcone","Carter Hicks","Geno Carcone; Carter Hicks",2,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
+"2026-27","29295","9190","shot",486,140,"3","13:55","5","Default","Quality goal","18","Vladislav Yermolenko","9919","9107","Geno Carcone","Carter Hicks","Geno Carcone; Carter Hicks",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29295","9190","goal",486,140,"3","13:55",,,,"18",,"9919","9107","Geno Carcone","Carter Hicks","Geno Carcone; Carter Hicks",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9784","shot",513,158,"3","14:18","5","Default","Quality goal","18","Vladislav Yermolenko","9169","9457","Weston Cameron","Peter Green","Weston Cameron; Peter Green",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9784","goal",513,158,"3","14:18",,,,"18",,"9169","9457","Weston Cameron","Peter Green","Weston Cameron; Peter Green",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9241","shot",136,202,"3","17:06","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -20517,91 +20517,96 @@
 "2026-27","29295","9337","shot",40,136,"3","7:26","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9242","shot",120,141,"3","7:34","5","Default","Quality on net","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29295","9784","shot",474,149,"4","0:23","5","Default","Quality on net","18","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9373","shot",75,123,"4","0:35","5","Default","Quality goal","20","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29295","9373","goal",75,123,"4","0:35",,,,"20",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",531,129,"1","0:40","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9222","shot",75,121,"1","1:38","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9222","shot",63,126,"1","1:39","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9765","shot",51,159,"1","10:41","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","shot",40,123,"1","12:38","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9509","shot",194,46,"1","12:43","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9020","shot",426,81,"1","15:19","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9774","shot",98,265,"1","15:53","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9769","shot",53,87,"1","16:52","5","Default","Non quality goal","1","Aleksei Medvedev","9478","9780","David Buchman","Cullen McCrate","David Buchman; Cullen McCrate",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9769","goal",53,87,"1","16:52",,,,"1",,"9478","9780","David Buchman","Cullen McCrate","David Buchman; Cullen McCrate",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9769","shot",111,81,"1","18:42","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9350","shot",385,30,"1","19:03","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",539,140,"1","19:10","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10172","shot",141,216,"1","2:19","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","shot",194,116,"1","3:00","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9478","shot",174,225,"1","3:06","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",456,214,"1","6:29","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",501,273,"1","7:34","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9350","shot",393,177,"1","7:45","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10172","shot",60,140,"1","8:01","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",494,29,"1","8:22","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",447,63,"1","9:20","5","Default","Non quality goal","6","Vilmer Salen Forsberg","9226",,"Adam Levac",,"Adam Levac",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","goal",447,63,"1","9:20",,,,"6",,"9226",,"Adam Levac",,"Adam Levac",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9780","shot",165,99,"1","9:40","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9222","shot",44,160,"1","9:49","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9765","shot",80,182,"2","0:35","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9311","shot",559,99,"2","1:15","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9774","shot",38,129,"2","1:48","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10172","shot",83,77,"2","10:00","5","Default","Non quality goal","1","Aleksei Medvedev","9509",,"George Komadoski",,"George Komadoski",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10172","goal",83,77,"2","10:00",,,,"1",,"9509",,"George Komadoski",,"George Komadoski",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",441,83,"2","11:03","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",454,145,"2","12:58","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9778","shot",166,264,"2","13:14","5","Default","Non quality goal","1","Aleksei Medvedev","9769",,"Aiden Kelly",,"Aiden Kelly",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9778","goal",166,264,"2","13:14",,,,"1",,"9769",,"Aiden Kelly",,"Aiden Kelly",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9311","shot",400,40,"2","13:23","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9020","shot",405,165,"2","14:18","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8799","shot",539,161,"2","14:30","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9476","shot",513,101,"2","14:35","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9658","shot",141,90,"2","15:02","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9942","shot",544,129,"2","15:28","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9778","shot",198,211,"2","16:47","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8799","shot",545,137,"2","19:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9476","shot",315,24,"2","19:50","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9476","shot",371,16,"2","2:20","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",519,77,"2","2:29","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9778","shot",213,104,"2","3:06","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9769","shot",58,145,"2","3:08","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9935","shot",546,125,"2","3:33","5","Default","Quality goal","6","Vilmer Salen Forsberg","9247",,"Francis Parish",,"Francis Parish",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9935","goal",546,125,"2","3:33",,,,"6",,"9247",,"Francis Parish",,"Francis Parish",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9780","shot",81,227,"2","4:08","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8799","shot",480,143,"2","4:51","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",489,77,"2","5:06","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9779","shot",183,46,"2","5:27","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",515,140,"2","5:59","5","Default","Quality goal","6","Vilmer Salen Forsberg","8731",,"Lucas Karmiris",,"Lucas Karmiris",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","goal",515,140,"2","5:59",,,,"6",,"8731",,"Lucas Karmiris",,"Lucas Karmiris",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10172","shot",94,161,"2","7:53","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","shot",82,147,"2","8:55","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9780","shot",63,94,"2","9:10","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","shot",69,136,"2","9:16","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9478","shot",197,232,"2","9:38","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9779","shot",123,207,"3","1:55","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",513,249,"3","10:37","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9226","shot",489,54,"3","11:05","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",542,141,"3","11:21","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",537,142,"3","11:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9935","shot",402,260,"3","11:59","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9769","shot",67,151,"3","13:07","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","10050","shot",513,204,"3","13:53","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",415,213,"3","14:27","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",519,137,"3","16:32","5","Default","Quality goal","6","Vilmer Salen Forsberg","9350","9558","Calum Hartnell","Matthew Perreault","Calum Hartnell; Matthew Perreault",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","goal",519,137,"3","16:32",,,,"6",,"9350","9558","Calum Hartnell","Matthew Perreault","Calum Hartnell; Matthew Perreault",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9765","shot",63,156,"3","17:42","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",476,188,"3","19:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","shot",79,68,"3","2:07","5","Default","Non quality goal","1","Aleksei Medvedev","9478","9774","David Buchman","Adam Nemec","David Buchman; Adam Nemec",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29296","9579","goal",79,68,"3","2:07",,,,"1",,"9478","9774","David Buchman","Adam Nemec","David Buchman; Adam Nemec",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",533,221,"3","3:41","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9638","shot",537,99,"3","5:02","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9558","shot",548,181,"3","5:16","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",451,105,"3","5:31","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","8992","shot",535,219,"3","5:50","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9226","shot",528,65,"3","8:28","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9558","shot",463,230,"3","8:35","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29296","9473","shot",446,70,"3","9:34","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29295","9373","shot",75,123,"4","0:35","5","Default","Quality goal","20","Oskari Ahmajarvi","9668","9376","Joey Banas","Vladislav Yermolenko","Joey Banas; Vladislav Yermolenko",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29295","9373","goal",75,123,"4","0:35",,,,"20",,"9668","9376","Joey Banas","Vladislav Yermolenko","Joey Banas; Vladislav Yermolenko",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",69,171,"1","0:40","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9222","shot",525,179,"1","1:38","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9222","shot",537,174,"1","1:39","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9765","shot",549,141,"1","10:41","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","shot",560,177,"1","12:38","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9509","shot",406,254,"1","12:43","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9020","shot",174,219,"1","15:19","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9774","shot",502,35,"1","15:53","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9769","shot",547,213,"1","16:52","5","Default","Non quality goal","1","Aleksei Medvedev","9478","9780","David Buchman","Cullen McCrate","David Buchman; Cullen McCrate",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9769","goal",547,213,"1","16:52",,,,"1",,"9478","9780","David Buchman","Cullen McCrate","David Buchman; Cullen McCrate",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9769","shot",489,219,"1","18:42","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9350","shot",215,270,"1","19:03","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",61,160,"1","19:10","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10172","shot",459,84,"1","2:19","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","shot",406,184,"1","3:00","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9478","shot",426,75,"1","3:06","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",144,86,"1","6:29","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",99,27,"1","7:34","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9350","shot",207,123,"1","7:45","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10172","shot",540,160,"1","8:01","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",106,271,"1","8:22","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",153,237,"1","9:20","5","Default","Non quality goal","6","Vilmer Salen Forsberg","9226",,"Adam Levac",,"Adam Levac",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","goal",153,237,"1","9:20",,,,"6",,"9226",,"Adam Levac",,"Adam Levac",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9780","shot",435,201,"1","9:40","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9222","shot",556,140,"1","9:49","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9765","shot",520,118,"2","0:35","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9311","shot",41,201,"2","1:15","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9774","shot",562,171,"2","1:48","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10172","shot",517,223,"2","10:00","5","Default","Non quality goal","1","Aleksei Medvedev","9509",,"George Komadoski",,"George Komadoski",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10172","goal",517,223,"2","10:00",,,,"1",,"9509",,"George Komadoski",,"George Komadoski",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",159,217,"2","11:03","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",146,155,"2","12:58","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9778","shot",434,36,"2","13:14","5","Default","Non quality goal","1","Aleksei Medvedev","9769",,"Aiden Kelly",,"Aiden Kelly",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9778","goal",434,36,"2","13:14",,,,"1",,"9769",,"Aiden Kelly",,"Aiden Kelly",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9311","shot",200,260,"2","13:23","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9020","shot",195,135,"2","14:18","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8799","shot",61,139,"2","14:30","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9476","shot",87,199,"2","14:35","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9658","shot",459,210,"2","15:02","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9942","shot",56,171,"2","15:28","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9778","shot",402,89,"2","16:47","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8799","shot",55,163,"2","19:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9476","shot",285,276,"2","19:50","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9476","shot",229,284,"2","2:20","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",81,223,"2","2:29","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9778","shot",387,196,"2","3:06","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9769","shot",542,155,"2","3:08","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9935","shot",54,175,"2","3:33","5","Default","Quality goal","6","Vilmer Salen Forsberg","9247",,"Francis Parish",,"Francis Parish",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9935","goal",54,175,"2","3:33",,,,"6",,"9247",,"Francis Parish",,"Francis Parish",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9780","shot",519,73,"2","4:08","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8799","shot",120,157,"2","4:51","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",111,223,"2","5:06","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9779","shot",417,254,"2","5:27","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",85,160,"2","5:59","5","Default","Quality goal","6","Vilmer Salen Forsberg","8731",,"Lucas Karmiris",,"Lucas Karmiris",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","goal",85,160,"2","5:59",,,,"6",,"8731",,"Lucas Karmiris",,"Lucas Karmiris",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10172","shot",506,139,"2","7:53","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","shot",518,153,"2","8:55","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9780","shot",537,206,"2","9:10","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","shot",531,164,"2","9:16","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9478","shot",403,68,"2","9:38","5","Default","Non quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9779","shot",477,93,"3","1:55","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",87,51,"3","10:37","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9226","shot",111,246,"3","11:05","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",58,159,"3","11:21","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",63,158,"3","11:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9935","shot",198,40,"3","11:59","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9769","shot",533,149,"3","13:07","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","10050","shot",87,96,"3","13:53","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",185,87,"3","14:27","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",81,163,"3","16:32","5","Default","Quality goal","6","Vilmer Salen Forsberg","9350","9558","Calum Hartnell","Matthew Perreault","Calum Hartnell; Matthew Perreault",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","goal",81,163,"3","16:32",,,,"6",,"9350","9558","Calum Hartnell","Matthew Perreault","Calum Hartnell; Matthew Perreault",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9765","shot",537,144,"3","17:42","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",124,112,"3","19:22","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","shot",521,232,"3","2:07","5","Default","Non quality goal","1","Aleksei Medvedev","9478","9774","David Buchman","Adam Nemec","David Buchman; Adam Nemec",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29296","9579","goal",521,232,"3","2:07",,,,"1",,"9478","9774","David Buchman","Adam Nemec","David Buchman; Adam Nemec",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",67,79,"3","3:41","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",63,201,"3","5:02","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9558","shot",52,119,"3","5:16","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",149,195,"3","5:31","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","8992","shot",65,81,"3","5:50","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9226","shot",72,235,"3","8:28","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9558","shot",137,70,"3","8:35","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",154,230,"3","9:34","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9552","shot",463,207,"4","0:13","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9226","shot",103,139,"4","0:35","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9478","shot",528,172,"4","2:13","5","Default","Quality on net","1","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9638","shot",79,219,"4","3:02","5","Default","Non quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29296","9473","shot",94,97,"4","4:53","5","Default","Quality on net","6","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","9810","shot",454,112,"1","0:45","5","Default","Non quality on net","34","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","9418","shot",113,194,"1","0:59","5","Default","Quality on net","9","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","9586","shot",63,129,"1","11:01","5","Default","Quality on net","9","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -20656,6 +20661,9 @@
 "2026-27","29297","8932","shot",57,165,"3","19:02","5","Default","Quality goal","9","Brady Knowling","8792",,"Rowan Topp",,"Rowan Topp",,"EN",,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","8932","goal",57,165,"3","19:02",,,,"9",,"8792",,"Rowan Topp",,"Rowan Topp",1,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
 "2026-27","29297","9142","shot",523,190,"3","19:21","5","Default","Quality on net","34","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29297","9461","shot",498,221,"3","19:31","5","Default","Quality on net","34","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29297","8963","shot",81,185,"3","19:52","5","Default","Quality goal","9",,"8964",,"Ethan Czata",,"Ethan Czata",,"EN",,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29297","8963","goal",81,185,"3","19:52",,,,"9",,"8964",,"Ethan Czata",,"Ethan Czata",1,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
 "2026-27","29297","9063","shot",202,241,"3","3:18","5","Default","Non quality on net","9","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","10034","shot",119,64,"3","4:19","5","Default","Non quality on net","9","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29297","9688","shot",157,53,"3","4:55","5","Default","Non quality on net","9","Brady Knowling",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -20714,9 +20722,9 @@
 "2026-27","29298","10010","shot",208,82,"3","15:00","5","Default","Non quality on net","10","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29298","9149","shot",464,29,"3","18:02","5","Default","Non quality on net","4","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29298","9394","shot",183,288,"3","18:23","5","Default","Non quality on net","10","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29298","8953","shot",63,171,"3","18:31","5","Default","Quality on net","10",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29298","8953","shot",74,153,"3","18:41","5","Default","Quality on net","10",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29298","9838","shot",536,159,"3","19:06","6","Tip","Quality on net","4",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29298","8953","shot",63,171,"3","18:31","5","Default","Quality on net","10","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29298","8953","shot",74,153,"3","18:41","5","Default","Quality on net","10","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29298","9838","shot",536,159,"3","19:06","6","Tip","Quality on net","4","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29298","9088","shot",491,66,"3","2:07","5","Default","Non quality on net","4","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29298","9400","shot",469,126,"3","2:48","5","Default","Quality on net","4","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29298","9078","shot",122,228,"3","3:00","5","Default","Quality on net","10","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -20950,7 +20958,9 @@
 "2026-27","29302","9980","shot",546,126,"2","7:24","5","Default","Quality on net","11","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9203","shot",152,31,"2","9:10","5","Default","Non quality on net","12","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9200","shot",81,148,"2","9:39","5","Default","Quality on net","12","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29302","9022","shot",147,69,"3","12:52","5","Default","Non quality on net","12","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9367","shot",525,208,"3","2:48","5","Default","Non quality on net","11","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9549","shot",168,76,"3","4:02","5","Default","Non quality on net","12","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9800","shot",549,135,"3","4:39","5","Default","Quality on net","11","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29302","9800","shot",534,116,"3","4:40","5","Default","Quality on net","11","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29302","9436","shot",498,135,"3","8:26","5","Default","Quality on net","11","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
