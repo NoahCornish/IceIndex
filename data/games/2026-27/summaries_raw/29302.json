@@ -208,7 +208,32 @@
           "person_id": "8971"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Liam",
+          "last_name": "Love",
+          "jersey_number": "0",
+          "person_id": "8761"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Remy",
+          "last_name": "Pieper",
+          "jersey_number": "0",
+          "person_id": "9941"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Liam",
+          "last_name": "Love",
+          "jersey_number": "0",
+          "person_id": "8761"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
