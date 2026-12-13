@@ -992,9 +992,64 @@
               "jersey_number": "19",
               "first_name": "Timo",
               "last_name": "Kazda"
+            },
+            {
+              "player_id": "9063",
+              "jersey_number": "21",
+              "first_name": "Grant",
+              "last_name": "Spada"
+            },
+            {
+              "player_id": "10036",
+              "jersey_number": "28",
+              "first_name": "Carter",
+              "last_name": "Kucher"
+            },
+            {
+              "player_id": "9418",
+              "jersey_number": "77",
+              "first_name": "Jaakko",
+              "last_name": "Wycisk"
+            },
+            {
+              "player_id": "9586",
+              "jersey_number": "81",
+              "first_name": "Illia",
+              "last_name": "Shybinskyi"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "9336",
+              "jersey_number": "7",
+              "first_name": "James",
+              "last_name": "Paul"
+            },
+            {
+              "player_id": "9507",
+              "jersey_number": "14",
+              "first_name": "Luka",
+              "last_name": "Graziano"
+            },
+            {
+              "player_id": "10017",
+              "jersey_number": "15",
+              "first_name": "Anton",
+              "last_name": "Stackow"
+            },
+            {
+              "player_id": "9662",
+              "jersey_number": "22",
+              "first_name": "Darian",
+              "last_name": "Anderson"
+            },
+            {
+              "player_id": "9673",
+              "jersey_number": "44",
+              "first_name": "Carter",
+              "last_name": "Beauchesne"
+            }
+          ]
         },
         {
           "event": "goal",
@@ -1032,14 +1087,26 @@
             "last_name": "Tessier"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9230",
+            "jersey_number": "88",
+            "team_id": "13",
+            "team_code": "FLNT",
+            "first_name": "Ryland",
+            "last_name": "Cunningham"
           },
           "plus": [
+            {
+              "player_id": "10019",
+              "jersey_number": "2",
+              "first_name": "Nick",
+              "last_name": "Bogas"
+            },
+            {
+              "player_id": "9336",
+              "jersey_number": "7",
+              "first_name": "James",
+              "last_name": "Paul"
+            },
             {
               "player_id": "9229",
               "jersey_number": "81",
@@ -1051,9 +1118,46 @@
               "jersey_number": "86",
               "first_name": "Charlie",
               "last_name": "Murata"
+            },
+            {
+              "player_id": "9230",
+              "jersey_number": "88",
+              "first_name": "Ryland",
+              "last_name": "Cunningham"
             }
           ],
-          "minus": []
+          "minus": [
+            {
+              "player_id": "9063",
+              "jersey_number": "21",
+              "first_name": "Grant",
+              "last_name": "Spada"
+            },
+            {
+              "player_id": "9418",
+              "jersey_number": "77",
+              "first_name": "Jaakko",
+              "last_name": "Wycisk"
+            },
+            {
+              "player_id": "9586",
+              "jersey_number": "81",
+              "first_name": "Illia",
+              "last_name": "Shybinskyi"
+            },
+            {
+              "player_id": "8968",
+              "jersey_number": "86",
+              "first_name": "Joshua",
+              "last_name": "Avery"
+            },
+            {
+              "player_id": "9160",
+              "jersey_number": "96",
+              "first_name": "Carter",
+              "last_name": "Stevens"
+            }
+          ]
         }
       ],
       "goalies": {
@@ -1222,7 +1326,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+2",
+            "plusminus": "+3",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1384,7 +1488,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -1,
+            "plusminus": -2,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1411,7 +1515,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1438,7 +1542,7 @@
             "rookie": "0",
             "goals": 1,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1492,7 +1596,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 1,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "8",
             "faceoff_attempts": "15",
@@ -1653,8 +1757,8 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
-            "plusminus": -2,
+            "assists": 1,
+            "plusminus": -1,
             "pim": 2,
             "faceoff_wins": "1",
             "faceoff_attempts": "1",
@@ -2082,7 +2186,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": "+1",
             "pim": 5,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2163,7 +2267,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -1,
+            "plusminus": -2,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2217,7 +2321,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 1,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "2",
             "faceoff_attempts": "2",
@@ -2295,11 +2399,11 @@
       },
       "assistCount": {
         "visitor": 3,
-        "home": 4
+        "home": 5
       },
       "pointsCount": {
         "visitor": 6,
-        "home": 7
+        "home": 8
       },
       "pimTotal": {
         "visitor": 9,
