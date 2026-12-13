@@ -208,7 +208,40 @@
           "person_id": "9710"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Dan",
+          "last_name": "Mallion",
+          "jersey_number": "0",
+          "person_id": "6314"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Julianne",
+          "last_name": "Bouwhuis",
+          "jersey_number": "0",
+          "person_id": "7665"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Zoe",
+          "last_name": "Leisk",
+          "jersey_number": "0",
+          "person_id": "8758"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Pete",
+          "last_name": "Fortin",
+          "jersey_number": "0",
+          "person_id": "7335"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,

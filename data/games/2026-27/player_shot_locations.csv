@@ -20998,6 +20998,8 @@
 "2026-27","29304","10051","shot",104,73,"2","10:38","5","Default","Quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","9833","shot",491,187,"2","11:49","5","Default","Quality on net","8","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","8774","shot",114,231,"2","12:58","5","Default","Non quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29304","9408","shot",548,243,"2","17:43","5","Default","Non quality goal","8","Stepan Shurygin","9313","9166","Michael Dec","Evan Headrick","Michael Dec; Evan Headrick",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29304","9408","goal",548,243,"2","17:43",,,,"8",,"9313","9166","Michael Dec","Evan Headrick","Michael Dec; Evan Headrick",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29304","9815","shot",46,117,"2","4:12","5","Default","Non quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","9461","shot",43,160,"2","4:25","5","Default","Quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","9833","shot",512,187,"2","5:05","5","Default","Quality on net","8","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -21007,19 +21009,43 @@
 "2026-27","29304","9142","shot",65,159,"2","7:36","5","Default","Quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","9142","shot",39,161,"2","7:37","5","Default","Quality on net","34","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29304","9313","shot",530,63,"2","9:37","5","Default","Non quality on net","8","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9229","shot",100,189,"1","10:51","5","Default","Quality goal","13","Ben Hrebik","9499",,"Josh Bonnyman",,"Josh Bonnyman",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9229","goal",100,189,"1","10:51",,,,"13",,"9499",,"Josh Bonnyman",,"Josh Bonnyman",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9662","shot",123,90,"1","12:15","5","Default","Quality goal","13","Ben Hrebik","9673","10018","Carter Beauchesne","Cooper Williams","Carter Beauchesne; Cooper Williams",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9662","goal",123,90,"1","12:15",,,,"13",,"9673","10018","Carter Beauchesne","Cooper Williams","Carter Beauchesne; Cooper Williams",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9502","shot",89,231,"1","12:29","5","Default","Non quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","10033","shot",381,127,"1","13:02","5","Default","Non quality on net","9","Mason Courville",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9482","shot",107,247,"1","13:14","5","Default","Non quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","10019","shot",168,43,"1","13:59","5","Default","Non quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9502","shot",46,166,"1","14:05","5","Default","Quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9125","shot",45,147,"1","14:18","5","Default","Quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9046","shot",213,22,"1","15:49","5","Default","Non quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9125","shot",56,153,"1","15:54","5","Default","Quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9503","shot",69,164,"1","16:06","5","Default","Quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9230","shot",130,215,"1","16:41","5","Default","Quality on net","13","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","10034","shot",417,130,"1","4:44","5","Default","Non quality on net","9","Mason Courville",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","8964","shot",500,73,"1","5:55","5","Default","Quality on net","9","Mason Courville",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","8963","shot",534,190,"1","5:58","5","Default","Quality goal","9","Mason Courville","8964","8932","Ethan Czata","Owen Griffin","Ethan Czata; Owen Griffin",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","8963","goal",534,190,"1","5:58",,,,"9",,"8964","8932","Ethan Czata","Owen Griffin","Ethan Czata; Owen Griffin",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","9662","shot",45,182,"1","6:29","5","Default","Non quality on net","13","Ben Hrebik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29305","9507","shot",205,147,"1","7:34","5","Default","Non quality on net","13","Ben Hrebik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29305","9147","shot",250,234,"1","7:54","5","Default","Non quality on net","13",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","9147","shot",250,234,"1","7:54","5","Default","Non quality on net","13","Ben Hrebik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29305","8963","shot",392,63,"1","8:31","5","Default","Non quality on net","9","Mason Courville",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9540","shot",401,57,"1","10:01","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","8987","shot",498,158,"1","10:27","2","Wrist","Quality goal","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","8987","goal",498,158,"1","10:27",,,,"19",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9373","shot",122,177,"1","12:59","2","Wrist","Quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9514","shot",475,135,"1","13:44","2","Wrist","Quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","10037","shot",469,33,"1","16:16","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9523","shot",501,278,"1","16:47","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9514","shot",445,97,"1","17:41","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","9540","shot",387,69,"1","3:08","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29306","10111","shot",519,151,"1","3:12","2","Wrist","Quality goal","19","Connor Haffner","9540",,"Carter Kunopaski",,"Carter Kunopaski",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29306","10111","goal",519,151,"1","3:12",,,,"19",,"9540",,"Carter Kunopaski",,"Carter Kunopaski",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","10111","shot",519,151,"1","3:12","2","Wrist","Quality goal","19","Connor Haffner","9665","9540","Lincoln Edwards","Carter Kunopaski","Lincoln Edwards; Carter Kunopaski",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","10111","goal",519,151,"1","3:12",,,,"19",,"9665","9540","Lincoln Edwards","Carter Kunopaski","Lincoln Edwards; Carter Kunopaski",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","9378","shot",133,143,"1","4:52","2","Wrist","Quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","10176","shot",55,173,"1","5:20","2","Wrist","Quality goal","20","Cole Vreugdenhil","9725","9668","Jared Langdon","Joey Banas","Jared Langdon; Joey Banas",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","10176","goal",55,173,"1","5:20",,,,"20",,"9725","9668","Jared Langdon","Joey Banas","Jared Langdon; Joey Banas",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","9378","shot",75,146,"1","7:45","2","Wrist","Quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29306","9561","shot",202,243,"1","7:54","2","Wrist","Non quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9561","shot",202,243,"1","7:52","2","Wrist","Non quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29306","10025","shot",242,46,"1","8:00","2","Wrist","Non quality on net","20","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29306","9523","shot",299,152,"1","9:57","2","Wrist","Non quality on net","19","Connor Haffner",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
