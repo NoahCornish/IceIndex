@@ -268,7 +268,7 @@
             "player_id": "8780",
             "first_name": "Ty",
             "last_name": "Henry",
-            "start": "0",
+            "start": "1",
             "position": "5",
             "position_str": "LD",
             "status": "",
@@ -349,7 +349,7 @@
             "player_id": "9404",
             "first_name": "Tristen",
             "last_name": "Trevino",
-            "start": "0",
+            "start": "1",
             "position": "6",
             "position_str": "RD",
             "status": "C",
@@ -376,7 +376,7 @@
             "player_id": "9766",
             "first_name": "Jack",
             "last_name": "Torr",
-            "start": "0",
+            "start": "1",
             "position": "2",
             "position_str": "RW",
             "status": "",
@@ -457,7 +457,7 @@
             "player_id": "9833",
             "first_name": "Luka",
             "last_name": "Arkko",
-            "start": "0",
+            "start": "1",
             "position": "3",
             "position_str": "LW",
             "status": "",
@@ -530,7 +530,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "25"
           },
           {
@@ -557,7 +557,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "27"
           },
           {
@@ -584,7 +584,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "29"
           },
           {
@@ -611,7 +611,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "34"
           },
           {
@@ -638,7 +638,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "73"
           },
           {
@@ -646,7 +646,7 @@
             "player_id": "9410",
             "first_name": "Jake",
             "last_name": "Murray",
-            "start": "0",
+            "start": "1",
             "position": "4",
             "position_str": "C",
             "status": "",
@@ -665,7 +665,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "80"
           },
           {
@@ -692,7 +692,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "89"
           },
           {
@@ -719,7 +719,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "91"
           },
           {
@@ -746,7 +746,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "92"
           }
         ]
