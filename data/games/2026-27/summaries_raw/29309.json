@@ -219,8 +219,46 @@
       "visitor_team_lineup": [],
       "game_date_iso_8601": "2026-12-13T18:05:00-05:00",
       "coaches": {
-        "visitor": [],
-        "home": []
+        "visitor": [
+          {
+            "coach_id": "58",
+            "last_name": "Walters",
+            "first_name": "Greg",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "4761"
+          },
+          {
+            "coach_id": "84",
+            "last_name": "Bowler",
+            "first_name": "Bill",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "4785"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "122",
+            "last_name": "Hunt",
+            "first_name": "Roger",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5007"
+          },
+          {
+            "coach_id": "",
+            "last_name": "Walser",
+            "first_name": "Derrick",
+            "description": "Interim Coach",
+            "person_role_id": "9",
+            "roster": "1",
+            "person_id": "9994"
+          }
+        ]
       },
       "pimBench": {
         "visitor": 0,
