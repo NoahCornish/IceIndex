@@ -21264,9 +21264,9 @@
 "2026-27","29307","9539","shot",123,69,"3","12:57","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9661","shot",104,285,"3","13:24","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9661","shot",216,142,"3","15:29","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29307","8924","shot",122,217,"3","19:05","5","Default","Quality goal","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29307","8924","goal",122,217,"3","19:05",,,,"19",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29307","10037","shot",127,51,"3","19:13","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","8924","shot",122,217,"3","19:04","5","Default","Quality goal","19","Vilmer Salen Forsberg","9233","9517","Kent Greer","Cam Warren","Kent Greer; Cam Warren",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","8924","goal",122,217,"3","19:04",,,,"19",,"9233","9517","Kent Greer","Cam Warren","Kent Greer; Cam Warren",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","10037","shot",127,51,"3","19:12","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9141","shot",519,166,"3","3:11","5","Default","Quality on net","1","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9234","shot",156,109,"3","3:43","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","10037","shot",117,165,"3","4:04","5","Default","Quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -21274,28 +21274,32 @@
 "2026-27","29307","9233","shot",150,211,"3","5:26","5","Default","Non quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9665","shot",104,151,"3","7:09","5","Default","Quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29307","9658","shot",465,117,"3","9:46","5","Default","Quality on net","1","Mike McIvor",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9884","shot",447,118,"1","12:13","3","Slap","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9130","shot",161,240,"1","13:42","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9424","shot",448,55,"1","13:57","3","Slap","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9833","shot",62,156,"1","15:21","6","Tip","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","8920","shot",499,172,"1","16:47","2","Wrist","Quality goal","14","David Egorov","8991","9884","Carson Harmer","Thomas Zocco","Carson Harmer; Thomas Zocco",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","8920","goal",499,172,"1","16:47",,,,"14",,"8991","9884","Carson Harmer","Thomas Zocco","Carson Harmer; Thomas Zocco",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9883","shot",512,156,"1","17:42","5","Default","Quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9766","shot",127,56,"1","18:09","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9823","shot",195,103,"1","18:25","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9833","shot",87,129,"1","18:31","5","Default","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9823","shot",114,87,"1","18:47","1","Snap","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9044","shot",554,106,"1","19:51","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9333","shot",447,79,"1","2:59","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9884","shot",539,85,"1","4:51","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9111","shot",461,106,"1","5:24","2","Wrist","Quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9044","shot",412,103,"1","6:22","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","8780","shot",161,65,"1","7:58","3","Slap","Non quality goal","8","Arvin Jaswal","9832","9313","Colin Kennedy","Michael Dec","Colin Kennedy; Michael Dec",,"PP",,,TRUE,FALSE,FALSE,,TRUE
-"2026-27","29308","8780","goal",161,65,"1","7:58",,,,"8",,"9832","9313","Colin Kennedy","Michael Dec","Colin Kennedy; Michael Dec",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29308","9833","shot",69,215,"1","8:44","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9405","shot",188,61,"1","8:49","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9130","shot",190,250,"1","9:04","3","Slap","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29308","9439","shot",399,251,"1","9:58","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","9523","shot",59,135,"4","0:10","5","Default","Quality on net","19","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","9539","shot",53,141,"4","1:53","5","Default","Quality goal","19","Vilmer Salen Forsberg","9661","9517","Zach Nyman","Cam Warren","Zach Nyman; Cam Warren",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29307","9539","goal",53,141,"4","1:53",,,,"19",,"9661","9517","Zach Nyman","Cam Warren","Zach Nyman; Cam Warren",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9884","shot",153,182,"1","12:13","3","Slap","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9130","shot",439,60,"1","13:42","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9424","shot",152,245,"1","13:57","3","Slap","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9833","shot",538,144,"1","15:21","6","Tip","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","8920","shot",101,128,"1","16:47","2","Wrist","Quality goal","14","David Egorov","8991","9884","Carson Harmer","Thomas Zocco","Carson Harmer; Thomas Zocco",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","8920","goal",101,128,"1","16:47",,,,"14",,"8991","9884","Carson Harmer","Thomas Zocco","Carson Harmer; Thomas Zocco",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9883","shot",88,144,"1","17:42","5","Default","Quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9766","shot",473,244,"1","18:09","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9823","shot",405,197,"1","18:25","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9833","shot",513,171,"1","18:31","5","Default","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9823","shot",486,213,"1","18:47","1","Snap","Quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9044","shot",46,194,"1","19:51","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9333","shot",153,221,"1","2:59","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9884","shot",61,215,"1","4:51","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9111","shot",139,194,"1","5:24","2","Wrist","Quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9044","shot",188,197,"1","6:22","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","8780","shot",439,235,"1","7:58","3","Slap","Non quality goal","8","Arvin Jaswal","9832","9313","Colin Kennedy","Michael Dec","Colin Kennedy; Michael Dec",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29308","8780","goal",439,235,"1","7:58",,,,"8",,"9832","9313","Colin Kennedy","Michael Dec","Colin Kennedy; Michael Dec",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29308","9833","shot",531,85,"1","8:44","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9405","shot",412,239,"1","8:49","2","Wrist","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9130","shot",410,50,"1","9:04","3","Slap","Non quality on net","8","Arvin Jaswal",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9439","shot",201,49,"1","9:58","2","Wrist","Non quality on net","14","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29308","9766","shot",468,169,"2","0:41","2","Wrist","Quality on net","8",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29310","8731","shot",64,84,"1","1:22","5","Default","Non quality on net","6","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29310","9473","shot",35,112,"1","1:38","5","Default","Non quality on net","6","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29310","9311","shot",51,114,"1","10:36","5","Default","Non quality on net","6","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
