@@ -208,7 +208,32 @@
           "person_id": "9243"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Kevin",
+          "last_name": "Tink",
+          "jersey_number": "0",
+          "person_id": "6360"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Derek",
+          "last_name": "Lamont",
+          "jersey_number": "0",
+          "person_id": "7437"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Gary",
+          "last_name": "Minacs",
+          "jersey_number": "0",
+          "person_id": "7365"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
