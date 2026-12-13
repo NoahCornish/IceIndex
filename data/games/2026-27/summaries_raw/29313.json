@@ -210,6 +210,14 @@
       ],
       "officialsOffIce": [
         {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Randy",
+          "last_name": "Pascal",
+          "jersey_number": "0",
+          "person_id": "5831"
+        },
+        {
           "official_type_id": "6",
           "description": "Online Scorekeeper",
           "first_name": "Liam",
