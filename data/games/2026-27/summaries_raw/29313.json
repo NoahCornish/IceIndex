@@ -46,8 +46,8 @@
         "visiting_assistant_coach1": "0",
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
-        "period": "2",
-        "game_clock": "00:00:00",
+        "period": "3",
+        "game_clock": "00:18:57",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://mpv.tickets.com/schedule/?agency=SUDV_PLAGENCY_MPV&orgid=46229#/?event=WOLVES&view=list&includePackages=false",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-13 20:29:54",
+        "last_modified": "2026-12-13 20:49:09",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153210",
@@ -101,7 +101,7 @@
       "game_date": "Sunday, December 13, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (0:00 remaining in 2nd)",
+      "status_value": "In Progress (18:57 remaining in 3rd)",
       "periods": {
         "1": {
           "id": "1",
@@ -118,6 +118,15 @@
           "long_name": "2nd",
           "sort_order": "2",
           "period_id": "2",
+          "length": "1200",
+          "mandatory": "1"
+        },
+        "3": {
+          "id": "3",
+          "short_name": "3",
+          "long_name": "3rd",
+          "sort_order": "3",
+          "period_id": "3",
           "length": "1200",
           "mandatory": "1"
         }
@@ -851,11 +860,11 @@
             "last_name": "Minchak",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "2nd",
-            "time_end": "20:00",
-            "saves": "7",
-            "secs": "2400",
-            "seconds": "2400",
+            "period_end": "3rd",
+            "time_end": "1:03",
+            "saves": "8",
+            "secs": "2463",
+            "seconds": "2463",
             "goals_against": "3",
             "win": "0",
             "loss": "0",
@@ -866,8 +875,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "40:00",
-            "shots_against": 10
+            "secs_mmss": "41:03",
+            "shots_against": 11
           }
         ],
         "home": [
@@ -878,11 +887,11 @@
             "last_name": "Frasca",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "2nd",
-            "time_end": "20:00",
-            "saves": "17",
-            "secs": "2400",
-            "seconds": "2400",
+            "period_end": "3rd",
+            "time_end": "1:03",
+            "saves": "18",
+            "secs": "2463",
+            "seconds": "2463",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -893,8 +902,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "40:00",
-            "shots_against": 18
+            "secs_mmss": "41:03",
+            "shots_against": 19
           }
         ]
       },
@@ -910,11 +919,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2400,
-            "time": "40:00",
-            "shots_against": 18,
+            "seconds": 2463,
+            "time": "41:03",
+            "shots_against": 19,
             "goals_against": 1,
-            "saves": 17,
+            "saves": 18,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1041,8 +1050,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "6",
-            "faceoff_attempts": "11",
+            "faceoff_wins": "7",
+            "faceoff_attempts": "12",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1095,12 +1104,12 @@
             "assists": 0,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "5",
-            "faceoff_attempts": "7",
+            "faceoff_wins": "6",
+            "faceoff_attempts": "8",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "1",
+            "shots": "2",
             "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -1468,11 +1477,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2400,
-            "time": "40:00",
-            "shots_against": 10,
+            "seconds": 2463,
+            "time": "41:03",
+            "shots_against": 11,
             "goals_against": 3,
-            "saves": 7,
+            "saves": 8,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1551,7 +1560,7 @@
             "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "5",
-            "faceoff_attempts": "10",
+            "faceoff_attempts": "11",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1609,8 +1618,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "1",
-            "shots_on": "1",
+            "shots": "2",
+            "shots_on": "2",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -1740,7 +1749,7 @@
             "plusminus": -2,
             "pim": 0,
             "faceoff_wins": "2",
-            "faceoff_attempts": "9",
+            "faceoff_attempts": "10",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2048,11 +2057,13 @@
       "shotsByPeriod": {
         "visitor": {
           "1": 7,
-          "2": 11
+          "2": 11,
+          "3": 1
         },
         "home": {
           "1": 5,
-          "2": 5
+          "2": 5,
+          "3": 1
         }
       },
       "penaltyshots": {
@@ -2061,12 +2072,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 26,
+          "att": 28,
           "won": 8
         },
         "home": {
-          "att": 26,
-          "won": 18
+          "att": 28,
+          "won": 20
         }
       },
       "totalHits": {
@@ -2078,21 +2089,23 @@
         "home": 3
       },
       "totalShots": {
-        "visitor": 18,
-        "home": 10
+        "visitor": 19,
+        "home": 11
       },
       "totalShotsOn": {
-        "visitor": 8,
+        "visitor": 9,
         "home": 6
       },
       "goalsByPeriod": {
         "visitor": {
           "1": 0,
-          "2": 1
+          "2": 1,
+          "3": 0
         },
         "home": {
           "1": 1,
-          "2": 2
+          "2": 2,
+          "3": 0
         }
       }
     }

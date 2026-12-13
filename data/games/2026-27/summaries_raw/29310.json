@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "2",
-        "game_clock": "00:03:11",
+        "game_clock": "00:00:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/peterborough-petes-vs-brampton-steelheads-peterborough-ontario-12-13-2026/event/10006507E09C760B",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-13 20:29:52",
+        "last_modified": "2026-12-13 20:45:20",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153359",
@@ -101,7 +101,7 @@
       "game_date": "Sunday, December 13, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (3:11 remaining in 2nd)",
+      "status_value": "In Progress (0:00 remaining in 2nd)",
       "periods": {
         "1": {
           "id": "1",
@@ -550,15 +550,15 @@
           "home": "0",
           "period_id": "2",
           "period": "2nd",
-          "offence": "73",
+          "offence": "54",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
-          "minutes": 0,
-          "minutes_formatted": "0:00",
-          "penalty_class_id": "6",
-          "penalty_class": "Game Misconduct",
-          "lang_penalty_description": "Game Misconduct",
+          "minutes": 5,
+          "minutes_formatted": "5:00",
+          "penalty_class_id": "3",
+          "penalty_class": "Major",
+          "lang_penalty_description": "Fighting",
           "s": 646,
           "player_penalized_info": {
             "player_id": "9180",
@@ -584,15 +584,15 @@
           "home": "0",
           "period_id": "2",
           "period": "2nd",
-          "offence": "54",
+          "offence": "110",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
-          "minutes": 5,
-          "minutes_formatted": "5:00",
-          "penalty_class_id": "3",
-          "penalty_class": "Major",
-          "lang_penalty_description": "Fighting",
+          "minutes": 0,
+          "minutes_formatted": "0:00",
+          "penalty_class_id": "6",
+          "penalty_class": "Game Misconduct",
+          "lang_penalty_description": "Game Misc-Agg.",
           "s": 646,
           "player_penalized_info": {
             "player_id": "9180",
@@ -720,7 +720,7 @@
           "home": "1",
           "period_id": "2",
           "period": "2nd",
-          "offence": "73",
+          "offence": "170",
           "pp": "0",
           "bench": "0",
           "penalty_shot": "0",
@@ -728,7 +728,7 @@
           "minutes_formatted": "0:00",
           "penalty_class_id": "6",
           "penalty_class": "Game Misconduct",
-          "lang_penalty_description": "Game Misconduct",
+          "lang_penalty_description": "Game Misc-Fight after Orig. Altercation",
           "s": 646,
           "player_penalized_info": {
             "player_id": "10050",
@@ -813,6 +813,40 @@
             "team_code": "PBO",
             "first_name": "Cooper",
             "last_name": "Dennis"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:33",
+          "team_id": "18",
+          "home": "0",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "7",
+          "pp": "1",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Cross Checking",
+          "s": 1173,
+          "player_penalized_info": {
+            "player_id": "9457",
+            "jersey_number": "4",
+            "team_id": "18",
+            "team_code": "BRAM",
+            "first_name": "Peter",
+            "last_name": "Green"
+          },
+          "player_served_info": {
+            "player_id": "9457",
+            "jersey_number": "4",
+            "team_id": "18",
+            "team_code": "BRAM",
+            "first_name": "Peter",
+            "last_name": "Green"
           }
         }
       ],
@@ -1273,10 +1307,10 @@
             "period_start": "1st",
             "time_start": "6:16",
             "period_end": "2nd",
-            "time_end": "16:49",
+            "time_end": "20:00",
             "saves": "17",
-            "secs": "1833",
-            "seconds": "1833",
+            "secs": "2024",
+            "seconds": "2024",
             "goals_against": "2",
             "win": "0",
             "loss": "0",
@@ -1287,7 +1321,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "30:33",
+            "secs_mmss": "33:44",
             "shots_against": 19
           }
         ],
@@ -1300,10 +1334,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "2nd",
-            "time_end": "16:49",
+            "time_end": "20:00",
             "saves": "12",
-            "secs": "2209",
-            "seconds": "2209",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "2",
             "win": "0",
             "loss": "0",
@@ -1314,7 +1348,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "36:49",
+            "secs_mmss": "40:00",
             "shots_against": 14
           }
         ]
@@ -1331,8 +1365,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2209,
-            "time": "36:49",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 14,
             "goals_against": 2,
             "saves": 12,
@@ -1597,8 +1631,8 @@
             "assists": 1,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "7",
-            "faceoff_attempts": "9",
+            "faceoff_wins": "8",
+            "faceoff_attempts": "11",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1889,8 +1923,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2207,
-            "time": "36:47",
+            "seconds": 2398,
+            "time": "39:58",
             "shots_against": 25,
             "goals_against": 2,
             "saves": 23,
@@ -1916,7 +1950,7 @@
             "goals": 0,
             "assists": 1,
             "plusminus": "+1",
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -2296,7 +2330,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "5",
-            "faceoff_attempts": "12",
+            "faceoff_attempts": "13",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2349,8 +2383,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 7,
-            "faceoff_wins": "7",
-            "faceoff_attempts": "8",
+            "faceoff_wins": "8",
+            "faceoff_attempts": "9",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2444,7 +2478,7 @@
       },
       "powerPlayCount": {
         "visitor": 4,
-        "home": 3
+        "home": 4
       },
       "goalCount": {
         "visitor": 2,
@@ -2459,11 +2493,11 @@
         "home": 6
       },
       "pimTotal": {
-        "visitor": 19,
+        "visitor": 21,
         "home": 20
       },
       "infCount": {
-        "visitor": 7,
+        "visitor": 8,
         "home": 9
       },
       "shotsByPeriod": {
@@ -2482,12 +2516,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 34,
-          "won": 15
+          "att": 36,
+          "won": 16
         },
         "home": {
-          "att": 34,
-          "won": 19
+          "att": 36,
+          "won": 20
         }
       },
       "totalHits": {
