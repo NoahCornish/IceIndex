@@ -226,6 +226,14 @@
           "person_id": "8761"
         },
         {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Todd",
+          "last_name": "Guthrie",
+          "jersey_number": "0",
+          "person_id": "5772"
+        },
+        {
           "official_type_id": "8",
           "description": "Location Stats Scorer",
           "first_name": "Remy",
@@ -240,6 +248,14 @@
           "last_name": "Love",
           "jersey_number": "0",
           "person_id": "8761"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Matt",
+          "last_name": "Davie",
+          "jersey_number": "0",
+          "person_id": "9454"
         }
       ],
       "homeShootout": 0,
