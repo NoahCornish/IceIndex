@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://barriecolts.ticketpro.ca/en/pages/BarrieColts_Games",
         "tickets_url_fr": "",
-        "last_modified": "2026-09-21 19:00:13",
+        "last_modified": "2026-12-17 18:02:13",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153837",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Sadlon Arena",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Chad Ingalls (12)",
+      "referee2": "Connor Mallon (7)",
+      "linesman1": "Kevin McArthur (47)",
+      "linesman2": "Brian Birkhoff (91)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Chad",
+          "last_name": "Ingalls",
+          "jersey_number": "12",
+          "person_id": "8298"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Connor",
+          "last_name": "Mallon",
+          "jersey_number": "7",
+          "person_id": "8474"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Kevin",
+          "last_name": "McArthur",
+          "jersey_number": "47",
+          "person_id": "5697"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Brian",
+          "last_name": "Birkhoff",
+          "jersey_number": "91",
+          "person_id": "8292"
+        }
+      ],
       "officialsOffIce": [],
       "homeShootout": 0,
       "visitorShootout": 0,
