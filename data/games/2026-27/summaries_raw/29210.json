@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://mpv.tickets.com/schedule/?agency=SUDV_PLAGENCY_MPV&orgid=46229#/?event=WOLVES&view=list&includePackages=false",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-19 02:50:40",
+        "last_modified": "2026-12-13 06:13:25",
         "imported_id": "",
         "created": "2026-06-15 20:06:44",
         "htv_game_id": "1153736",
@@ -1366,20 +1366,20 @@
             "last_name": "Bilecki"
           },
           "assist1_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "10009",
+            "jersey_number": "2",
+            "team_id": "10",
+            "team_code": "KIT",
+            "first_name": "Dmitri",
+            "last_name": "Toporowski"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9681",
+            "jersey_number": "77",
+            "team_id": "10",
+            "team_code": "KIT",
+            "first_name": "Ian",
+            "last_name": "Robinson"
           },
           "plus": [
             {
@@ -1576,20 +1576,20 @@
             "last_name": "Santala"
           },
           "assist1_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "8945",
+            "jersey_number": "37",
+            "team_id": "10",
+            "team_code": "KIT",
+            "first_name": "Tanner",
+            "last_name": "Lam"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "8947",
+            "jersey_number": "86",
+            "team_id": "10",
+            "team_code": "KIT",
+            "first_name": "Luca",
+            "last_name": "Romano"
           },
           "plus": [
             {
@@ -2333,7 +2333,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+3",
             "pim": 6,
             "faceoff_wins": "0",
@@ -2576,7 +2576,7 @@
             "status": "A",
             "rookie": "0",
             "goals": 0,
-            "assists": 2,
+            "assists": 3,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "1",
@@ -2657,7 +2657,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "4",
@@ -2684,7 +2684,7 @@
             "status": "A",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "1",
@@ -2870,11 +2870,11 @@
         "home": 2
       },
       "assistCount": {
-        "visitor": 5,
+        "visitor": 9,
         "home": 3
       },
       "pointsCount": {
-        "visitor": 11,
+        "visitor": 15,
         "home": 5
       },
       "pimTotal": {
