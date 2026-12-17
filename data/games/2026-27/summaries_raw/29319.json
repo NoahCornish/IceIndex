@@ -186,8 +186,46 @@
       "visitor_team_lineup": [],
       "game_date_iso_8601": "2026-12-17T19:05:00-05:00",
       "coaches": {
-        "visitor": [],
-        "home": []
+        "visitor": [
+          {
+            "coach_id": "",
+            "last_name": "Grimes",
+            "first_name": "Jake",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "9717"
+          },
+          {
+            "coach_id": "198",
+            "last_name": "DeGray",
+            "first_name": "Dale",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5170"
+          }
+        ],
+        "home": [
+          {
+            "coach_id": "223",
+            "last_name": "Wilson",
+            "first_name": "Rob",
+            "description": "Head Coach",
+            "person_role_id": "2",
+            "roster": "1",
+            "person_id": "7154"
+          },
+          {
+            "coach_id": "156",
+            "last_name": "Oke",
+            "first_name": "Mike",
+            "description": "General Manager",
+            "person_role_id": "7",
+            "roster": "1",
+            "person_id": "5176"
+          }
+        ]
       },
       "pimBench": {
         "visitor": 0,
