@@ -21726,8 +21726,10 @@
 "2026-27","29314","9801","shot",56,134,"3","14:25","5","Default","Quality on net","11","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29314","9030","shot",91,141,"3","15:16","5","Default","Quality on net","11","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29314","9510","shot",435,217,"3","15:55","5","Default","Non quality on net","13","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29314","9851","shot",84,208,"3","16:39","5","Default","Quality on net","11",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29314","9794","shot",86,50,"3","17:37","5","Default","Non quality on net","11",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29314","9851","shot",84,208,"3","16:39","5","Default","Quality on net","11","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29314","9794","shot",86,50,"3","17:37","5","Default","Non quality on net","11","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29314","9662","shot",444,157,"3","17:59","5","Default","Non quality on net","13","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29314","10020","shot",456,220,"3","19:36","5","Default","Non quality on net","13","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29314","9502","shot",509,147,"3","3:15","5","Default","Quality on net","13","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29314","9850","shot",117,141,"3","3:53","5","Default","Quality on net","11","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29314","10015","shot",468,116,"3","7:30","5","Default","Quality on net","13","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -21778,10 +21780,20 @@
 "2026-27","29315","9383","shot",492,74,"3","0:54","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","9812","shot",417,219,"3","1:03","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","8802","shot",145,58,"3","1:31","5","Default","Non quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9448","shot",130,185,"3","10:09","5","Default","Quality goal","15","Stepan Shurygin",,,,,,,"SH",,,FALSE,TRUE,FALSE,,TRUE
+"2026-27","29315","9448","goal",130,185,"3","10:09",,,,"15",,,,,,,0,"SH","SH","event_fields",FALSE,TRUE,FALSE,,TRUE
+"2026-27","29315","9142","shot",475,79,"3","11:30","5","Default","Quality goal","34","Kale Osipenko","9383","9385","Levi Harper","Nikita Klepov","Levi Harper; Nikita Klepov",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29315","9142","goal",475,79,"3","11:30",,,,"34",,"9383","9385","Levi Harper","Nikita Klepov","Levi Harper; Nikita Klepov",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29315","9131","shot",77,144,"3","11:50","5","Default","Quality goal","15","Stepan Shurygin","8802",,"Jack Van Volsen",,"Jack Van Volsen",,"SH",,,FALSE,TRUE,FALSE,,TRUE
+"2026-27","29315","9131","goal",77,144,"3","11:50",,,,"15",,"8802",,"Jack Van Volsen",,"Jack Van Volsen",1,"SH","SH","event_fields",FALSE,TRUE,FALSE,,TRUE
+"2026-27","29315","9383","shot",399,249,"3","12:51","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","8990","shot",548,125,"3","13:42","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9422","shot",212,141,"3","14:17","5","Default","Non quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9997","shot",88,193,"3","15:20","5","Default","Quality on net","15",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","9142","shot",487,80,"3","2:19","5","Default","Quality goal","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","9142","goal",487,80,"3","2:19",,,,"34",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29315","9383","shot",475,201,"3","4:23","5","Default","Quality goal","34","Kale Osipenko","9687",,"Sawyer Schmidt",,"Sawyer Schmidt",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29315","9383","goal",475,201,"3","4:23",,,,"34",,"9687",,"Sawyer Schmidt",,"Sawyer Schmidt",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9383","shot",475,201,"3","4:23","5","Default","Quality goal","34","Kale Osipenko","9687","9142","Sawyer Schmidt","Braidy Wassilyn","Sawyer Schmidt; Braidy Wassilyn",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9383","goal",475,201,"3","4:23",,,,"34",,"9687","9142","Sawyer Schmidt","Braidy Wassilyn","Sawyer Schmidt; Braidy Wassilyn",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","9142","shot",546,169,"3","4:50","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","8990","shot",537,164,"3","5:42","5","Default","Quality goal","34","Kale Osipenko","9385","9383","Nikita Klepov","Levi Harper","Nikita Klepov; Levi Harper",,"PP",,,TRUE,FALSE,FALSE,,TRUE
 "2026-27","29315","8990","goal",537,164,"3","5:42",,,,"34",,"9385","9383","Nikita Klepov","Levi Harper","Nikita Klepov; Levi Harper",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
@@ -21789,6 +21801,9 @@
 "2026-27","29315","9447","shot",206,94,"3","6:08","5","Default","Non quality on net","15","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","9814","shot",509,105,"3","6:12","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29315","8990","shot",525,131,"3","6:54","5","Default","Quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9175","shot",514,197,"3","8:30","5","Default","Quality goal","34","Kale Osipenko","9142",,"Braidy Wassilyn",,"Braidy Wassilyn",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9175","goal",514,197,"3","8:30",,,,"34",,"9142",,"Braidy Wassilyn",,"Braidy Wassilyn",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29315","9385","shot",531,214,"3","9:40","5","Default","Non quality on net","34","Kale Osipenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29316","9357","shot",240,141,"1","0:28","5","Default","Non quality on net","12","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29316","9212","shot",162,71,"1","0:35","5","Default","Non quality on net","12","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29316","8964","shot",518,223,"1","10:45","5","Default","Non quality on net","9","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE

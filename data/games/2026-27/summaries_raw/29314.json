@@ -22,9 +22,9 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
-        "mvp3": "",
+        "mvp1": "9801",
+        "mvp2": "8732",
+        "mvp3": "9191",
         "featured_player_id": "",
         "date_played": "2026-12-16",
         "date_tbd": "0",
@@ -32,7 +32,7 @@
         "time_tbd": "0",
         "timezone": "America/Toronto",
         "start_time": "19:07:00",
-        "end_time": "",
+        "end_time": "21:23:00",
         "forfeit": "0",
         "shootout": "0",
         "shootout_first_shooter_home": "0",
@@ -47,10 +47,10 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:04:05",
-        "status": "2",
+        "game_clock": "00:00:00",
+        "status": "3",
         "started": "1",
-        "pending_final": "0",
+        "pending_final": "1",
         "final": "0",
         "home_goal_count": "4",
         "visiting_goal_count": "1",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.attackhockey.com",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-17 02:16:59",
+        "last_modified": "2026-12-17 02:31:07",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153760",
@@ -87,10 +87,10 @@
         "uses_spalk_rc": "",
         "tournament_id": "",
         "start_time_without_seconds": "19:07",
-        "end_time_without_seconds": "",
+        "end_time_without_seconds": "21:23",
         "12_hour_start_time_without_seconds": "7:07 pm",
-        "12_hour_end_time_without_seconds": "",
-        "length": "",
+        "12_hour_end_time_without_seconds": "9:23 pm",
+        "length": "2:16",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,9 +99,9 @@
       "txt_shots": "Shots",
       "game_ident": "29314",
       "game_date": "Wednesday, December 16, 2026",
-      "game_length": "",
+      "game_length": "2:16",
       "status_title": "Game Status",
-      "status_value": "In Progress (4:05 remaining in 3rd)",
+      "status_value": "End of Game",
       "periods": {
         "1": {
           "id": "1",
@@ -183,9 +183,27 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
-        null
+        {
+          "player_id": "9801",
+          "first_name": "Lucas",
+          "last_name": "Prud'homme",
+          "jersey_number": "7",
+          "home": 1
+        },
+        {
+          "player_id": "8732",
+          "first_name": "Ryerson",
+          "last_name": "Leenders",
+          "jersey_number": "31",
+          "home": 1
+        },
+        {
+          "player_id": "9191",
+          "first_name": "Pierce",
+          "last_name": "Mbuyi",
+          "jersey_number": "21",
+          "home": 1
+        }
       ],
       "venue": "Harry Lumley Bayshore Community Centre",
       "referee1": "Brendan Kane (13)",
@@ -1173,13 +1191,13 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "15:55",
-            "saves": "31",
-            "secs": "3355",
-            "seconds": "3355",
+            "time_end": "20:00",
+            "saves": "33",
+            "secs": "3600",
+            "seconds": "3600",
             "goals_against": "4",
             "win": "0",
-            "loss": "0",
+            "loss": "1",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
@@ -1187,8 +1205,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "55:55",
-            "shots_against": 35
+            "secs_mmss": "60:00",
+            "shots_against": 37
           }
         ],
         "home": [
@@ -1200,12 +1218,12 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "15:55",
-            "saves": "29",
-            "secs": "3355",
-            "seconds": "3355",
+            "time_end": "20:00",
+            "saves": "31",
+            "secs": "3600",
+            "seconds": "3600",
             "goals_against": "1",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -1214,8 +1232,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "55:55",
-            "shots_against": 30
+            "secs_mmss": "60:00",
+            "shots_against": 32
           }
         ]
       },
@@ -1253,11 +1271,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3355,
-            "time": "55:55",
-            "shots_against": 30,
+            "seconds": 3600,
+            "time": "60:00",
+            "shots_against": 32,
             "goals_against": 1,
-            "saves": 29,
+            "saves": 31,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1390,7 +1408,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "10",
-            "faceoff_attempts": "14",
+            "faceoff_attempts": "15",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1551,8 +1569,8 @@
             "assists": 0,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "3",
-            "faceoff_attempts": "7",
+            "faceoff_wins": "4",
+            "faceoff_attempts": "8",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1762,11 +1780,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3355,
-            "time": "55:55",
-            "shots_against": 35,
+            "seconds": 3600,
+            "time": "60:00",
+            "shots_against": 37,
             "goals_against": 4,
-            "saves": 31,
+            "saves": 33,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1822,7 +1840,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
+            "shots": "1",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -2038,7 +2056,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "5",
+            "shots": "6",
             "shots_on": "4",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -2061,7 +2079,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "8",
-            "faceoff_attempts": "11",
+            "faceoff_attempts": "12",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2168,8 +2186,8 @@
             "assists": 0,
             "plusminus": -3,
             "pim": 0,
-            "faceoff_wins": "5",
-            "faceoff_attempts": "17",
+            "faceoff_wins": "6",
+            "faceoff_attempts": "18",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2343,7 +2361,7 @@
         "visitor": {
           "1": 10,
           "2": 12,
-          "3": 8
+          "3": 10
         },
         "home": {
           "1": 18,
@@ -2357,12 +2375,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 52,
-          "won": 23
+          "att": 54,
+          "won": 24
         },
         "home": {
-          "att": 52,
-          "won": 29
+          "att": 54,
+          "won": 30
         }
       },
       "totalHits": {
@@ -2374,7 +2392,7 @@
         "home": 4
       },
       "totalShots": {
-        "visitor": 30,
+        "visitor": 32,
         "home": 37
       },
       "totalShotsOn": {
