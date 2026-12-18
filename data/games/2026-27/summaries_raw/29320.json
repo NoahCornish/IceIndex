@@ -46,14 +46,14 @@
         "visiting_assistant_coach1": "0",
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
-        "period": "1",
-        "game_clock": "00:00:00",
+        "period": "2",
+        "game_clock": "00:16:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
         "final": "0",
         "home_goal_count": "1",
-        "visiting_goal_count": "1",
+        "visiting_goal_count": "2",
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.com/saginaw-spirit-tickets/artist/836382",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-18 00:45:26",
+        "last_modified": "2026-12-18 01:02:29",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153596",
@@ -101,7 +101,7 @@
       "game_date": "Thursday, December 17, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (0:00 remaining in 1st)",
+      "status_value": "In Progress (16:00 remaining in 2nd)",
       "periods": {
         "1": {
           "id": "1",
@@ -109,6 +109,15 @@
           "long_name": "1st",
           "sort_order": "1",
           "period_id": "1",
+          "length": "1200",
+          "mandatory": "1"
+        },
+        "2": {
+          "id": "2",
+          "short_name": "2",
+          "long_name": "2nd",
+          "sort_order": "2",
+          "period_id": "2",
           "length": "1200",
           "mandatory": "1"
         }
@@ -470,7 +479,7 @@
           "short_handed": "0",
           "insurance_goal": "0",
           "game_winning": "0",
-          "game_tieing": "1",
+          "game_tieing": "0",
           "scorer_goal_num": "14",
           "s": 774,
           "goal_scorer": {
@@ -555,6 +564,114 @@
               "last_name": "Geldart"
             }
           ]
+        },
+        {
+          "event": "goal",
+          "x_location": "51",
+          "y_location": "204",
+          "time": "1:16",
+          "team_id": "16",
+          "home": "0",
+          "period_id": "2",
+          "goal_type": "",
+          "location_set": "0",
+          "power_play": "0",
+          "empty_net": "0",
+          "penalty_shot": "0",
+          "short_handed": "0",
+          "insurance_goal": "0",
+          "game_winning": "1",
+          "game_tieing": "0",
+          "scorer_goal_num": "18",
+          "s": 76,
+          "goal_scorer": {
+            "player_id": "9017",
+            "jersey_number": "13",
+            "team_id": "16",
+            "team_code": "SOO",
+            "first_name": "Travis",
+            "last_name": "Hayes"
+          },
+          "assist1_player": {
+            "player_id": "8814",
+            "jersey_number": "28",
+            "team_id": "16",
+            "team_code": "SOO",
+            "first_name": "Christopher",
+            "last_name": "Brown"
+          },
+          "assist2_player": {
+            "player_id": "9976",
+            "jersey_number": "83",
+            "team_id": "16",
+            "team_code": "SOO",
+            "first_name": "Trevor",
+            "last_name": "Daley Jr"
+          },
+          "plus": [
+            {
+              "player_id": "9315",
+              "jersey_number": "3",
+              "first_name": "Oliver",
+              "last_name": "Turner"
+            },
+            {
+              "player_id": "9017",
+              "jersey_number": "13",
+              "first_name": "Travis",
+              "last_name": "Hayes"
+            },
+            {
+              "player_id": "9972",
+              "jersey_number": "17",
+              "first_name": "Christopher",
+              "last_name": "Weiss"
+            },
+            {
+              "player_id": "8814",
+              "jersey_number": "28",
+              "first_name": "Christopher",
+              "last_name": "Brown"
+            },
+            {
+              "player_id": "9976",
+              "jersey_number": "83",
+              "first_name": "Trevor",
+              "last_name": "Daley Jr"
+            }
+          ],
+          "minus": [
+            {
+              "player_id": "9383",
+              "jersey_number": "4",
+              "first_name": "Levi",
+              "last_name": "Harper"
+            },
+            {
+              "player_id": "8774",
+              "jersey_number": "5",
+              "first_name": "Josh",
+              "last_name": "Glavin"
+            },
+            {
+              "player_id": "8990",
+              "jersey_number": "42",
+              "first_name": "Jacob",
+              "last_name": "Cloutier"
+            },
+            {
+              "player_id": "9387",
+              "jersey_number": "88",
+              "first_name": "Ryan",
+              "last_name": "Hanrahan"
+            },
+            {
+              "player_id": "9667",
+              "jersey_number": "95",
+              "first_name": "Gensen",
+              "last_name": "Geldart"
+            }
+          ]
         }
       ],
       "goalies": {
@@ -566,11 +683,11 @@
             "last_name": "Vermirovsky",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "1st",
-            "time_end": "20:00",
-            "saves": "6",
-            "secs": "1200",
-            "seconds": "1200",
+            "period_end": "2nd",
+            "time_end": "4:00",
+            "saves": "9",
+            "secs": "1440",
+            "seconds": "1440",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -581,8 +698,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "20:00",
-            "shots_against": 7
+            "secs_mmss": "24:00",
+            "shots_against": 10
           }
         ],
         "home": [
@@ -593,12 +710,12 @@
             "last_name": "Shurygin",
             "period_start": "1st",
             "time_start": "0:00",
-            "period_end": "1st",
-            "time_end": "20:00",
-            "saves": "9",
-            "secs": "1200",
-            "seconds": "1200",
-            "goals_against": "1",
+            "period_end": "2nd",
+            "time_end": "4:00",
+            "saves": "11",
+            "secs": "1440",
+            "seconds": "1440",
+            "goals_against": "2",
             "win": "0",
             "loss": "0",
             "shootout_loss": "0",
@@ -608,8 +725,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "20:00",
-            "shots_against": 10
+            "secs_mmss": "24:00",
+            "shots_against": 13
           }
         ]
       },
@@ -647,11 +764,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 1200,
-            "time": "20:00",
-            "shots_against": 10,
-            "goals_against": 1,
-            "saves": 9,
+            "seconds": 1440,
+            "time": "24:00",
+            "shots_against": 13,
+            "goals_against": 2,
+            "saves": 11,
             "goals": 0,
             "assists": 1,
             "pim": 0,
@@ -700,7 +817,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -727,7 +844,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -810,13 +927,13 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "0",
-            "faceoff_attempts": "2",
+            "faceoff_wins": "1",
+            "faceoff_attempts": "3",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
-            "shots_on": "0",
+            "shots": "2",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -916,10 +1033,10 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 2,
-            "faceoff_wins": "1",
-            "faceoff_attempts": "2",
+            "faceoff_wins": "2",
+            "faceoff_attempts": "3",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1024,15 +1141,15 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
-            "shots_on": "0",
+            "shots": "1",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -1080,8 +1197,8 @@
             "assists": 0,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "1",
-            "faceoff_attempts": "3",
+            "faceoff_wins": "2",
+            "faceoff_attempts": "4",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1105,10 +1222,10 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
-            "faceoff_wins": "3",
-            "faceoff_attempts": "4",
+            "faceoff_wins": "4",
+            "faceoff_attempts": "5",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1161,11 +1278,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 1200,
-            "time": "20:00",
-            "shots_against": 7,
+            "seconds": 1440,
+            "time": "24:00",
+            "shots_against": 10,
             "goals_against": 1,
-            "saves": 6,
+            "saves": 9,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1209,7 +1326,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1266,7 +1383,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1288,20 +1405,20 @@
             "position_str": "RW",
             "status": "C",
             "rookie": "0",
-            "goals": 0,
+            "goals": 1,
             "assists": 0,
-            "plusminus": -1,
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "1",
             "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "1",
+            "shots": "2",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
-            "game_winning_goal": 0,
+            "game_winning_goal": 1,
             "line": "2",
             "jersey_number": "13"
           },
@@ -1371,7 +1488,7 @@
             "rookie": "1",
             "goals": 0,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1455,7 +1572,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "3",
-            "faceoff_attempts": "5",
+            "faceoff_attempts": "6",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1478,16 +1595,16 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
-            "plusminus": 0,
+            "assists": 1,
+            "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "1",
-            "shots_on": "1",
+            "shots": "2",
+            "shots_on": "2",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -1559,11 +1676,11 @@
             "status": "",
             "rookie": "1",
             "goals": 0,
-            "assists": 1,
-            "plusminus": -1,
+            "assists": 2,
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "1",
-            "faceoff_attempts": "3",
+            "faceoff_attempts": "5",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1648,8 +1765,8 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "1",
-            "shots_on": "0",
+            "shots": "2",
+            "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
@@ -1741,15 +1858,15 @@
         "home": 0
       },
       "goalCount": {
-        "visitor": 1,
+        "visitor": 2,
         "home": 1
       },
       "assistCount": {
-        "visitor": 1,
+        "visitor": 3,
         "home": 2
       },
       "pointsCount": {
-        "visitor": 2,
+        "visitor": 5,
         "home": 3
       },
       "pimTotal": {
@@ -1762,10 +1879,12 @@
       },
       "shotsByPeriod": {
         "visitor": {
-          "1": 10
+          "1": 10,
+          "2": 3
         },
         "home": {
-          "1": 7
+          "1": 7,
+          "2": 3
         }
       },
       "penaltyshots": {
@@ -1774,12 +1893,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 15,
+          "att": 19,
           "won": 9
         },
         "home": {
-          "att": 15,
-          "won": 6
+          "att": 19,
+          "won": 10
         }
       },
       "totalHits": {
@@ -1787,23 +1906,25 @@
         "home": 0
       },
       "totalGoals": {
-        "visitor": 1,
+        "visitor": 2,
         "home": 1
       },
       "totalShots": {
-        "visitor": 10,
-        "home": 7
+        "visitor": 13,
+        "home": 10
       },
       "totalShotsOn": {
-        "visitor": 5,
-        "home": 7
+        "visitor": 7,
+        "home": 9
       },
       "goalsByPeriod": {
         "visitor": {
-          "1": 1
+          "1": 1,
+          "2": 1
         },
         "home": {
-          "1": 1
+          "1": 1,
+          "2": 0
         }
       }
     }
