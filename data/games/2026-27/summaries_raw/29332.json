@@ -208,7 +208,40 @@
           "person_id": "8922"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Mike",
+          "last_name": "Godwin",
+          "jersey_number": "0",
+          "person_id": "8713"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Ryan",
+          "last_name": "Campbell",
+          "jersey_number": "0",
+          "person_id": "8107"
+        },
+        {
+          "official_type_id": "9",
+          "description": "Official Scorer",
+          "first_name": "Prem",
+          "last_name": "Gupta",
+          "jersey_number": "0",
+          "person_id": "8777"
+        },
+        {
+          "official_type_id": "10",
+          "description": "Video Goal Judge",
+          "first_name": "Gord",
+          "last_name": "Miles",
+          "jersey_number": "0",
+          "person_id": "8146"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
