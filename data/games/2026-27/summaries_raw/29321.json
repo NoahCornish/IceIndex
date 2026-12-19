@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "2",
-        "game_clock": "00:03:13",
+        "game_clock": "00:00:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/mississauga-steelheads-tickets/artist/1753776",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-19 01:33:41",
+        "last_modified": "2026-12-19 01:38:11",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153434",
@@ -101,7 +101,7 @@
       "game_date": "Friday, December 18, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (3:13 remaining in 2nd)",
+      "status_value": "In Progress (0:00 remaining in 2nd)",
       "periods": {
         "1": {
           "id": "1",
@@ -542,6 +542,40 @@
             "first_name": "Troy",
             "last_name": "Patton"
           }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "18:01",
+          "team_id": "19",
+          "home": "0",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "3",
+          "pp": "1",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Boarding",
+          "s": 1081,
+          "player_penalized_info": {
+            "player_id": "9523",
+            "jersey_number": "20",
+            "team_id": "19",
+            "team_code": "NB",
+            "first_name": "Arseny",
+            "last_name": "Pronin"
+          },
+          "player_served_info": {
+            "player_id": "9523",
+            "jersey_number": "20",
+            "team_id": "19",
+            "team_code": "NB",
+            "first_name": "Arseny",
+            "last_name": "Pronin"
+          }
         }
       ],
       "goals": [
@@ -868,10 +902,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "2nd",
-            "time_end": "16:47",
-            "saves": "18",
-            "secs": "2207",
-            "seconds": "2207",
+            "time_end": "20:00",
+            "saves": "20",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "2",
             "win": "0",
             "loss": "0",
@@ -882,8 +916,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "36:47",
-            "shots_against": 20
+            "secs_mmss": "40:00",
+            "shots_against": 22
           }
         ],
         "home": [
@@ -895,10 +929,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "2nd",
-            "time_end": "16:47",
+            "time_end": "20:00",
             "saves": "15",
-            "secs": "2207",
-            "seconds": "2207",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -909,7 +943,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "36:47",
+            "secs_mmss": "40:00",
             "shots_against": 16
           }
         ]
@@ -926,8 +960,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2207,
-            "time": "36:47",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 16,
             "goals_against": 1,
             "saves": 15,
@@ -981,7 +1015,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "2",
+            "shots": "3",
             "shots_on": "1",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -1278,7 +1312,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "0",
+            "shots": "1",
             "shots_on": "0",
             "power_play_goals": 0,
             "short_handed_goals": 0,
@@ -1381,8 +1415,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 2,
-            "faceoff_wins": "13",
-            "faceoff_attempts": "22",
+            "faceoff_wins": "14",
+            "faceoff_attempts": "23",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1462,11 +1496,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2207,
-            "time": "36:47",
-            "shots_against": 20,
+            "seconds": 2400,
+            "time": "40:00",
+            "shots_against": 22,
             "goals_against": 2,
-            "saves": 18,
+            "saves": 20,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1837,7 +1871,7 @@
             "plusminus": -2,
             "pim": 0,
             "faceoff_wins": "6",
-            "faceoff_attempts": "10",
+            "faceoff_attempts": "11",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1862,7 +1896,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": 0,
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -2039,7 +2073,7 @@
       },
       "powerPlayCount": {
         "visitor": 5,
-        "home": 0
+        "home": 1
       },
       "goalCount": {
         "visitor": 1,
@@ -2054,11 +2088,11 @@
         "home": 5
       },
       "pimTotal": {
-        "visitor": 5,
+        "visitor": 7,
         "home": 15
       },
       "infCount": {
-        "visitor": 2,
+        "visitor": 3,
         "home": 6
       },
       "shotsByPeriod": {
@@ -2068,7 +2102,7 @@
         },
         "home": {
           "1": 10,
-          "2": 10
+          "2": 12
         }
       },
       "penaltyshots": {
@@ -2077,12 +2111,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 47,
+          "att": 48,
           "won": 22
         },
         "home": {
-          "att": 47,
-          "won": 25
+          "att": 48,
+          "won": 26
         }
       },
       "totalHits": {
@@ -2095,7 +2129,7 @@
       },
       "totalShots": {
         "visitor": 16,
-        "home": 20
+        "home": 22
       },
       "totalShotsOn": {
         "visitor": 9,
