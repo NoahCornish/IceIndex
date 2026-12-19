@@ -208,7 +208,16 @@
           "person_id": "9714"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Jill",
+          "last_name": "Sprickman",
+          "jersey_number": "0",
+          "person_id": "9531"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
