@@ -210,6 +210,30 @@
       ],
       "officialsOffIce": [
         {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Brent",
+          "last_name": "Archer",
+          "jersey_number": "0",
+          "person_id": "6100"
+        },
+        {
+          "official_type_id": "6",
+          "description": "Online Scorekeeper",
+          "first_name": "Tim",
+          "last_name": "Sabourin",
+          "jersey_number": "0",
+          "person_id": "9991"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Henry",
+          "last_name": "Boozan",
+          "jersey_number": "0",
+          "person_id": "6099"
+        },
+        {
           "official_type_id": "9",
           "description": "Official Scorer",
           "first_name": "Curtis",
