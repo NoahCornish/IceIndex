@@ -22,9 +22,9 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
-        "mvp3": "",
+        "mvp1": "9919",
+        "mvp2": "9272",
+        "mvp3": "9194",
         "featured_player_id": "",
         "date_played": "2026-12-18",
         "date_tbd": "0",
@@ -48,10 +48,10 @@
         "visiting_manager": "",
         "period": "3",
         "game_clock": "00:00:00",
-        "status": "2",
+        "status": "4",
         "started": "1",
         "pending_final": "0",
-        "final": "0",
+        "final": "1",
         "home_goal_count": "5",
         "visiting_goal_count": "2",
         "home_goals_actual": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.ca/mississauga-steelheads-tickets/artist/1753776",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-19 02:55:23",
+        "last_modified": "2026-12-19 03:16:07",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153434",
@@ -100,8 +100,8 @@
       "game_ident": "29321",
       "game_date": "Friday, December 18, 2026",
       "game_length": "2:49",
-      "status_title": "Game Status",
-      "status_value": "In Progress (2:49 remaining in 3rd)",
+      "status_title": "End",
+      "status_value": "Final",
       "periods": {
         "1": {
           "id": "1",
@@ -183,9 +183,27 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
-        null
+        {
+          "player_id": "9919",
+          "first_name": "Geno",
+          "last_name": "Carcone",
+          "jersey_number": "9",
+          "home": 1
+        },
+        {
+          "player_id": "9272",
+          "first_name": "Mason",
+          "last_name": "Roy",
+          "jersey_number": "64",
+          "home": 1
+        },
+        {
+          "player_id": "9194",
+          "first_name": "Easton",
+          "last_name": "Mikus",
+          "jersey_number": "12",
+          "home": 1
+        }
       ],
       "venue": "CAA Centre",
       "referee1": "Joe Monette (25)",
@@ -1303,12 +1321,6 @@
               "last_name": "Goyette"
             },
             {
-              "player_id": "9178",
-              "jersey_number": "29",
-              "first_name": "Nathan",
-              "last_name": "Amidovski"
-            },
-            {
               "player_id": "9169",
               "jersey_number": "71",
               "first_name": "Weston",
@@ -1593,7 +1605,7 @@
             "seconds": "3600",
             "goals_against": "5",
             "win": "0",
-            "loss": "0",
+            "loss": "1",
             "shootout_loss": "0",
             "ot_loss": "0",
             "tie": "0",
@@ -1619,7 +1631,7 @@
             "secs": "3600",
             "seconds": "3600",
             "goals_against": "2",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -1963,7 +1975,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+2",
+            "plusminus": "+1",
             "pim": 4,
             "faceoff_wins": "0",
             "faceoff_attempts": "2",
