@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://mpv.tickets.com/schedule/?agency=SUDV_PLAGENCY_MPV&orgid=46229#/?event=WOLVES&view=list&includePackages=false",
         "tickets_url_fr": "",
-        "last_modified": "2026-11-21 07:43:46",
+        "last_modified": "2026-12-13 06:08:01",
         "imported_id": "",
         "created": "2026-06-15 20:06:44",
         "htv_game_id": "1153321",
@@ -1246,20 +1246,20 @@
             "last_name": "McGregor"
           },
           "assist1_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9508",
+            "jersey_number": "86",
+            "team_id": "1",
+            "team_code": "BFD",
+            "first_name": "Philip",
+            "last_name": "Govedaris"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9222",
+            "jersey_number": "94",
+            "team_id": "1",
+            "team_code": "BFD",
+            "first_name": "Carson",
+            "last_name": "Andrew"
           },
           "plus": [
             {
@@ -2466,7 +2466,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "3",
@@ -2493,7 +2493,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "15",
@@ -2571,11 +2571,11 @@
         "home": 2
       },
       "assistCount": {
-        "visitor": 6,
+        "visitor": 8,
         "home": 3
       },
       "pointsCount": {
-        "visitor": 10,
+        "visitor": 12,
         "home": 5
       },
       "pimTotal": {

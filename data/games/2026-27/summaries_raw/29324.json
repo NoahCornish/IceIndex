@@ -31,7 +31,7 @@
         "schedule_time": "19:00:00",
         "time_tbd": "0",
         "timezone": "America/Toronto",
-        "start_time": "",
+        "start_time": "19:18:00",
         "end_time": "",
         "forfeit": "0",
         "shootout": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://kitchenerlive.evenue.net/events/RANGERS",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-19 00:02:42",
+        "last_modified": "2026-12-19 00:19:12",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153443",
@@ -86,9 +86,9 @@
         "flo_live_event_id": "254233",
         "uses_spalk_rc": "",
         "tournament_id": "",
-        "start_time_without_seconds": "",
+        "start_time_without_seconds": "19:18",
         "end_time_without_seconds": "",
-        "12_hour_start_time_without_seconds": "",
+        "12_hour_start_time_without_seconds": "7:18 pm",
         "12_hour_end_time_without_seconds": "",
         "length": "",
         "timezone_short": "EST"
@@ -733,7 +733,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -944,8 +944,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "0",
-            "faceoff_attempts": "0",
+            "faceoff_wins": "1",
+            "faceoff_attempts": "1",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1480,11 +1480,11 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 0,
-          "won": 0
+          "att": 1,
+          "won": 1
         },
         "home": {
-          "att": 0,
+          "att": 1,
           "won": 0
         }
       },
