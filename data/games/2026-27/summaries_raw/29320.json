@@ -57,7 +57,7 @@
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
-        "private_notes": "Location Stats Scorer: Jason McMall",
+        "private_notes": "",
         "league_game_notes": "",
         "home_team_notes": "",
         "visiting_team_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://www.ticketmaster.com/saginaw-spirit-tickets/artist/836382",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-18 02:48:53",
+        "last_modified": "2026-12-19 05:42:32",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153596",
@@ -268,6 +268,14 @@
           "last_name": "Polzin",
           "jersey_number": "0",
           "person_id": "5751"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Jason",
+          "last_name": "McMall",
+          "jersey_number": "0",
+          "person_id": "8974"
         },
         {
           "official_type_id": "9",
