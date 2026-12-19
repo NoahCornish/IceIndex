@@ -22229,6 +22229,15 @@
 "2026-27","29321","9795","shot",153,210,"2","9:43","5","Default","Non quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","9233","shot",539,138,"3","0:50","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","8924","shot",530,185,"3","1:28","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9234","shot",496,187,"3","10:19","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9514","shot",494,147,"3","11:19","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9625","shot",105,127,"3","13:26","5","Default","Quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","8924","shot",514,148,"3","13:26","5","Default","Quality goal","19","Oskari Ahmajarvi","9539","9661","Evgeny Dubrovtsev","Zach Nyman","Evgeny Dubrovtsev; Zach Nyman",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","8924","goal",514,148,"3","13:26",,,,"19",,"9539","9661","Evgeny Dubrovtsev","Zach Nyman","Evgeny Dubrovtsev; Zach Nyman",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9784","shot",124,124,"3","14:17","5","Default","Quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9272","shot",97,170,"3","14:22","5","Default","Quality goal","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9272","goal",97,170,"3","14:22",,,,"18",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9539","shot",514,153,"3","16:26","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","9272","shot",152,267,"3","3:38","5","Default","Non quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","9460","shot",73,161,"3","4:03","5","Default","Quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","9457","shot",190,45,"3","4:14","5","Default","Non quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -22239,8 +22248,12 @@
 "2026-27","29321","9540","shot",445,66,"3","5:55","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","9234","shot",483,112,"3","6:05","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29321","8987","shot",473,193,"3","6:43","5","Default","Quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29321","9194","shot",102,186,"3","7:26","5","Default","Quality goal","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29321","9194","goal",102,186,"3","7:26",,,,"18",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9194","shot",102,186,"3","7:26","5","Default","Quality goal","18","Cole Vreugdenhil","9919",,"Geno Carcone",,"Geno Carcone",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9194","goal",102,186,"3","7:26",,,,"18",,"9919",,"Geno Carcone",,"Geno Carcone",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9625","shot",73,114,"3","7:39","5","Default","Quality goal","18","Cole Vreugdenhil","9178",,"Nathan Amidovski",,"Nathan Amidovski",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9625","goal",73,114,"3","7:39",,,,"18",,"9178",,"Nathan Amidovski",,"Nathan Amidovski",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9784","shot",100,225,"3","8:39","5","Default","Quality on net","18","Cole Vreugdenhil",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29321","9319","shot",281,80,"3","8:51","5","Default","Non quality on net","19","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9778","shot",455,51,"1","0:45","5","Default","Non quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9779","shot",453,100,"1","1:30","5","Default","Non quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","10002","shot",130,81,"1","11:16","5","Default","Quality on net","15","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -22279,8 +22292,8 @@
 "2026-27","29322","9122","shot",60,144,"2","16:26","5","Default","Quality on net","15","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9579","shot",443,273,"2","17:21","5","Default","Non quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9769","shot",475,125,"2","19:24","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29322","8802","shot",139,70,"2","3:30","5","Default","Non quality goal","15","Vilmer Salen Forsberg","9448","9999","Easton Walos","Adrian Sgro","Easton Walos; Adrian Sgro",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29322","8802","goal",139,70,"2","3:30",,,,"15",,"9448","9999","Easton Walos","Adrian Sgro","Easton Walos; Adrian Sgro",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29322","8802","shot",139,70,"2","3:30","5","Default","Non quality goal","15","Vilmer Salen Forsberg","9448","9999","Easton Walos","Adrian Sgro","Easton Walos; Adrian Sgro",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29322","8802","goal",139,70,"2","3:30",,,,"15",,"9448","9999","Easton Walos","Adrian Sgro","Easton Walos; Adrian Sgro",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29322","9509","shot",447,101,"2","4:58","5","Default","Non quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9779","shot",453,222,"2","6:52","5","Default","Non quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9451","shot",69,75,"2","7:25","5","Default","Non quality on net","15","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -22317,6 +22330,10 @@
 "2026-27","29322","9552","shot",540,130,"4","2:05","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9552","shot",525,141,"4","2:23","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29322","9769","shot",497,92,"4","2:37","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29322","9552","shot",540,144,"4","4:20","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29322","9765","shot",533,164,"4","4:25","5","Default","Quality on net","1","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29322","9448","shot",54,159,"4","4:59","5","Default","Quality goal","15","Vilmer Salen Forsberg","9027",,"Jake Crawford",,"Jake Crawford",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29322","9448","goal",54,159,"4","4:59",,,,"15",,"9027",,"Jake Crawford",,"Jake Crawford",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29323","9405","shot",188,87,"1","1:10","5","Default","Non quality on net","8","Royden Smith",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29323","9529","shot",513,129,"1","10:10","5","Default","Quality on net","2","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29323","9529","shot",525,203,"1","13:19","5","Default","Quality on net","2","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -22439,6 +22456,12 @@
 "2026-27","29324","9648","shot",81,78,"3","14:13","5","Default","Non quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29324","8953","shot",71,135,"3","14:30","5","Default","Quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29324","9281","shot",46,125,"3","15:26","5","Default","Non quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29324","9357","shot",199,159,"3","16:20","5","Default","Non quality goal","12","Mason Hriczov",,,,,,,"EN",,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29324","9357","goal",199,159,"3","16:20",,,,"12",,,,,,,0,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
+"2026-27","29324","10012","shot",49,96,"3","16:41","5","Default","Non quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29324","9357","shot",309,59,"3","18:25","5","Default","Non quality on net","12","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29324","10005","shot",136,249,"3","19:12","5","Default","Non quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29324","9394","shot",220,232,"3","19:33","5","Default","Non quality on net","10","Bjorn Bronas",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29324","9389","shot",458,37,"3","4:20","5","Default","Non quality on net","12","Mason Hriczov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29324","8945","shot",118,129,"3","5:47","5","Default","Quality goal","10","Bjorn Bronas","9162","9078","Alexander Bilecki","Cameron Arquette","Alexander Bilecki; Cameron Arquette",,"PP",,,TRUE,FALSE,FALSE,,TRUE
 "2026-27","29324","8945","goal",118,129,"3","5:47",,,,"10",,"9162","9078","Alexander Bilecki","Cameron Arquette","Alexander Bilecki; Cameron Arquette",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
