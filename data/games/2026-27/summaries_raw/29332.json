@@ -747,16 +747,16 @@
               "last_name": "Yanni"
             },
             {
-              "player_id": "9982",
-              "jersey_number": "20",
-              "first_name": "Lucas",
-              "last_name": "Balanyk"
-            },
-            {
               "player_id": "9330",
               "jersey_number": "21",
               "first_name": "Matthew",
               "last_name": "Manza"
+            },
+            {
+              "player_id": "9518",
+              "jersey_number": "22",
+              "first_name": "Jack",
+              "last_name": "Johnson"
             }
           ]
         },
@@ -904,12 +904,12 @@
             "last_name": "Hayes"
           },
           "assist2_player": {
-            "player_id": "9009",
-            "jersey_number": "8",
-            "team_id": "5",
-            "team_code": "OTT",
-            "first_name": "Jaiden",
-            "last_name": "Newton"
+            "player_id": null,
+            "jersey_number": null,
+            "team_id": null,
+            "team_code": null,
+            "first_name": null,
+            "last_name": null
           },
           "plus": [
             {
@@ -1458,7 +1458,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 1,
+            "assists": 0,
             "plusminus": "+2",
             "pim": 0,
             "faceoff_wins": "0",
@@ -1675,7 +1675,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": -2,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -1729,7 +1729,7 @@
             "rookie": "1",
             "goals": 1,
             "assists": 0,
-            "plusminus": 0,
+            "plusminus": -1,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2424,11 +2424,11 @@
       },
       "assistCount": {
         "visitor": 5,
-        "home": 6
+        "home": 5
       },
       "pointsCount": {
         "visitor": 8,
-        "home": 9
+        "home": 8
       },
       "pimTotal": {
         "visitor": 4,
