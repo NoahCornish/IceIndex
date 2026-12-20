@@ -22698,13 +22698,19 @@
 "2026-27","29328","9765","shot",525,95,"3","15:43","5","Default","Non quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","10029","shot",87,183,"3","16:30","5","Default","Quality on net","7","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","9779","shot",483,101,"3","18:49","5","Default","Quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29328","9579","shot",539,177,"3","18:50","5","Default","Quality goal","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29328","9579","goal",539,177,"3","18:50",,,,"1",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9579","shot",539,177,"3","18:50","5","Default","Quality goal","1","Matvei Nikonovich","9779","9478","Jet Kwajah","David Buchman","Jet Kwajah; David Buchman",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29328","9579","goal",539,177,"3","18:50",,,,"1",,"9779","9478","Jet Kwajah","David Buchman","Jet Kwajah; David Buchman",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
+"2026-27","29328","9782","shot",479,50,"3","19:39","5","Default","Non quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9579","shot",463,122,"3","19:50","5","Default","Quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9779","shot",444,6,"3","19:58","5","Default","Non quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","8800","shot",201,21,"3","3:33","5","Default","Non quality on net","7","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","9676","shot",451,165,"3","4:50","5","Default","Non quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","9182","shot",149,238,"3","8:40","5","Default","Non quality on net","7","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","9780","shot",547,123,"3","9:28","5","Default","Quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29328","9478","shot",450,195,"3","9:37","5","Default","Non quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9769","shot",501,206,"4","1:20","5","Default","Quality on net","1","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9819","shot",92,114,"4","1:28","5","Default","Quality goal","7","Chase Petrova","9578",,"Nicholas Desiderio",,"Nicholas Desiderio",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29328","9819","goal",92,114,"4","1:28",,,,"7",,"9578",,"Nicholas Desiderio",,"Nicholas Desiderio",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29329","8780","shot",159,160,"1","1:06","5","Default","Non quality on net","8","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29329","8780","shot",157,87,"1","10:34","5","Default","Non quality on net","8","Ivan Tkach-Tkachenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29329","9999","shot",404,135,"1","12:37","5","Default","Non quality on net","15","Liam Karbowski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
