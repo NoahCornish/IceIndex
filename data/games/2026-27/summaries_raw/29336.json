@@ -223,7 +223,7 @@
             "player_id": "9087",
             "first_name": "Matthew",
             "last_name": "Koprowski",
-            "start": "0",
+            "start": "1",
             "position": "7",
             "position_str": "G",
             "status": "",
@@ -288,7 +288,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "4"
           },
           {
@@ -296,7 +296,7 @@
             "player_id": "9733",
             "first_name": "Holden",
             "last_name": "Carter",
-            "start": "0",
+            "start": "1",
             "position": "6",
             "position_str": "RD",
             "status": "",
@@ -315,7 +315,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "7"
           },
           {
@@ -323,7 +323,7 @@
             "player_id": "9311",
             "first_name": "Jacob",
             "last_name": "Xu",
-            "start": "0",
+            "start": "1",
             "position": "5",
             "position_str": "LD",
             "status": "",
@@ -342,7 +342,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "9"
           },
           {
@@ -369,7 +369,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "10"
           },
           {
@@ -396,7 +396,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "12"
           },
           {
@@ -423,7 +423,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "13"
           },
           {
@@ -450,7 +450,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "14"
           },
           {
@@ -459,9 +459,9 @@
             "first_name": "Carson",
             "last_name": "Cameron",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
-            "status": "",
+            "position": "6",
+            "position_str": "RD",
+            "status": "C",
             "rookie": "0",
             "goals": 0,
             "assists": 0,
@@ -477,7 +477,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "15"
           },
           {
@@ -504,7 +504,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "17"
           },
           {
@@ -531,7 +531,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "18"
           },
           {
@@ -558,7 +558,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "24"
           },
           {
@@ -585,7 +585,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "4",
             "jersey_number": "25"
           },
           {
@@ -594,9 +594,9 @@
             "first_name": "Aiden",
             "last_name": "Young",
             "start": "0",
-            "position": "4",
-            "position_str": "C",
-            "status": "",
+            "position": "3",
+            "position_str": "LW",
+            "status": "A",
             "rookie": "0",
             "goals": 0,
             "assists": 0,
@@ -612,7 +612,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "26"
           },
           {
@@ -620,7 +620,7 @@
             "player_id": "10048",
             "first_name": "Mason",
             "last_name": "Minsky",
-            "start": "0",
+            "start": "1",
             "position": "4",
             "position_str": "C",
             "status": "",
@@ -639,7 +639,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "27"
           },
           {
@@ -647,9 +647,9 @@
             "player_id": "9942",
             "first_name": "Landon",
             "last_name": "Roulston",
-            "start": "0",
-            "position": "4",
-            "position_str": "C",
+            "start": "1",
+            "position": "2",
+            "position_str": "RW",
             "status": "",
             "rookie": "1",
             "goals": 0,
@@ -666,7 +666,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "35"
           },
           {
@@ -674,9 +674,9 @@
             "player_id": "9554",
             "first_name": "Yanis",
             "last_name": "Lutz",
-            "start": "0",
-            "position": "4",
-            "position_str": "C",
+            "start": "1",
+            "position": "3",
+            "position_str": "LW",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -693,7 +693,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "3",
             "jersey_number": "44"
           },
           {
@@ -702,8 +702,8 @@
             "first_name": "Matthew",
             "last_name": "Perreault",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "6",
+            "position_str": "RD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -720,7 +720,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "2",
             "jersey_number": "72"
           },
           {
@@ -729,8 +729,8 @@
             "first_name": "Camron",
             "last_name": "Hankai",
             "start": "0",
-            "position": "1",
-            "position_str": "D",
+            "position": "5",
+            "position_str": "LD",
             "status": "",
             "rookie": "0",
             "goals": 0,
@@ -747,7 +747,7 @@
             "power_play_goals": 0,
             "short_handed_goals": 0,
             "game_winning_goal": 0,
-            "line": "",
+            "line": "1",
             "jersey_number": "76"
           }
         ]
