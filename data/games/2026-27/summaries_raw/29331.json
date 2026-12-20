@@ -636,7 +636,7 @@
         },
         {
           "event": "penalty",
-          "time_off_formatted": "19:09",
+          "time_off_formatted": "19:08",
           "team_id": "2",
           "home": "0",
           "period_id": "3",
@@ -650,7 +650,7 @@
           "penalty_class_id": "1",
           "penalty_class": "Minor",
           "lang_penalty_description": "Roughing",
-          "s": 1149,
+          "s": 1148,
           "player_penalized_info": {
             "player_id": "9536",
             "jersey_number": "15",
@@ -670,7 +670,7 @@
         },
         {
           "event": "penalty",
-          "time_off_formatted": "19:09",
+          "time_off_formatted": "19:08",
           "team_id": "2",
           "home": "0",
           "period_id": "3",
@@ -684,7 +684,7 @@
           "penalty_class_id": "1",
           "penalty_class": "Minor",
           "lang_penalty_description": "Roughing",
-          "s": 1149,
+          "s": 1148,
           "player_penalized_info": {
             "player_id": "9757",
             "jersey_number": "71",
@@ -704,7 +704,7 @@
         },
         {
           "event": "penalty",
-          "time_off_formatted": "19:09",
+          "time_off_formatted": "19:08",
           "team_id": "20",
           "home": "1",
           "period_id": "3",
@@ -718,7 +718,7 @@
           "penalty_class_id": "1",
           "penalty_class": "Minor",
           "lang_penalty_description": "Roughing",
-          "s": 1149,
+          "s": 1148,
           "player_penalized_info": {
             "player_id": "9429",
             "jersey_number": "72",
@@ -738,7 +738,7 @@
         },
         {
           "event": "penalty",
-          "time_off_formatted": "19:09",
+          "time_off_formatted": "19:08",
           "team_id": "20",
           "home": "1",
           "period_id": "3",
@@ -752,7 +752,7 @@
           "penalty_class_id": "1",
           "penalty_class": "Minor",
           "lang_penalty_description": "Roughing",
-          "s": 1149,
+          "s": 1148,
           "player_penalized_info": {
             "player_id": "9378",
             "jersey_number": "9",
@@ -772,13 +772,13 @@
         },
         {
           "event": "penalty",
-          "time_off_formatted": "19:09",
+          "time_off_formatted": "19:08",
           "team_id": "20",
           "home": "1",
           "period_id": "3",
           "period": "3rd",
           "offence": "29",
-          "pp": "0",
+          "pp": "1",
           "bench": "0",
           "penalty_shot": "0",
           "minutes": 2,
@@ -786,7 +786,7 @@
           "penalty_class_id": "1",
           "penalty_class": "Minor",
           "lang_penalty_description": "Roughing",
-          "s": 1149,
+          "s": 1148,
           "player_penalized_info": {
             "player_id": "9414",
             "jersey_number": "11",
@@ -938,6 +938,142 @@
             "team_code": "KGN",
             "first_name": "Tomas",
             "last_name": "Pobezal"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:50",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1190,
+          "player_penalized_info": {
+            "player_id": "9241",
+            "jersey_number": "33",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Christian",
+            "last_name": "Colosimo"
+          },
+          "player_served_info": {
+            "player_id": "9241",
+            "jersey_number": "33",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Christian",
+            "last_name": "Colosimo"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:50",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1190,
+          "player_penalized_info": {
+            "player_id": "8971",
+            "jersey_number": "92",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Ivan",
+            "last_name": "Galiyanov"
+          },
+          "player_served_info": {
+            "player_id": "8971",
+            "jersey_number": "92",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Ivan",
+            "last_name": "Galiyanov"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:50",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1190,
+          "player_penalized_info": {
+            "player_id": "9741",
+            "jersey_number": "35",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Connor",
+            "last_name": "Haffner"
+          },
+          "player_served_info": {
+            "player_id": "9741",
+            "jersey_number": "35",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Connor",
+            "last_name": "Haffner"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:50",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "3",
+          "period": "3rd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1190,
+          "player_penalized_info": {
+            "player_id": "9561",
+            "jersey_number": "5",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Blake",
+            "last_name": "Munnings"
+          },
+          "player_served_info": {
+            "player_id": "9561",
+            "jersey_number": "5",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Blake",
+            "last_name": "Munnings"
           }
         }
       ],
@@ -1948,7 +2084,7 @@
             "saves": 29,
             "goals": 0,
             "assists": 1,
-            "pim": 0,
+            "pim": 2,
             "shots": "0",
             "line": "",
             "jersey_number": "35"
@@ -1968,7 +2104,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": 0,
-            "pim": 4,
+            "pim": 6,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -2184,7 +2320,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": -1,
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -2400,7 +2536,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": -2,
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "1",
             "hits": "0",
@@ -3031,7 +3167,7 @@
         "home": 1
       },
       "powerPlayCount": {
-        "visitor": 4,
+        "visitor": 5,
         "home": 1
       },
       "goalCount": {
@@ -3048,11 +3184,11 @@
       },
       "pimTotal": {
         "visitor": 21,
-        "home": 19
+        "home": 27
       },
       "infCount": {
         "visitor": 10,
-        "home": 9
+        "home": 13
       },
       "shotsByPeriod": {
         "visitor": {
