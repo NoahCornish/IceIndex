@@ -22,9 +22,9 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
-        "mvp2": "",
-        "mvp3": "",
+        "mvp1": "9248",
+        "mvp2": "9358",
+        "mvp3": "9105",
         "featured_player_id": "",
         "date_played": "2026-12-19",
         "date_tbd": "0",
@@ -32,7 +32,7 @@
         "time_tbd": "0",
         "timezone": "America/Toronto",
         "start_time": "19:05:00",
-        "end_time": "",
+        "end_time": "21:25:00",
         "forfeit": "0",
         "shootout": "0",
         "shootout_first_shooter_home": "0",
@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "3",
-        "game_clock": "00:02:54",
+        "game_clock": "00:00:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://wfcucentre.evenue.net/event/S27/G18",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-20 02:17:16",
+        "last_modified": "2026-12-20 02:30:04",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153805",
@@ -87,10 +87,10 @@
         "uses_spalk_rc": "",
         "tournament_id": "",
         "start_time_without_seconds": "19:05",
-        "end_time_without_seconds": "",
+        "end_time_without_seconds": "21:25",
         "12_hour_start_time_without_seconds": "7:05 pm",
-        "12_hour_end_time_without_seconds": "",
-        "length": "",
+        "12_hour_end_time_without_seconds": "9:25 pm",
+        "length": "2:20",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,9 +99,9 @@
       "txt_shots": "Shots",
       "game_ident": "29335",
       "game_date": "Saturday, December 19, 2026",
-      "game_length": "",
+      "game_length": "2:20",
       "status_title": "Game Status",
-      "status_value": "In Progress (2:54 remaining in 3rd)",
+      "status_value": "In Progress (2:20 remaining in 3rd)",
       "periods": {
         "1": {
           "id": "1",
@@ -183,9 +183,27 @@
       "mvp_type": 1,
       "shootoutDetail": [],
       "mvps": [
-        null,
-        null,
-        null
+        {
+          "player_id": "9248",
+          "first_name": "Michael",
+          "last_name": "Newlove",
+          "jersey_number": "30",
+          "home": 1
+        },
+        {
+          "player_id": "9358",
+          "first_name": "Andrew",
+          "last_name": "Robinson",
+          "jersey_number": "27",
+          "home": 1
+        },
+        {
+          "player_id": "9105",
+          "first_name": "Max",
+          "last_name": "Brocklehurst",
+          "jersey_number": "42",
+          "home": 1
+        }
       ],
       "venue": "WFCU Centre",
       "referee1": "Drew Jackson (21)",
@@ -1161,10 +1179,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "17:06",
+            "time_end": "18:09",
             "saves": "17",
-            "secs": "3426",
-            "seconds": "3426",
+            "secs": "3489",
+            "seconds": "3489",
             "goals_against": "3",
             "win": "0",
             "loss": "0",
@@ -1175,7 +1193,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "57:06",
+            "secs_mmss": "58:09",
             "shots_against": 20
           }
         ],
@@ -1188,10 +1206,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "3rd",
-            "time_end": "17:06",
-            "saves": "30",
-            "secs": "3426",
-            "seconds": "3426",
+            "time_end": "20:00",
+            "saves": "31",
+            "secs": "3600",
+            "seconds": "3600",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -1202,8 +1220,8 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "57:06",
-            "shots_against": 31
+            "secs_mmss": "60:00",
+            "shots_against": 32
           }
         ]
       },
@@ -1219,11 +1237,11 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3426,
-            "time": "57:06",
-            "shots_against": 31,
+            "seconds": 3600,
+            "time": "60:00",
+            "shots_against": 32,
             "goals_against": 1,
-            "saves": 30,
+            "saves": 31,
             "goals": 0,
             "assists": 0,
             "pim": 0,
@@ -1377,8 +1395,8 @@
             "assists": 0,
             "plusminus": "+1",
             "pim": 0,
-            "faceoff_wins": "7",
-            "faceoff_attempts": "15",
+            "faceoff_wins": "8",
+            "faceoff_attempts": "17",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1459,7 +1477,7 @@
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "7",
-            "faceoff_attempts": "15",
+            "faceoff_attempts": "16",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1648,7 +1666,7 @@
             "plusminus": "+2",
             "pim": 2,
             "faceoff_wins": "3",
-            "faceoff_attempts": "4",
+            "faceoff_attempts": "5",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1777,8 +1795,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 3426,
-            "time": "57:06",
+            "seconds": 3489,
+            "time": "58:09",
             "shots_against": 20,
             "goals_against": 3,
             "saves": 17,
@@ -1837,7 +1855,7 @@
             "hits": "0",
             "icings": null,
             "offsides": null,
-            "shots": "3",
+            "shots": "4",
             "shots_on": "1",
             "power_play_goals": 1,
             "short_handed_goals": 0,
@@ -1940,8 +1958,8 @@
             "assists": 0,
             "plusminus": -1,
             "pim": 7,
-            "faceoff_wins": "7",
-            "faceoff_attempts": "14",
+            "faceoff_wins": "10",
+            "faceoff_attempts": "18",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -2358,7 +2376,7 @@
         "visitor": {
           "1": 10,
           "2": 10,
-          "3": 11
+          "3": 12
         },
         "home": {
           "1": 6,
@@ -2372,12 +2390,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 47,
-          "won": 27
+          "att": 51,
+          "won": 30
         },
         "home": {
-          "att": 47,
-          "won": 20
+          "att": 51,
+          "won": 21
         }
       },
       "totalHits": {
@@ -2389,7 +2407,7 @@
         "home": 3
       },
       "totalShots": {
-        "visitor": 31,
+        "visitor": 32,
         "home": 20
       },
       "totalShotsOn": {
