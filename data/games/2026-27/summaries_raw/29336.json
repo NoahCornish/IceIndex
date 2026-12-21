@@ -661,7 +661,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "2",
-            "faceoff_attempts": "5",
+            "faceoff_attempts": "6",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1412,8 +1412,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "2",
-            "faceoff_attempts": "2",
+            "faceoff_wins": "3",
+            "faceoff_attempts": "3",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1653,11 +1653,11 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 22,
-          "won": 14
+          "att": 23,
+          "won": 15
         },
         "home": {
-          "att": 22,
+          "att": 23,
           "won": 8
         }
       },
