@@ -22,7 +22,7 @@
         "type_id": "",
         "if_necessary": "0",
         "quick_score": "0",
-        "mvp1": "",
+        "mvp1": "9794",
         "mvp2": "9534",
         "mvp3": "9191",
         "featured_player_id": "",
@@ -32,11 +32,11 @@
         "time_tbd": "0",
         "timezone": "America/Toronto",
         "start_time": "19:07:00",
-        "end_time": "21:53:00",
+        "end_time": "21:55:00",
         "forfeit": "0",
-        "shootout": "0",
+        "shootout": "1",
         "shootout_first_shooter_home": "0",
-        "attendance": "2932",
+        "attendance": "3121",
         "location": "12",
         "home_coach": "",
         "home_assistant_coach1": "0",
@@ -52,7 +52,7 @@
         "started": "1",
         "pending_final": "1",
         "final": "0",
-        "home_goal_count": "2",
+        "home_goal_count": "3",
         "visiting_goal_count": "2",
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.attackhockey.com",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-29 03:02:26",
+        "last_modified": "2026-12-29 03:11:17",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153528",
@@ -87,10 +87,10 @@
         "uses_spalk_rc": "",
         "tournament_id": "",
         "start_time_without_seconds": "19:07",
-        "end_time_without_seconds": "21:53",
+        "end_time_without_seconds": "21:55",
         "12_hour_start_time_without_seconds": "7:07 pm",
-        "12_hour_end_time_without_seconds": "9:53 pm",
-        "length": "2:46",
+        "12_hour_end_time_without_seconds": "9:55 pm",
+        "length": "2:48",
         "timezone_short": "EST"
       },
       "txt_title": "GAME SUMMARY",
@@ -99,7 +99,7 @@
       "txt_shots": "Shots",
       "game_ident": "29340",
       "game_date": "Monday, December 28, 2026",
-      "game_length": "2:46",
+      "game_length": "2:48",
       "status_title": "Game Status",
       "status_value": "End of Game SO",
       "periods": {
@@ -140,7 +140,7 @@
           "mandatory": "0"
         }
       },
-      "shootout": "0",
+      "shootout": "1",
       "visitor": {
         "id": "7",
         "league_id": "1",
@@ -267,7 +267,7 @@
           "player_id": "8800",
           "goalie_id": "8732",
           "shot_order": "3",
-          "goal": "1",
+          "goal": "0",
           "winning_goal": "0",
           "jersey_number": "85",
           "first_name": "Carter",
@@ -455,7 +455,7 @@
           "goalie_id": "10102",
           "shot_order": "8",
           "goal": "1",
-          "winning_goal": "0",
+          "winning_goal": "1",
           "jersey_number": "8",
           "first_name": "Caden",
           "last_name": "Bell",
@@ -465,7 +465,13 @@
         }
       ],
       "mvps": [
-        null,
+        {
+          "player_id": "9794",
+          "first_name": "Max",
+          "last_name": "Fransen",
+          "jersey_number": "43",
+          "home": 1
+        },
         {
           "player_id": "9534",
           "first_name": "Eamon",
@@ -570,9 +576,11 @@
           "person_id": "6075"
         }
       ],
-      "homeShootout": 0,
+      "homeShootout": 1,
       "visitorShootout": 0,
-      "benchGoalCount": null,
+      "benchGoalCount": {
+        "1": 1
+      },
       "penalties": [
         {
           "event": "penalty",
@@ -872,12 +880,12 @@
             "last_name": "Desiderio"
           },
           "player_served_info": {
-            "player_id": "10142",
-            "jersey_number": "71",
+            "player_id": "9578",
+            "jersey_number": "2",
             "team_id": "7",
             "team_code": "BAR",
-            "first_name": "Gleb",
-            "last_name": "Olkhovik"
+            "first_name": "Nicholas",
+            "last_name": "Desiderio"
           }
         },
         {
@@ -906,12 +914,12 @@
             "last_name": "Desiderio"
           },
           "player_served_info": {
-            "player_id": "9578",
-            "jersey_number": "2",
+            "player_id": "10142",
+            "jersey_number": "71",
             "team_id": "7",
             "team_code": "BAR",
-            "first_name": "Nicholas",
-            "last_name": "Desiderio"
+            "first_name": "Gleb",
+            "last_name": "Olkhovik"
           }
         },
         {
@@ -2752,11 +2760,11 @@
       },
       "totalGoals": {
         "visitor": 2,
-        "home": 2
+        "home": 3
       },
       "totalShots": {
         "visitor": 29,
-        "home": 46
+        "home": 47
       },
       "totalShotsOn": {
         "visitor": 22,
