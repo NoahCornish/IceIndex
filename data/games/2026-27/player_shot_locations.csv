@@ -23282,6 +23282,14 @@
 "2026-27","29337","9190","shot",62,218,"2","8:00","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29337","9222","shot",549,131,"2","9:07","5","Default","Quality on net","1","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29337","8738","shot",77,144,"2","9:39","5","Default","Quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9784","shot",199,249,"3","10:00","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9470","shot",169,219,"3","10:11","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9274","shot",253,233,"3","11:02","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9190","shot",84,129,"3","2:33","5","Default","Quality goal","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9190","goal",84,129,"3","2:33",,,,"18",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9765","shot",546,177,"3","3:34","5","Default","Quality on net","1","Oskari Ahmajarvi",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9194","shot",224,200,"3","4:10","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29337","9169","shot",61,221,"3","7:33","5","Default","Non quality on net","18","Chase Petrova",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29338","9662","shot",106,87,"1","0:15","5","Default","Quality on net","13","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29338","8774","shot",471,197,"1","1:34","5","Default","Quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29338","10019","shot",213,239,"1","12:41","5","Default","Non quality on net","13","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -23310,6 +23318,14 @@
 "2026-27","29338","9810","shot",398,8,"2","4:48","5","Default","Non quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29338","9667","shot",521,248,"2","6:17","5","Default","Non quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29338","10051","shot",567,171,"2","8:15","5","Default","Non quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9229","shot",139,234,"3","0:08","5","Default","Non quality goal","13","Stepan Shurygin","9673",,"Carter Beauchesne",,"Carter Beauchesne",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9229","goal",139,234,"3","0:08",,,,"13",,"9673",,"Carter Beauchesne",,"Carter Beauchesne",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9461","shot",447,249,"3","1:16","5","Default","Non quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9499","shot",92,97,"3","1:34","5","Default","Quality goal","13","Stepan Shurygin","9125","9673","Brady Smith","Carter Beauchesne","Brady Smith; Carter Beauchesne",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9499","goal",92,97,"3","1:34",,,,"13",,"9125","9673","Brady Smith","Carter Beauchesne","Brady Smith; Carter Beauchesne",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9482","shot",137,253,"3","2:03","5","Default","Non quality on net","13","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9175","shot",501,235,"3","2:41","5","Default","Non quality on net","34","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29338","9503","shot",81,236,"3","3:25","5","Default","Non quality on net","13","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29339","9228","shot",478,138,"1","0:44","5","Default","Quality on net","2","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29339","9412","shot",551,125,"1","0:46","5","Default","Quality on net","2","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29339","9412","shot",525,121,"1","13:22","5","Default","Quality on net","2","Matthew Humphries",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -23375,54 +23391,56 @@
 "2026-27","29339","9806","shot",171,152,"4","4:30","5","Default","Non quality on net","4","Royden Smith",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29339","9808","shot",65,135,"4","4:55","5","Default","Quality goal","4","Royden Smith","9806","9438","Ryan Hedley","Linus Funck","Ryan Hedley; Linus Funck",,"PP",,,TRUE,FALSE,FALSE,,TRUE
 "2026-27","29339","9808","goal",65,135,"4","4:55",,,,"4",,"9806","9438","Ryan Hedley","Linus Funck","Ryan Hedley; Linus Funck",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
-"2026-27","29340","9475","shot",541,129,"1","1:32","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9794","shot",525,137,"1","11:14","5","Default","Quality goal","11","Matvei Nikonovich","9191","8940","Pierce Mbuyi","Adrian Manzo","Pierce Mbuyi; Adrian Manzo",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9794","goal",525,137,"1","11:14",,,,"11",,"9191","8940","Pierce Mbuyi","Adrian Manzo","Pierce Mbuyi; Adrian Manzo",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9564","shot",542,157,"1","12:25","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9580","shot",62,143,"1","13:00","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9844","shot",109,195,"1","14:02","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9428","shot",408,41,"1","14:41","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9799","shot",402,217,"1","15:20","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9150","shot",183,159,"1","16:17","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9564","shot",519,146,"1","16:34","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9428","shot",525,114,"1","17:05","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9191","shot",537,130,"1","17:28","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8994","shot",504,162,"1","17:31","5","Default","Quality goal","11","Matvei Nikonovich","9191","9794","Pierce Mbuyi","Max Fransen","Pierce Mbuyi; Max Fransen",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8994","goal",504,162,"1","17:31",,,,"11",,"9191","9794","Pierce Mbuyi","Max Fransen","Pierce Mbuyi; Max Fransen",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9800","shot",518,129,"1","19:32","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9799","shot",429,251,"1","3:30","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9580","shot",75,195,"1","4:26","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8994","shot",532,263,"1","4:57","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9802","shot",407,81,"1","5:13","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8940","shot",477,230,"1","5:17","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9578","shot",75,203,"1","5:56","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9564","shot",501,183,"1","6:21","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9801","shot",531,147,"1","6:52","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8713","shot",242,173,"1","7:00","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9580","shot",132,85,"1","8:08","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9436","shot",515,201,"1","8:48","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9150","shot",357,9,"2","0:22","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9182","shot",98,83,"2","10:30","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9475","shot",424,172,"2","12:15","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9030","shot",480,189,"2","12:59","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9819","shot",96,196,"2","13:32","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9819","shot",72,182,"2","13:50","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8800","shot",77,159,"2","15:54","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9580","shot",84,131,"2","16:29","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9436","shot",512,183,"2","17:25","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9191","shot",440,147,"2","18:08","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9801","shot",537,184,"2","18:50","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9191","shot",522,177,"2","19:20","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","10029","shot",66,117,"2","19:32","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9191","shot",501,188,"2","19:45","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8940","shot",411,263,"2","3:00","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9800","shot",502,137,"2","3:15","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9580","shot",74,138,"2","3:31","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8800","shot",63,139,"2","3:54","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9534","shot",80,132,"2","3:55","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9564","shot",469,138,"2","4:08","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9805","shot",96,130,"2","4:08","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9475","shot",468,106,"2","6:05","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8994","shot",557,243,"2","6:50","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","9182","shot",74,180,"2","7:21","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29340","8940","shot",289,93,"2","9:26","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9475","shot",59,171,"1","1:32","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9794","shot",75,163,"1","11:14","5","Default","Quality goal","11","Matvei Nikonovich","9191","8940","Pierce Mbuyi","Adrian Manzo","Pierce Mbuyi; Adrian Manzo",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9794","goal",75,163,"1","11:14",,,,"11",,"9191","8940","Pierce Mbuyi","Adrian Manzo","Pierce Mbuyi; Adrian Manzo",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9564","shot",58,143,"1","12:25","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",538,157,"1","13:00","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9844","shot",491,105,"1","14:02","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9428","shot",192,259,"1","14:41","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9799","shot",198,83,"1","15:20","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9150","shot",417,141,"1","16:17","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9564","shot",81,154,"1","16:34","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9428","shot",75,186,"1","17:05","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9191","shot",63,170,"1","17:28","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8994","shot",96,138,"1","17:31","5","Default","Quality goal","11","Matvei Nikonovich","9191","9794","Pierce Mbuyi","Max Fransen","Pierce Mbuyi; Max Fransen",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8994","goal",96,138,"1","17:31",,,,"11",,"9191","9794","Pierce Mbuyi","Max Fransen","Pierce Mbuyi; Max Fransen",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9800","shot",82,171,"1","19:32","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9799","shot",171,49,"1","3:30","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",525,105,"1","4:26","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8994","shot",68,37,"1","4:57","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9802","shot",193,219,"1","5:13","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8940","shot",123,70,"1","5:17","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9578","shot",525,97,"1","5:56","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9564","shot",99,117,"1","6:21","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9801","shot",69,153,"1","6:52","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8713","shot",358,127,"1","7:00","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",468,215,"1","8:08","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9436","shot",85,99,"1","8:48","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9150","shot",243,291,"2","0:22","5","Default","Non quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9182","shot",502,217,"2","10:30","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9475","shot",176,128,"2","12:15","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9030","shot",120,111,"2","12:59","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9819","shot",504,104,"2","13:32","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9819","shot",528,118,"2","13:50","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8800","shot",523,141,"2","15:54","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",516,169,"2","16:29","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9436","shot",88,117,"2","17:25","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9191","shot",160,153,"2","18:08","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9801","shot",63,116,"2","18:50","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9191","shot",78,123,"2","19:20","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","10029","shot",534,183,"2","19:32","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9191","shot",99,112,"2","19:45","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8940","shot",189,37,"2","3:00","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9800","shot",98,163,"2","3:15","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",526,162,"2","3:31","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8800","shot",537,161,"2","3:54","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9534","shot",520,168,"2","3:55","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9805","shot",504,170,"2","4:08","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9564","shot",131,162,"2","4:08","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9475","shot",132,194,"2","6:05","5","Default","Quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8994","shot",43,57,"2","6:50","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9182","shot",526,120,"2","7:21","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","8940","shot",311,207,"2","9:26","5","Default","Non quality on net","11","Matvei Nikonovich",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9580","shot",506,81,"3","0:40","5","Default","Quality on net","7","Ryerson Leenders",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29340","9794","shot",162,279,"3","2:01","5","Default","Non quality on net","11",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
