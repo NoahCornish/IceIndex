@@ -23783,9 +23783,20 @@
 "2026-27","29345","9596","shot",91,164,"1","7:59","5","Default","Quality goal","17","Stepan Shurygin","9597",,"Jonathan Brown",,"Jonathan Brown",,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29345","9596","goal",91,164,"1","7:59",,,,"17",,"9597",,"Jonathan Brown",,"Jonathan Brown",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29345","9385","shot",477,212,"1","9:09","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29345","9599","shot",117,161,"2","0:41","5","Default","Quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29345","9599","shot",73,166,"2","0:41","5","Default","Quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29345","9596","shot",136,161,"2","1:09","5","Default","Quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","8774","shot",502,148,"2","1:29","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9764","shot",66,181,"2","2:51","5","Default","Quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9596","shot",103,93,"2","3:17","5","Default","Quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9387","shot",105,161,"2","3:28","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9810","shot",441,150,"2","4:47","5","Default","Non quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9814","shot",402,70,"2","5:39","5","Default","Non quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9599","shot",58,147,"2","6:00","5","Default","Quality goal","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9599","goal",58,147,"2","6:00",,,,"17",,,,,,,0,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","8778","shot",50,184,"2","6:43","5","Default","Non quality on net","17","Stepan Shurygin",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9385","shot",475,155,"2","6:55","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","8990","shot",503,158,"2","7:05","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29345","9142","shot",510,167,"2","7:09","5","Default","Quality on net","34","Michael Newlove",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29346","9662","shot",62,202,"1","10:01","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29346","9504","shot",205,282,"1","10:18","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29346","9499","shot",54,132,"1","10:57","5","Default","Quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -23811,6 +23822,21 @@
 "2026-27","29346","9662","goal",45,159,"1","8:45",,,,"13",,"9510","8927","Lucas Nutting","Jimmy Lombardi","Lucas Nutting; Jimmy Lombardi",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29346","9662","shot",157,153,"1","9:56","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29346","9574","shot",483,148,"2","0:18","5","Default","Quality on net","16","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9575","shot",539,172,"2","1:04","5","Default","Quality on net","16","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9279","shot",540,134,"2","1:06","5","Default","Quality on net","16","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","10018","shot",49,92,"2","1:28","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9502","shot",89,234,"2","10:10","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9504","shot",129,135,"2","10:26","5","Default","Quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","8814","shot",546,189,"2","2:38","5","Default","Non quality on net","16","Trenten Bennett",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9662","shot",132,63,"2","3:30","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","10019","shot",183,267,"2","4:22","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9507","shot",85,194,"2","4:49","5","Default","Quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","8927","shot",97,188,"2","5:08","5","Default","Quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9482","shot",194,209,"2","7:19","5","Default","Non quality on net","13","William Camputaro",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9046","shot",195,51,"2","8:39","5","Default","Non quality goal","13","William Camputaro","9503",,"Charlie Murata",,"Charlie Murata",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","9046","goal",195,51,"2","8:39",,,,"13",,"9503",,"Charlie Murata",,"Charlie Murata",1,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","8927","shot",64,94,"2","9:07","5","Default","Non quality goal","13","William Camputaro","10019","10018","Nick Bogas","Cooper Williams","Nick Bogas; Cooper Williams",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29346","8927","goal",64,94,"2","9:07",,,,"13",,"10019","10018","Nick Bogas","Cooper Williams","Nick Bogas; Cooper Williams",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29347","9212","shot",477,103,"1","0:35","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29347","9409","shot",123,196,"1","0:48","5","Default","Quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29347","9022","shot",427,233,"1","1:38","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -23834,5 +23860,17 @@
 "2026-27","29347","9194","shot",166,171,"1","4:56","5","Default","Non quality on net","18","Paolo Frasca",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29347","9357","shot",418,87,"1","5:06","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29347","9099","shot",510,97,"1","9:02","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29347","9261","shot",535,143,"2","2:20","5","Default","Quality on net","12",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29347","9390","shot",525,267,"2","2:34","5","Default","Non quality on net","12",,,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9012","shot",495,127,"2","10:22","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9106","shot",550,182,"2","10:25","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9106","shot",540,128,"2","10:27","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9950","shot",455,208,"2","11:34","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9261","shot",535,143,"2","2:20","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9390","shot",525,267,"2","2:34","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9950","shot",466,155,"2","5:15","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9106","shot",495,87,"2","5:18","5","Default","Quality goal","12","Neilan Johnson","9950","9389","Kash Kwajah","Artem Gonchar","Kash Kwajah; Artem Gonchar",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9106","goal",495,87,"2","5:18",,,,"12",,"9950","9389","Kash Kwajah","Artem Gonchar","Kash Kwajah; Artem Gonchar",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9357","shot",402,60,"2","5:45","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9200","shot",432,69,"2","7:02","5","Default","Non quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9012","shot",493,146,"2","8:10","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9012","shot",485,132,"2","8:25","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29347","9950","shot",501,90,"2","8:49","5","Default","Quality on net","12","Neilan Johnson",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
