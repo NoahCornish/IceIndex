@@ -47,7 +47,7 @@
         "visiting_assistant_coach2": "0",
         "visiting_manager": "",
         "period": "2",
-        "game_clock": "00:00:31",
+        "game_clock": "00:00:00",
         "status": "2",
         "started": "1",
         "pending_final": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://blocktickets.xyz/venue/niagara-icedogs-hockey-club",
         "tickets_url_fr": "",
-        "last_modified": "2027-01-01 00:23:52",
+        "last_modified": "2027-01-01 00:27:43",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153902",
@@ -101,7 +101,7 @@
       "game_date": "Thursday, December 31, 2026",
       "game_length": "",
       "status_title": "Game Status",
-      "status_value": "In Progress (0:31 remaining in 2nd)",
+      "status_value": "In Progress (0:00 remaining in 2nd)",
       "periods": {
         "1": {
           "id": "1",
@@ -349,20 +349,122 @@
           "lang_penalty_description": "Fighting",
           "s": 1167,
           "player_penalized_info": {
-            "player_id": "8792",
-            "jersey_number": "12",
+            "player_id": "9064",
+            "jersey_number": "14",
             "team_id": "9",
             "team_code": "GUE",
-            "first_name": "Rowan",
-            "last_name": "Topp"
+            "first_name": "Noah",
+            "last_name": "Jenken"
           },
           "player_served_info": {
-            "player_id": "8792",
-            "jersey_number": "12",
+            "player_id": "9064",
+            "jersey_number": "14",
             "team_id": "9",
             "team_code": "GUE",
-            "first_name": "Rowan",
-            "last_name": "Topp"
+            "first_name": "Noah",
+            "last_name": "Jenken"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "19:27",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "54",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 5,
+          "minutes_formatted": "5:00",
+          "penalty_class_id": "3",
+          "penalty_class": "Major",
+          "lang_penalty_description": "Fighting",
+          "s": 1167,
+          "player_penalized_info": {
+            "player_id": "9040",
+            "jersey_number": "43",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Reyth",
+            "last_name": "Smith"
+          },
+          "player_served_info": {
+            "player_id": "9040",
+            "jersey_number": "43",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Reyth",
+            "last_name": "Smith"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "20:00",
+          "team_id": "9",
+          "home": "0",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1200,
+          "player_penalized_info": {
+            "player_id": "8972",
+            "jersey_number": "91",
+            "team_id": "9",
+            "team_code": "GUE",
+            "first_name": "Tyler",
+            "last_name": "Hopkins"
+          },
+          "player_served_info": {
+            "player_id": "8972",
+            "jersey_number": "91",
+            "team_id": "9",
+            "team_code": "GUE",
+            "first_name": "Tyler",
+            "last_name": "Hopkins"
+          }
+        },
+        {
+          "event": "penalty",
+          "time_off_formatted": "20:00",
+          "team_id": "20",
+          "home": "1",
+          "period_id": "2",
+          "period": "2nd",
+          "offence": "29",
+          "pp": "0",
+          "bench": "0",
+          "penalty_shot": "0",
+          "minutes": 2,
+          "minutes_formatted": "2:00",
+          "penalty_class_id": "1",
+          "penalty_class": "Minor",
+          "lang_penalty_description": "Roughing",
+          "s": 1200,
+          "player_penalized_info": {
+            "player_id": "9373",
+            "jersey_number": "17",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Ryerson",
+            "last_name": "Edgar"
+          },
+          "player_served_info": {
+            "player_id": "9373",
+            "jersey_number": "17",
+            "team_id": "20",
+            "team_code": "NIAG",
+            "first_name": "Ryerson",
+            "last_name": "Edgar"
           }
         }
       ],
@@ -486,10 +588,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "2nd",
-            "time_end": "19:29",
+            "time_end": "20:00",
             "saves": "13",
-            "secs": "2369",
-            "seconds": "2369",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "0",
             "win": "0",
             "loss": "0",
@@ -500,7 +602,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "1",
-            "secs_mmss": "39:29",
+            "secs_mmss": "40:00",
             "shots_against": 13
           }
         ],
@@ -513,10 +615,10 @@
             "period_start": "1st",
             "time_start": "0:00",
             "period_end": "2nd",
-            "time_end": "19:29",
+            "time_end": "20:00",
             "saves": "19",
-            "secs": "2369",
-            "seconds": "2369",
+            "secs": "2400",
+            "seconds": "2400",
             "goals_against": "1",
             "win": "0",
             "loss": "0",
@@ -527,7 +629,7 @@
             "shootout_goals_against": "0",
             "shootout_saves": "0",
             "line": "",
-            "secs_mmss": "39:29",
+            "secs_mmss": "40:00",
             "shots_against": 20
           }
         ]
@@ -544,8 +646,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2369,
-            "time": "39:29",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 20,
             "goals_against": 1,
             "saves": 19,
@@ -728,7 +830,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": 0,
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "3",
             "faceoff_attempts": "10",
             "hits": "0",
@@ -863,7 +965,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": -1,
-            "pim": 0,
+            "pim": 5,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -918,8 +1020,8 @@
             "assists": 0,
             "plusminus": 0,
             "pim": 0,
-            "faceoff_wins": "3",
-            "faceoff_attempts": "8",
+            "faceoff_wins": "5",
+            "faceoff_attempts": "10",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1102,8 +1204,8 @@
             "position_str": "G",
             "status": "",
             "rookie": "0",
-            "seconds": 2369,
-            "time": "39:29",
+            "seconds": 2400,
+            "time": "40:00",
             "shots_against": 13,
             "goals_against": 0,
             "saves": 13,
@@ -1237,7 +1339,7 @@
             "goals": 1,
             "assists": 0,
             "plusminus": "+1",
-            "pim": 5,
+            "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -1264,7 +1366,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": 0,
-            "pim": 0,
+            "pim": 5,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
             "hits": "0",
@@ -1401,7 +1503,7 @@
             "plusminus": "+1",
             "pim": 0,
             "faceoff_wins": "3",
-            "faceoff_attempts": "6",
+            "faceoff_attempts": "7",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1455,7 +1557,7 @@
             "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "3",
-            "faceoff_attempts": "5",
+            "faceoff_attempts": "6",
             "hits": "0",
             "icings": null,
             "offsides": null,
@@ -1561,7 +1663,7 @@
             "goals": 0,
             "assists": 0,
             "plusminus": 0,
-            "pim": 0,
+            "pim": 2,
             "faceoff_wins": "8",
             "faceoff_attempts": "11",
             "hits": "0",
@@ -1672,12 +1774,12 @@
         "home": 0
       },
       "pimTotal": {
-        "visitor": 7,
-        "home": 2
+        "visitor": 9,
+        "home": 9
       },
       "infCount": {
-        "visitor": 2,
-        "home": 1
+        "visitor": 3,
+        "home": 3
       },
       "shotsByPeriod": {
         "visitor": {
@@ -1695,12 +1797,12 @@
       },
       "totalFaceoffs": {
         "visitor": {
-          "att": 33,
+          "att": 35,
           "won": 20
         },
         "home": {
-          "att": 33,
-          "won": 13
+          "att": 35,
+          "won": 15
         }
       },
       "totalHits": {
