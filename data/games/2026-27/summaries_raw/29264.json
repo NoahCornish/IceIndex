@@ -57,7 +57,7 @@
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
-        "private_notes": "Erie challenge at 13:28 of the 3rd period for off-side - successful challenge",
+        "private_notes": "Erie challenge at 13:28 (3) for off-side - successful challenge",
         "league_game_notes": "",
         "home_team_notes": "",
         "visiting_team_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.battalionhockey.com/Online/default.asp",
         "tickets_url_fr": "",
-        "last_modified": "2026-12-04 02:31:11",
+        "last_modified": "2026-12-28 06:36:26",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153340",
@@ -926,12 +926,12 @@
             "last_name": "Saari"
           },
           "assist2_player": {
-            "player_id": null,
-            "jersey_number": null,
-            "team_id": null,
-            "team_code": null,
-            "first_name": null,
-            "last_name": null
+            "player_id": "9166",
+            "jersey_number": "81",
+            "team_id": "8",
+            "team_code": "ER",
+            "first_name": "Evan",
+            "last_name": "Headrick"
           },
           "plus": [
             {
@@ -2377,7 +2377,7 @@
             "status": "",
             "rookie": "0",
             "goals": 0,
-            "assists": 0,
+            "assists": 1,
             "plusminus": "+1",
             "pim": 2,
             "faceoff_wins": "5",
@@ -2536,11 +2536,11 @@
         "home": 2
       },
       "assistCount": {
-        "visitor": 4,
+        "visitor": 5,
         "home": 3
       },
       "pointsCount": {
-        "visitor": 8,
+        "visitor": 9,
         "home": 5
       },
       "pimTotal": {
