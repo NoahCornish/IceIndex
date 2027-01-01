@@ -23987,9 +23987,15 @@
 "2026-27","29348","9844","goal",441,248,"1","5:39",,,,"7",,"9846","9182","Declan McNally","Jonah McCormick","Declan McNally; Jonah McCormick",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29348","8994","shot",63,165,"1","6:41","2","Wrist","Quality on net","11","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29348","9800","shot",105,71,"1","9:17","2","Wrist","Non quality on net","11","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29348","8994","shot",61,107,"2","0:29","2","Wrist","Non quality goal","11","Hagan Bach","9436","9560","Brenner Lammens","John Banks","Brenner Lammens; John Banks",,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29348","8994","goal",61,107,"2","0:29",,,,"11",,"9436","9560","Brenner Lammens","John Banks","Brenner Lammens; John Banks",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","8994","shot",61,107,"2","0:29","2","Wrist","Non quality goal","11","Hagan Bach","9436","9560","Brenner Lammens","John Banks","Brenner Lammens; John Banks",,"PP",,,TRUE,FALSE,FALSE,,TRUE
+"2026-27","29348","8994","goal",61,107,"2","0:29",,,,"11",,"9436","9560","Brenner Lammens","John Banks","Brenner Lammens; John Banks",2,"PP","PP","event_fields",TRUE,FALSE,FALSE,,TRUE
 "2026-27","29348","9305","shot",379,255,"2","0:32","2","Wrist","Non quality on net","7","Maksim Corovic",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","9475","shot",59,195,"2","2:05","2","Wrist","Non quality on net","11","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","9534","shot",445,70,"2","3:52","5","Default","Non quality on net","7","Maksim Corovic",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","9305","shot",532,256,"2","5:32","5","Default","Non quality on net","7","Maksim Corovic",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","8967","shot",536,174,"2","5:38","5","Default","Quality on net","7","Maksim Corovic",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","9794","shot",182,151,"2","7:23","5","Default","Non quality on net","11","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29348","9030","shot",166,151,"2","8:10","5","Default","Non quality on net","11","Hagan Bach",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29349","9832","shot",94,101,"1","0:30","5","Default","Quality on net","8","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29349","9222","shot",442,156,"1","10:21","3","Slap","Non quality on net","1","David Egorov",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29349","9404","shot",186,165,"1","11:18","3","Slap","Non quality on net","8","Vilmer Salen Forsberg",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -24222,7 +24228,7 @@
 "2026-27","29352","9063","shot",528,25,"3","13:50","2","Wrist","Non quality on net","9","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29352","8963","shot",527,204,"3","17:40","2","Wrist","Non quality on net","9","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29352","9040","shot",100,154,"3","19:13","2","Wrist","Quality on net","20","Ben Hrebik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29352","8963","shot",513,118,"3","19:39","2","Wrist","Quality goal","9",,"8932","8792","Owen Griffin","Rowan Topp","Owen Griffin; Rowan Topp",,"EN",,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29352","8963","shot",513,118,"3","19:39","2","Wrist","Quality goal","9","Vladislav Yermolenko","8932","8792","Owen Griffin","Rowan Topp","Owen Griffin; Rowan Topp",,"EN",,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29352","8963","goal",513,118,"3","19:39",,,,"9",,"8932","8792","Owen Griffin","Rowan Topp","Owen Griffin; Rowan Topp",2,"EN","EN","event_fields",FALSE,FALSE,TRUE,,TRUE
 "2026-27","29352","10033","shot",418,161,"3","2:20","2","Wrist","Non quality on net","9","Vladislav Yermolenko",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29352","10025","shot",251,53,"3","3:07","5","Default","Non quality on net","20","Ben Hrebik",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
