@@ -48,10 +48,10 @@
         "visiting_manager": "",
         "period": "4",
         "game_clock": "00:01:07",
-        "status": "2",
+        "status": "4",
         "started": "1",
         "pending_final": "0",
-        "final": "0",
+        "final": "1",
         "home_goal_count": "4",
         "visiting_goal_count": "5",
         "home_goals_actual": "0",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://barriecolts.ticketpro.ca/en/pages/BarrieColts_Games",
         "tickets_url_fr": "",
-        "last_modified": "2027-01-01 03:15:46",
+        "last_modified": "2027-01-01 03:25:39",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153412",
@@ -100,8 +100,8 @@
       "game_ident": "29348",
       "game_date": "Thursday, December 31, 2026",
       "game_length": "2:38",
-      "status_title": "Game Status",
-      "status_value": "In Progress (2:38 remaining in OT)",
+      "status_title": "End",
+      "status_value": "Final OT",
       "periods": {
         "1": {
           "id": "1",
@@ -1790,28 +1790,16 @@
           },
           "plus": [
             {
-              "player_id": "9367",
-              "jersey_number": "6",
-              "first_name": "Brody",
-              "last_name": "Cook"
-            },
-            {
               "player_id": "9799",
               "jersey_number": "8",
               "first_name": "Caden",
               "last_name": "Bell"
             },
             {
-              "player_id": "8994",
-              "jersey_number": "20",
-              "first_name": "Leo",
-              "last_name": "Serlin"
-            },
-            {
-              "player_id": "9802",
-              "jersey_number": "23",
-              "first_name": "Cameron",
-              "last_name": "Merrick"
+              "player_id": "9560",
+              "jersey_number": "12",
+              "first_name": "John",
+              "last_name": "Banks"
             },
             {
               "player_id": "9475",
@@ -1820,10 +1808,16 @@
               "last_name": "Freeman"
             },
             {
-              "player_id": "8940",
-              "jersey_number": "44",
-              "first_name": "Adrian",
-              "last_name": "Manzo"
+              "player_id": "9030",
+              "jersey_number": "34",
+              "first_name": "Harry",
+              "last_name": "Nansi"
+            },
+            {
+              "player_id": "9436",
+              "jersey_number": "93",
+              "first_name": "Brenner",
+              "last_name": "Lammens"
             }
           ],
           "minus": [
@@ -2061,7 +2055,7 @@
             "secs": "3833",
             "seconds": "3833",
             "goals_against": "4",
-            "win": "0",
+            "win": "1",
             "loss": "0",
             "shootout_loss": "0",
             "ot_loss": "0",
@@ -2091,7 +2085,7 @@
             "win": "0",
             "loss": "0",
             "shootout_loss": "0",
-            "ot_loss": "0",
+            "ot_loss": "1",
             "tie": "0",
             "shutout": "0",
             "shootout_goals_against": "0",
@@ -2725,7 +2719,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "1",
             "faceoff_attempts": "2",
@@ -2833,7 +2827,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 1,
-            "plusminus": "+2",
+            "plusminus": "+3",
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -2914,7 +2908,7 @@
             "rookie": "0",
             "goals": 2,
             "assists": 1,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 2,
             "faceoff_wins": "10",
             "faceoff_attempts": "14",
@@ -2941,7 +2935,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3022,7 +3016,7 @@
             "rookie": "0",
             "goals": 1,
             "assists": 1,
-            "plusminus": "+1",
+            "plusminus": "+2",
             "pim": 2,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3076,7 +3070,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 0,
-            "plusminus": "+1",
+            "plusminus": 0,
             "pim": 0,
             "faceoff_wins": "0",
             "faceoff_attempts": "0",
@@ -3130,7 +3124,7 @@
             "rookie": "0",
             "goals": 0,
             "assists": 2,
-            "plusminus": "+1",
+            "plusminus": "+2",
             "pim": 8,
             "faceoff_wins": "12",
             "faceoff_attempts": "17",
