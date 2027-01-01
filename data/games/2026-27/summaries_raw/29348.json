@@ -208,7 +208,24 @@
           "person_id": "9708"
         }
       ],
-      "officialsOffIce": [],
+      "officialsOffIce": [
+        {
+          "official_type_id": "5",
+          "description": "Score Keeper",
+          "first_name": "Mike",
+          "last_name": "Browning",
+          "jersey_number": "0",
+          "person_id": "7719"
+        },
+        {
+          "official_type_id": "7",
+          "description": "Timekeeper",
+          "first_name": "Julianne",
+          "last_name": "Bouwhuis",
+          "jersey_number": "0",
+          "person_id": "7665"
+        }
+      ],
       "homeShootout": 0,
       "visitorShootout": 0,
       "benchGoalCount": null,
