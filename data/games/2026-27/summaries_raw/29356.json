@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://tickets.guelphstorm.com",
         "tickets_url_fr": "",
-        "last_modified": "2026-10-06 15:03:04",
+        "last_modified": "2027-01-01 15:07:40",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153344",
@@ -170,11 +170,44 @@
         null
       ],
       "venue": "Sleeman Centre",
-      "referee1": "",
-      "referee2": "",
-      "linesman1": "",
-      "linesman2": "",
-      "officialsOnIce": [],
+      "referee1": "Jason Faist (5)",
+      "referee2": "Aaron Neely (15)",
+      "linesman1": "Dave Pfohl (96)",
+      "linesman2": "Dalton Kipp (86)",
+      "officialsOnIce": [
+        {
+          "official_type_id": "1",
+          "description": "Referee 1",
+          "first_name": "Jason",
+          "last_name": "Faist",
+          "jersey_number": "5",
+          "person_id": "6031"
+        },
+        {
+          "official_type_id": "2",
+          "description": "Referee 2",
+          "first_name": "Aaron",
+          "last_name": "Neely",
+          "jersey_number": "15",
+          "person_id": "6377"
+        },
+        {
+          "official_type_id": "3",
+          "description": "Linesman 1",
+          "first_name": "Dave",
+          "last_name": "Pfohl",
+          "jersey_number": "96",
+          "person_id": "5814"
+        },
+        {
+          "official_type_id": "4",
+          "description": "Linesman 2",
+          "first_name": "Dalton",
+          "last_name": "Kipp",
+          "jersey_number": "86",
+          "person_id": "8297"
+        }
+      ],
       "officialsOffIce": [
         {
           "official_type_id": "5",
