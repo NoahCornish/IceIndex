@@ -57,7 +57,7 @@
         "home_goals_actual": "0",
         "visiting_goals_actual": "0",
         "public_notes": "",
-        "private_notes": "Herb,\nPlease add Kris Banga to off-ice official drop downs.",
+        "private_notes": "",
         "league_game_notes": "",
         "home_team_notes": "",
         "visiting_team_notes": "",
@@ -78,7 +78,7 @@
         "visiting_audio_url_fr": "",
         "tickets_url": "https://blocktickets.xyz/venue/niagara-icedogs-hockey-club",
         "tickets_url_fr": "",
-        "last_modified": "2027-01-01 01:40:48",
+        "last_modified": "2027-01-01 17:29:28",
         "imported_id": "",
         "created": "2026-06-15 20:06:45",
         "htv_game_id": "1153902",
@@ -268,6 +268,14 @@
           "last_name": "Boozan",
           "jersey_number": "0",
           "person_id": "6099"
+        },
+        {
+          "official_type_id": "8",
+          "description": "Location Stats Scorer",
+          "first_name": "Kris",
+          "last_name": "Banga",
+          "jersey_number": "0",
+          "person_id": "10046"
         },
         {
           "official_type_id": "9",
