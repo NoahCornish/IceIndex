@@ -24495,6 +24495,7 @@
 "2026-27","29356","8963","shot",145,218,"1","9:14","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8964","shot",129,157,"1","9:51","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9064","shot",233,255,"2","1:12","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9473","shot",562,224,"2","1:31","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9226","shot",528,183,"2","1:36","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9558","shot",436,159,"2","10:35","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8792","shot",207,138,"2","12:10","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -24525,10 +24526,20 @@
 "2026-27","29356","9580","shot",519,130,"2","9:35","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8800","shot",525,214,"2","9:36","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9553","shot",515,109,"3","1:45","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","8992","shot",541,170,"3","10:08","5","Default","Quality goal","6","Zach Jovanovski","9558","8800","Matthew Perreault","Carter Lowe","Matthew Perreault; Carter Lowe",,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","8992","goal",541,170,"3","10:08",,,,"6",,"9558","8800","Matthew Perreault","Carter Lowe","Matthew Perreault; Carter Lowe",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9553","shot",456,65,"3","10:38","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9476","shot",422,45,"3","10:44","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9063","shot",139,176,"3","11:09","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","8932","shot",96,180,"3","12:35","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","8972","shot",186,149,"3","13:50","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9586","shot",129,120,"3","14:35","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9064","shot",176,201,"3","15:02","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","8932","shot",122,105,"3","15:49","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9733","shot",471,141,"3","2:02","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29356","9311","shot",549,134,"3","2:05","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9311","shot",545,126,"3","2:05","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9226","shot",551,129,"3","2:05","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9311","shot",549,134,"3","2:05","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9554","shot",429,102,"3","2:10","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8999","shot",86,110,"3","2:29","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8992","shot",529,128,"3","3:21","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
@@ -24536,7 +24547,11 @@
 "2026-27","29356","8800","goal",521,185,"3","3:22",,,,"6",,"8992","9350","Aiden Young","Calum Hartnell","Aiden Young; Calum Hartnell",2,,"EV","event_fields",FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","8964","shot",117,176,"3","5:17","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29356","9476","shot",463,108,"3","6:35","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
-"2026-27","29356","9473","shot",540,118,"3","6:50","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9226","shot",540,118,"3","6:50","5","Default","Quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9473","shot",403,252,"3","7:41","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9473","shot",459,242,"3","7:47","5","Default","Non quality on net","6","Zach Jovanovski",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","9063","shot",259,259,"3","8:52","5","Default","Non quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
+"2026-27","29356","10033","shot",143,125,"3","9:00","5","Default","Quality on net","9","Aleksei Medvedev",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29357","9149","shot",191,194,"1","1:37","5","Default","Non quality on net","4","Owen Loftus",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29357","9539","shot",419,177,"1","1:53","5","Default","Non quality on net","19","Jaden Cholette",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
 "2026-27","29357","9399","shot",98,168,"1","10:03","5","Default","Quality on net","4","Owen Loftus",,,,,,,,,,FALSE,FALSE,FALSE,,TRUE
